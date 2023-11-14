@@ -42,6 +42,24 @@
     
 
 
+    <!-- http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#hatAufgabe -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#hatAufgabe">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#aufgabeDomain"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#aufgabe"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#hatGrößenordnung -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#hatGrößenordnung">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#größenordnungen"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#größenordnungenDomain"/>
+    </owl:ObjectProperty>
+    
+
+
     <!-- http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#istOrganisationsZugeordnet -->
 
     <owl:ObjectProperty rdf:about="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#istOrganisationsZugeordnet">
