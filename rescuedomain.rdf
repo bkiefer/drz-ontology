@@ -70,7 +70,7 @@
     <!-- http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#hatGrößenordnung -->
 
     <owl:ObjectProperty rdf:about="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#hatGrößenordnung">
-        <rdfs:domain rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#größenordnungen"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Größenordnungen"/>
         <rdfs:range rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#BasisEinheiten"/>
     </owl:ObjectProperty>
     
@@ -80,7 +80,7 @@
 
     <owl:ObjectProperty rdf:about="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#istOrganisationsZugeordnet">
         <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
-        <rdfs:range rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#organisation"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Organisation"/>
     </owl:ObjectProperty>
     
 
@@ -93,6 +93,24 @@
     ///////////////////////////////////////////////////////////////////////////////////////
      -->
 
+    
+
+
+    <!-- http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#ABC_CBRN_Schutz -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#ABC_CBRN_Schutz">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Aufgabe"/>
+        <untitled-ontology-2:nummer>3.1.18</untitled-ontology-2:nummer>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Abteilung -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Abteilung">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#TaktischeVerbände"/>
+        <untitled-ontology-2:nummer>4.2.2</untitled-ontology-2:nummer>
+    </owl:Class>
     
 
 
@@ -123,6 +141,15 @@
     
 
 
+    <!-- http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Anhänger -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Anhänger">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#LandgebundenesFahrzeug"/>
+        <untitled-ontology-2:nummer>6.1.6</untitled-ontology-2:nummer>
+    </owl:Class>
+    
+
+
     <!-- http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Anlass -->
 
     <owl:Class rdf:about="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Anlass">
@@ -143,6 +170,33 @@
 
     <owl:Class rdf:about="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Aufgabe">
         <untitled-ontology-2:nummer>3</untitled-ontology-2:nummer>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#AusfallDerVersorgung -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#AusfallDerVersorgung">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Fläche"/>
+        <untitled-ontology-2:nummer>1.9</untitled-ontology-2:nummer>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#AusgangspunktEinerBewegung -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#AusgangspunktEinerBewegung">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#RichtungenBewegungen"/>
+        <untitled-ontology-2:nummer>7.3</untitled-ontology-2:nummer>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Bagger -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Bagger">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#LandgebundenesFahrzeug"/>
+        <untitled-ontology-2:nummer>6.1.13</untitled-ontology-2:nummer>
     </owl:Class>
     
 
@@ -173,11 +227,74 @@ Führungsstelle im Einsatz</untitled-ontology-2:synonyms>
     
 
 
-    <!-- http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Betriebsstoffe_Verbrauchsgüter -->
+    <!-- http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Beleuchtung -->
 
-    <owl:Class rdf:about="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Betriebsstoffe_Verbrauchsgüter">
-        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#sonstigeEinsatzmittel"/>
+    <owl:Class rdf:about="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Beleuchtung">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Aufgabe"/>
+        <untitled-ontology-2:nummer>3.1.11</untitled-ontology-2:nummer>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Bereitschaft -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Bereitschaft">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#TaktischeVerbände"/>
+        <untitled-ontology-2:nummer>4.2.1</untitled-ontology-2:nummer>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Bergung -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Bergung">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Aufgabe"/>
+        <untitled-ontology-2:nummer>3.1.6</untitled-ontology-2:nummer>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#BeseitgenVonWasserschäden -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#BeseitgenVonWasserschäden">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Aufgabe"/>
+        <untitled-ontology-2:nummer>3.1.16</untitled-ontology-2:nummer>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Betreuung -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Betreuung">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Aufgabe"/>
+        <untitled-ontology-2:nummer>3.3.1</untitled-ontology-2:nummer>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#BetriebsstoffeVerbrauchsgüter -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#BetriebsstoffeVerbrauchsgüter">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#SonstigeEinsatzmittel"/>
         <untitled-ontology-2:nummer>6.4.6</untitled-ontology-2:nummer>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#BewegungInZweiRichtungen -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#BewegungInZweiRichtungen">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#RichtungenBewegungen"/>
+        <untitled-ontology-2:nummer>7.5</untitled-ontology-2:nummer>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Bezirk -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Bezirk">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Verwaltungsstufen"/>
+        <untitled-ontology-2:nummer>4.3.3</untitled-ontology-2:nummer>
     </owl:Class>
     
 
@@ -198,11 +315,20 @@ Führungsstelle im Einsatz</untitled-ontology-2:synonyms>
     
 
 
+    <!-- http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Brauchwasser -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Brauchwasser">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#SonstigeEinsatzmittel"/>
+        <untitled-ontology-2:nummer>6.4.5</untitled-ontology-2:nummer>
+    </owl:Class>
+    
+
+
     <!-- http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Brücke -->
 
     <owl:Class rdf:about="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Brücke">
-        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#ortsfestesDing"/>
-        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#sonstigeEinsatzmittel"/>
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#OrtsfestesDing"/>
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#SonstigeEinsatzmittel"/>
         <untitled-ontology-2:nummer>6.4.11</untitled-ontology-2:nummer>
     </owl:Class>
     
@@ -211,8 +337,53 @@ Führungsstelle im Einsatz</untitled-ontology-2:synonyms>
     <!-- http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Bundesland -->
 
     <owl:Class rdf:about="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Bundesland">
-        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#verwaltungsstufen"/>
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Verwaltungsstufen"/>
         <untitled-ontology-2:nummer>4.3.4</untitled-ontology-2:nummer>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#BundesrepublikDeutschland -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#BundesrepublikDeutschland">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Verwaltungsstufen"/>
+        <untitled-ontology-2:nummer>4.3.5</untitled-ontology-2:nummer>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Bundeswehr -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Bundeswehr">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Organisation"/>
+        <untitled-ontology-2:nummer>2.7</untitled-ontology-2:nummer>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Container -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Container">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#LandgebundenesFahrzeug"/>
+        <untitled-ontology-2:nummer>6.1.5</untitled-ontology-2:nummer>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Deichverteidigung -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Deichverteidigung">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Aufgabe"/>
+        <untitled-ontology-2:nummer>3.1.17</untitled-ontology-2:nummer>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Dekontamination -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Dekontamination">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Aufgabe"/>
+        <untitled-ontology-2:nummer>3.1.20</untitled-ontology-2:nummer>
     </owl:Class>
     
 
@@ -234,11 +405,65 @@ Führungsstelle im Einsatz</untitled-ontology-2:synonyms>
     
 
 
+    <!-- http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Dürregebiet -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Dürregebiet">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Fläche"/>
+        <untitled-ontology-2:nummer>1.8</untitled-ontology-2:nummer>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#EhemalsBetroffenesGebiet -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#EhemalsBetroffenesGebiet">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Fläche"/>
+        <untitled-ontology-2:nummer>1.14</untitled-ontology-2:nummer>
+    </owl:Class>
+    
+
+
     <!-- http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Einrichtung -->
 
     <owl:Class rdf:about="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Einrichtung">
         <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#BasisEinheiten"/>
         <untitled-ontology-2:nummer>1.3</untitled-ontology-2:nummer>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#EinrichtungDerFührung -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#EinrichtungDerFührung">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Organisation"/>
+        <untitled-ontology-2:nummer>2.4</untitled-ontology-2:nummer>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#EinsatzVonLuftfahrzeugen -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#EinsatzVonLuftfahrzeugen">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Aufgabe"/>
+        <untitled-ontology-2:nummer>3.1.12</untitled-ontology-2:nummer>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#EinsatzVonWasserfahrzeugen -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#EinsatzVonWasserfahrzeugen">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Aufgabe"/>
+        <untitled-ontology-2:nummer>3.1.13</untitled-ontology-2:nummer>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#EinspurigesKraftfahrzeug -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#EinspurigesKraftfahrzeug">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#LandgebundenesFahrzeug"/>
+        <untitled-ontology-2:nummer>6.1.2</untitled-ontology-2:nummer>
     </owl:Class>
     
 
@@ -251,10 +476,37 @@ Führungsstelle im Einsatz</untitled-ontology-2:synonyms>
     
 
 
+    <!-- http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#EndpunktEinerBewegung -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#EndpunktEinerBewegung">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#RichtungenBewegungen"/>
+        <untitled-ontology-2:nummer>7.4</untitled-ontology-2:nummer>
+    </owl:Class>
+    
+
+
     <!-- http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Entstehungsbrand -->
 
     <owl:Class rdf:about="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Entstehungsbrand">
         <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Brand"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Erkundung -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Erkundung">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Aufgabe"/>
+        <untitled-ontology-2:nummer>3.6.3</untitled-ontology-2:nummer>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#EuropäischeUnion -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#EuropäischeUnion">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Verwaltungsstufen"/>
+        <untitled-ontology-2:nummer>4.3.6</untitled-ontology-2:nummer>
     </owl:Class>
     
 
@@ -276,6 +528,15 @@ Führungsstelle im Einsatz</untitled-ontology-2:synonyms>
     
 
 
+    <!-- http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Fahrrad -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Fahrrad">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#LandgebundenesFahrzeug"/>
+        <untitled-ontology-2:nummer>6.1.10</untitled-ontology-2:nummer>
+    </owl:Class>
+    
+
+
     <!-- http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Fahrzeug -->
 
     <owl:Class rdf:about="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Fahrzeug">
@@ -289,6 +550,33 @@ Führungsstelle im Einsatz</untitled-ontology-2:synonyms>
     <owl:Class rdf:about="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Fallend">
         <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Tendenz"/>
         <untitled-ontology-2:nummer>7.9</untitled-ontology-2:nummer>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Fernmeldewesen -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Fernmeldewesen">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Aufgabe"/>
+        <untitled-ontology-2:nummer>3.6.2</untitled-ontology-2:nummer>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Feuerwehr -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Feuerwehr">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Organisation"/>
+        <untitled-ontology-2:nummer>2.1</untitled-ontology-2:nummer>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Flugzeug -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Flugzeug">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Luftfahrzeug"/>
+        <untitled-ontology-2:nummer>6.3.1</untitled-ontology-2:nummer>
     </owl:Class>
     
 
@@ -333,11 +621,20 @@ Dienststelle</untitled-ontology-2:synonyms>
     
 
 
+    <!-- http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Führung -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Führung">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Aufgabe"/>
+        <untitled-ontology-2:nummer>3.6.1</untitled-ontology-2:nummer>
+    </owl:Class>
+    
+
+
     <!-- http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Gebäude -->
 
     <owl:Class rdf:about="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Gebäude">
         <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#BasisEinheiten"/>
-        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#ortsfestesDing"/>
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#OrtsfestesDing"/>
         <untitled-ontology-2:nummer>1.20</untitled-ontology-2:nummer>
     </owl:Class>
     
@@ -377,12 +674,155 @@ Dienststelle</untitled-ontology-2:synonyms>
     
 
 
+    <!-- http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#GemeindeKreisangehörigeStadt -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#GemeindeKreisangehörigeStadt">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Verwaltungsstufen"/>
+        <untitled-ontology-2:nummer>4.3.1</untitled-ontology-2:nummer>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#GerettetePerson -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#GerettetePerson">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Person"/>
+        <untitled-ontology-2:nummer>10.9.6</untitled-ontology-2:nummer>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#GerichteteBewegung -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#GerichteteBewegung">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#RichtungenBewegungen"/>
+        <untitled-ontology-2:nummer>7.2</untitled-ontology-2:nummer>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Geräte -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Geräte">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#SonstigeEinsatzmittel"/>
+        <untitled-ontology-2:nummer>6.4.10</untitled-ontology-2:nummer>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Gesundheitswesen -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Gesundheitswesen">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Aufgabe"/>
+        <untitled-ontology-2:nummer>3.2.1</untitled-ontology-2:nummer>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Großverband -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Großverband">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#TaktischeVerbände"/>
+        <untitled-ontology-2:nummer>4.2.3</untitled-ontology-2:nummer>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Gruppe -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Gruppe">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#TaktischeEinheiten"/>
+        <untitled-ontology-2:nummer>4.1.3</untitled-ontology-2:nummer>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Größenordnungen -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Größenordnungen">
+        <untitled-ontology-2:nummer>4</untitled-ontology-2:nummer>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Hebegerät -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Hebegerät">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#LandgebundenesFahrzeug"/>
+        <untitled-ontology-2:nummer>6.1.12</untitled-ontology-2:nummer>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#HebenVonLasten -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#HebenVonLasten">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Aufgabe"/>
+        <untitled-ontology-2:nummer>3.1.5</untitled-ontology-2:nummer>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Hilfsorganisation -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Hilfsorganisation">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Organisation"/>
+        <untitled-ontology-2:nummer>2.3</untitled-ontology-2:nummer>
+    </owl:Class>
+    
+
+
     <!-- http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Hinweis -->
 
     <owl:Class rdf:about="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Hinweis">
         <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Zustand"/>
         <untitled-ontology-2:nummer>10.9.20</untitled-ontology-2:nummer>
         <untitled-ontology-2:nummer>9.1</untitled-ontology-2:nummer>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Hubschrauber -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Hubschrauber">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Luftfahrzeug"/>
+        <untitled-ontology-2:nummer>6.3.2</untitled-ontology-2:nummer>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#InstandhaltungInstandsetzung -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#InstandhaltungInstandsetzung">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#VersorgungLogistik"/>
+        <untitled-ontology-2:nummer>3.4.7</untitled-ontology-2:nummer>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Kampfmittelräumung -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Kampfmittelräumung">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Aufgabe"/>
+        <untitled-ontology-2:nummer>3.1.8</untitled-ontology-2:nummer>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#KatSAlarm -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#KatSAlarm">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Fläche"/>
+        <untitled-ontology-2:nummer>1.15</untitled-ontology-2:nummer>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Kettenfahrzeug -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Kettenfahrzeug">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#LandgebundenesFahrzeug"/>
+        <untitled-ontology-2:nummer>6.1.8</untitled-ontology-2:nummer>
     </owl:Class>
     
 
@@ -396,11 +836,83 @@ Dienststelle</untitled-ontology-2:synonyms>
     
 
 
+    <!-- http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Kraftrad -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Kraftrad">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#LandgebundenesFahrzeug"/>
+        <untitled-ontology-2:nummer>6.1.9</untitled-ontology-2:nummer>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#KreisKreisfreieStadt -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#KreisKreisfreieStadt">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Verwaltungsstufen"/>
+        <untitled-ontology-2:nummer>4.3.2</untitled-ontology-2:nummer>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#LandgebundenesFahrzeug -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#LandgebundenesFahrzeug">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Fahrzeug"/>
+        <untitled-ontology-2:nummer>6.1.1</untitled-ontology-2:nummer>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Lautsprecher -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Lautsprecher">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#SonstigeEinsatzmittel"/>
+        <untitled-ontology-2:nummer>6.4.2</untitled-ontology-2:nummer>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Luftfahrzeug -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Luftfahrzeug">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Fahrzeug"/>
+        <untitled-ontology-2:nummer>6.3</untitled-ontology-2:nummer>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Löscheinsatz -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Löscheinsatz">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Aufgabe"/>
+        <untitled-ontology-2:nummer>3.1.1</untitled-ontology-2:nummer>
+    </owl:Class>
+    
+
+
     <!-- http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Maßname -->
 
     <owl:Class rdf:about="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Maßname">
         <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#BasisEinheiten"/>
         <untitled-ontology-2:nummer>1.16</untitled-ontology-2:nummer>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#MehrspurigesKraftfahrzeug -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#MehrspurigesKraftfahrzeug">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#LandgebundenesFahrzeug"/>
+        <untitled-ontology-2:nummer>6.1.2</untitled-ontology-2:nummer>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#MessenSpüren -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#MessenSpüren">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Aufgabe"/>
+        <untitled-ontology-2:nummer>3.1.19</untitled-ontology-2:nummer>
     </owl:Class>
     
 
@@ -432,10 +944,124 @@ ehemals betroffenes Gebiet</untitled-ontology-2:synonyms>
     
 
 
+    <!-- http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Organisation -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Organisation">
+        <untitled-ontology-2:nummer>2</untitled-ontology-2:nummer>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#OrtenMitRettungshunden -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#OrtenMitRettungshunden">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Aufgabe"/>
+        <untitled-ontology-2:nummer>3.1.14</untitled-ontology-2:nummer>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#OrtsfestesDing -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#OrtsfestesDing">
+        <untitled-ontology-2:nummer>1.19</untitled-ontology-2:nummer>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Person -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Person">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#BasisEinheiten"/>
+        <untitled-ontology-2:nummer>1.4</untitled-ontology-2:nummer>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#PolizeiBundespolizeiZoll -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#PolizeiBundespolizeiZoll">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Organisation"/>
+        <untitled-ontology-2:nummer>2.5</untitled-ontology-2:nummer>
+    </owl:Class>
+    
+
+
     <!-- http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Radioaktivität -->
 
     <owl:Class rdf:about="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Radioaktivität">
         <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Kontamination"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#RettenAusHöhenUndTiefen -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#RettenAusHöhenUndTiefen">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Aufgabe"/>
+        <untitled-ontology-2:nummer>3.1.2</untitled-ontology-2:nummer>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#RichtungEinesEinsatzes -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#RichtungEinesEinsatzes">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#RichtungenBewegungen"/>
+        <untitled-ontology-2:nummer>7.1</untitled-ontology-2:nummer>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#RichtungenBewegungen -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#RichtungenBewegungen">
+        <untitled-ontology-2:nummer>7</untitled-ontology-2:nummer>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Räumen -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Räumen">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Aufgabe"/>
+        <untitled-ontology-2:nummer>3.1.7</untitled-ontology-2:nummer>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Räumgerät -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Räumgerät">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#LandgebundenesFahrzeug"/>
+        <untitled-ontology-2:nummer>6.1.11</untitled-ontology-2:nummer>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Sammeln -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Sammeln">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#RichtungenBewegungen"/>
+        <untitled-ontology-2:nummer>7.8</untitled-ontology-2:nummer>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Schienefahrzeug -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Schienefahrzeug">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#LandgebundenesFahrzeug"/>
+        <untitled-ontology-2:nummer>6.1.7</untitled-ontology-2:nummer>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Schlachten -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Schlachten">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Aufgabe"/>
+        <untitled-ontology-2:nummer>3.5.2</untitled-ontology-2:nummer>
     </owl:Class>
     
 
@@ -456,6 +1082,69 @@ ehemals betroffenes Gebiet</untitled-ontology-2:synonyms>
     
 
 
+    <!-- http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Sirene -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Sirene">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#SonstigeEinsatzmittel"/>
+        <untitled-ontology-2:nummer>6.4.1</untitled-ontology-2:nummer>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#SonstigeEinrichtung -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#SonstigeEinrichtung">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Organisation"/>
+        <untitled-ontology-2:nummer>2.6</untitled-ontology-2:nummer>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#SonstigeEinsatzmittel -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#SonstigeEinsatzmittel">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Gegenstände"/>
+        <untitled-ontology-2:nummer>6.4</untitled-ontology-2:nummer>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#SonstigesSchadensgebiet -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#SonstigesSchadensgebiet">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Fläche"/>
+        <untitled-ontology-2:nummer>1.10</untitled-ontology-2:nummer>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Sprengen -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Sprengen">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Aufgabe"/>
+        <untitled-ontology-2:nummer>3.1.9</untitled-ontology-2:nummer>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Sprengmittel -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Sprengmittel">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#SonstigeEinsatzmittel"/>
+        <untitled-ontology-2:nummer>6.4.3</untitled-ontology-2:nummer>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Staffel -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Staffel">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#TaktischeEinheiten"/>
+        <untitled-ontology-2:nummer>4.1.2</untitled-ontology-2:nummer>
+    </owl:Class>
+    
+
+
     <!-- http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Stagnant -->
 
     <owl:Class rdf:about="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Stagnant">
@@ -470,6 +1159,42 @@ ehemals betroffenes Gebiet</untitled-ontology-2:synonyms>
     <owl:Class rdf:about="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Steigend">
         <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Tendenz"/>
         <untitled-ontology-2:nummer>7.7</untitled-ontology-2:nummer>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#TaktischeEinheiten -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#TaktischeEinheiten">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Größenordnungen"/>
+        <untitled-ontology-2:nummer>4.1</untitled-ontology-2:nummer>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#TaktischeVerbände -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#TaktischeVerbände">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Größenordnungen"/>
+        <untitled-ontology-2:nummer>4.2</untitled-ontology-2:nummer>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#TechnischeHilfeleistung -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#TechnischeHilfeleistung">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Aufgabe"/>
+        <untitled-ontology-2:nummer>3.1.4</untitled-ontology-2:nummer>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#TechnischesHilfwerk -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#TechnischesHilfwerk">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Organisation"/>
+        <untitled-ontology-2:nummer>2.2</untitled-ontology-2:nummer>
     </owl:Class>
     
 
@@ -504,6 +1229,52 @@ ehemals betroffenes Gebiet</untitled-ontology-2:synonyms>
         <owl:equivalentClass rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#starkErhöhteAktivität"/>
         <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#SchwereAktiviät"/>
         <untitled-ontology-2:nummer>7.13</untitled-ontology-2:nummer>
+        <untitled-ontology-2:synonyms>stark erhöhte Aktivität</untitled-ontology-2:synonyms>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#TotePerson -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#TotePerson">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Person"/>
+        <untitled-ontology-2:nummer>10.9.3</untitled-ontology-2:nummer>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Transport -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Transport">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Aufgabe"/>
+        <untitled-ontology-2:nummer>3.1.10</untitled-ontology-2:nummer>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Trinkwasser -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Trinkwasser">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#SonstigeEinsatzmittel"/>
+        <untitled-ontology-2:nummer>6.4.4</untitled-ontology-2:nummer>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Trupp -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Trupp">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#TaktischeEinheiten"/>
+        <untitled-ontology-2:nummer>4.1.1</untitled-ontology-2:nummer>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Unterbringung -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Unterbringung">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Aufgabe"/>
+        <untitled-ontology-2:nummer>3.3.2</untitled-ontology-2:nummer>
     </owl:Class>
     
 
@@ -511,7 +1282,7 @@ ehemals betroffenes Gebiet</untitled-ontology-2:synonyms>
     <!-- http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Unterkunft -->
 
     <owl:Class rdf:about="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Unterkunft">
-        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#sonstigeEinsatzmittel"/>
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#SonstigeEinsatzmittel"/>
         <untitled-ontology-2:nummer>6.4.8</untitled-ontology-2:nummer>
     </owl:Class>
     
@@ -525,6 +1296,96 @@ ehemals betroffenes Gebiet</untitled-ontology-2:synonyms>
     
 
 
+    <!-- http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#VerletztePerson -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#VerletztePerson">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Person"/>
+        <untitled-ontology-2:nummer>10.9.2</untitled-ontology-2:nummer>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#VermisstePerson -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#VermisstePerson">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Person"/>
+        <untitled-ontology-2:nummer>10.9.4</untitled-ontology-2:nummer>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#VerorgungTrinkwasser -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#VerorgungTrinkwasser">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#VersorgungLogistik"/>
+        <untitled-ontology-2:nummer>3.4.4</untitled-ontology-2:nummer>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Verpflegung -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Verpflegung">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#SonstigeEinsatzmittel"/>
+        <untitled-ontology-2:nummer>6.4.7</untitled-ontology-2:nummer>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#VerschüttetePerson -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#VerschüttetePerson">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Person"/>
+        <untitled-ontology-2:nummer>10.9.5</untitled-ontology-2:nummer>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#VersorgungBrauchwasser -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#VersorgungBrauchwasser">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#VersorgungLogistik"/>
+        <untitled-ontology-2:nummer>3.4.5</untitled-ontology-2:nummer>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#VersorgungElektrizität -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#VersorgungElektrizität">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#VersorgungLogistik"/>
+        <untitled-ontology-2:nummer>3.4.6</untitled-ontology-2:nummer>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#VersorgungLogistik -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#VersorgungLogistik">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Aufgabe"/>
+        <untitled-ontology-2:nummer>3.4.1</untitled-ontology-2:nummer>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#VersorgungVerbrauchsgüterBetriebsstoffe -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#VersorgungVerbrauchsgüterBetriebsstoffe">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#VersorgungLogistik"/>
+        <untitled-ontology-2:nummer>3.4.3</untitled-ontology-2:nummer>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#VersorgungVerpflegung -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#VersorgungVerpflegung">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#VersorgungLogistik"/>
+        <untitled-ontology-2:nummer>3.4.2</untitled-ontology-2:nummer>
+    </owl:Class>
+    
+
+
     <!-- http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Versorgungsausfall -->
 
     <owl:Class rdf:about="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Versorgungsausfall">
@@ -533,10 +1394,37 @@ ehemals betroffenes Gebiet</untitled-ontology-2:synonyms>
     
 
 
+    <!-- http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Verwaltungsstufen -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Verwaltungsstufen">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Größenordnungen"/>
+        <untitled-ontology-2:nummer>4.3</untitled-ontology-2:nummer>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#VeterinärwesenTier -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#VeterinärwesenTier">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Aufgabe"/>
+        <untitled-ontology-2:nummer>3.5.1</untitled-ontology-2:nummer>
+    </owl:Class>
+    
+
+
     <!-- http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Vollbrand -->
 
     <owl:Class rdf:about="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Vollbrand">
         <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Brand"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Warnen -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Warnen">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Aufgabe"/>
+        <untitled-ontology-2:nummer>3.6.4</untitled-ontology-2:nummer>
     </owl:Class>
     
 
@@ -557,190 +1445,73 @@ ehemals betroffenes Gebiet</untitled-ontology-2:synonyms>
     
 
 
+    <!-- http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Wasserfahrzeug -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Wasserfahrzeug">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Fahrzeug"/>
+        <untitled-ontology-2:nummer>6.2.1</untitled-ontology-2:nummer>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Wasserrettung -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Wasserrettung">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Aufgabe"/>
+        <untitled-ontology-2:nummer>3.1.15</untitled-ontology-2:nummer>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#WasserversorgungFörderung -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#WasserversorgungFörderung">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Aufgabe"/>
+        <untitled-ontology-2:nummer>3.1.3</untitled-ontology-2:nummer>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Wechselladerfahrzeug -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Wechselladerfahrzeug">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#LandgebundenesFahrzeug"/>
+        <untitled-ontology-2:nummer>6.1.4</untitled-ontology-2:nummer>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Zelt -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Zelt">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#SonstigeEinsatzmittel"/>
+        <untitled-ontology-2:nummer>6.4.9</untitled-ontology-2:nummer>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Zug -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Zug">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#TaktischeEinheiten"/>
+        <untitled-ontology-2:nummer>4.1.4</untitled-ontology-2:nummer>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Zugtrupp -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Zugtrupp">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#TaktischeEinheiten"/>
+        <untitled-ontology-2:nummer>4.1.5</untitled-ontology-2:nummer>
+    </owl:Class>
+    
+
+
     <!-- http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Zustand -->
 
     <owl:Class rdf:about="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Zustand">
         <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Attribute"/>
-    </owl:Class>
-    
-
-
-    <!-- http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#aBC_CBRN_Schutz -->
-
-    <owl:Class rdf:about="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#aBC_CBRN_Schutz">
-        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Aufgabe"/>
-        <untitled-ontology-2:nummer>3.1.18</untitled-ontology-2:nummer>
-    </owl:Class>
-    
-
-
-    <!-- http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#abteilung -->
-
-    <owl:Class rdf:about="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#abteilung">
-        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#taktischeVerbände"/>
-        <untitled-ontology-2:nummer>4.2.2</untitled-ontology-2:nummer>
-    </owl:Class>
-    
-
-
-    <!-- http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#anhänger -->
-
-    <owl:Class rdf:about="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#anhänger">
-        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#landgebundenesFahrzeug"/>
-        <untitled-ontology-2:nummer>6.1.6</untitled-ontology-2:nummer>
-    </owl:Class>
-    
-
-
-    <!-- http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#ausfallDerVersorgung -->
-
-    <owl:Class rdf:about="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#ausfallDerVersorgung">
-        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Fläche"/>
-        <untitled-ontology-2:nummer>1.9</untitled-ontology-2:nummer>
-    </owl:Class>
-    
-
-
-    <!-- http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#ausgangspunktBewegung -->
-
-    <owl:Class rdf:about="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#ausgangspunktBewegung">
-        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#richtungen_Bewegungen"/>
-        <untitled-ontology-2:nummer>7.3</untitled-ontology-2:nummer>
-    </owl:Class>
-    
-
-
-    <!-- http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#bagger -->
-
-    <owl:Class rdf:about="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#bagger">
-        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#landgebundenesFahrzeug"/>
-        <untitled-ontology-2:nummer>6.1.13</untitled-ontology-2:nummer>
-    </owl:Class>
-    
-
-
-    <!-- http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#beleuchtung -->
-
-    <owl:Class rdf:about="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#beleuchtung">
-        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Aufgabe"/>
-        <untitled-ontology-2:nummer>3.1.11</untitled-ontology-2:nummer>
-    </owl:Class>
-    
-
-
-    <!-- http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#bereitschaft -->
-
-    <owl:Class rdf:about="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#bereitschaft">
-        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#taktischeVerbände"/>
-        <untitled-ontology-2:nummer>4.2.1</untitled-ontology-2:nummer>
-    </owl:Class>
-    
-
-
-    <!-- http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#bergung -->
-
-    <owl:Class rdf:about="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#bergung">
-        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Aufgabe"/>
-        <untitled-ontology-2:nummer>3.1.6</untitled-ontology-2:nummer>
-    </owl:Class>
-    
-
-
-    <!-- http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#beseitgenVonWasserschäden -->
-
-    <owl:Class rdf:about="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#beseitgenVonWasserschäden">
-        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Aufgabe"/>
-        <untitled-ontology-2:nummer>3.1.16</untitled-ontology-2:nummer>
-    </owl:Class>
-    
-
-
-    <!-- http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#betreuung -->
-
-    <owl:Class rdf:about="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#betreuung">
-        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Aufgabe"/>
-        <untitled-ontology-2:nummer>3.3.1</untitled-ontology-2:nummer>
-    </owl:Class>
-    
-
-
-    <!-- http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#bewegungInZweiRichtungen -->
-
-    <owl:Class rdf:about="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#bewegungInZweiRichtungen">
-        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#richtungen_Bewegungen"/>
-        <untitled-ontology-2:nummer>7.5</untitled-ontology-2:nummer>
-    </owl:Class>
-    
-
-
-    <!-- http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#bezirk -->
-
-    <owl:Class rdf:about="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#bezirk">
-        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#verwaltungsstufen"/>
-        <untitled-ontology-2:nummer>4.3.3</untitled-ontology-2:nummer>
-    </owl:Class>
-    
-
-
-    <!-- http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#brauchwasser -->
-
-    <owl:Class rdf:about="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#brauchwasser">
-        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#sonstigeEinsatzmittel"/>
-        <untitled-ontology-2:nummer>6.4.5</untitled-ontology-2:nummer>
-    </owl:Class>
-    
-
-
-    <!-- http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#bundes_Polizei_Zoll -->
-
-    <owl:Class rdf:about="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#bundes_Polizei_Zoll">
-        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#organisation"/>
-        <untitled-ontology-2:nummer>2.5</untitled-ontology-2:nummer>
-    </owl:Class>
-    
-
-
-    <!-- http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#bundesrepublikDeutschland -->
-
-    <owl:Class rdf:about="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#bundesrepublikDeutschland">
-        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#verwaltungsstufen"/>
-        <untitled-ontology-2:nummer>4.3.5</untitled-ontology-2:nummer>
-    </owl:Class>
-    
-
-
-    <!-- http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#bundeswehr -->
-
-    <owl:Class rdf:about="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#bundeswehr">
-        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#organisation"/>
-        <untitled-ontology-2:nummer>2.7</untitled-ontology-2:nummer>
-    </owl:Class>
-    
-
-
-    <!-- http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#container -->
-
-    <owl:Class rdf:about="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#container">
-        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#landgebundenesFahrzeug"/>
-        <untitled-ontology-2:nummer>6.1.5</untitled-ontology-2:nummer>
-    </owl:Class>
-    
-
-
-    <!-- http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#deichverteidigung -->
-
-    <owl:Class rdf:about="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#deichverteidigung">
-        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Aufgabe"/>
-        <untitled-ontology-2:nummer>3.1.17</untitled-ontology-2:nummer>
-    </owl:Class>
-    
-
-
-    <!-- http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#dekontamination -->
-
-    <owl:Class rdf:about="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#dekontamination">
-        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Aufgabe"/>
-        <untitled-ontology-2:nummer>3.1.20</untitled-ontology-2:nummer>
     </owl:Class>
     
 
@@ -751,159 +1522,7 @@ ehemals betroffenes Gebiet</untitled-ontology-2:synonyms>
         <owl:equivalentClass rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#75ProzentAusfall"/>
         <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#SchwereAktiviät"/>
         <untitled-ontology-2:nummer>7.12</untitled-ontology-2:nummer>
-    </owl:Class>
-    
-
-
-    <!-- http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#dürregebiet -->
-
-    <owl:Class rdf:about="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#dürregebiet">
-        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Fläche"/>
-        <untitled-ontology-2:nummer>1.8</untitled-ontology-2:nummer>
-    </owl:Class>
-    
-
-
-    <!-- http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#ehemalsBetroffenesGebiet -->
-
-    <owl:Class rdf:about="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#ehemalsBetroffenesGebiet">
-        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Fläche"/>
-        <untitled-ontology-2:nummer>1.14</untitled-ontology-2:nummer>
-    </owl:Class>
-    
-
-
-    <!-- http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#einrichtungDerFührung -->
-
-    <owl:Class rdf:about="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#einrichtungDerFührung">
-        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#organisation"/>
-        <untitled-ontology-2:nummer>2.4</untitled-ontology-2:nummer>
-    </owl:Class>
-    
-
-
-    <!-- http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#einsatzVonLuftfahrzeugen -->
-
-    <owl:Class rdf:about="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#einsatzVonLuftfahrzeugen">
-        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Aufgabe"/>
-        <untitled-ontology-2:nummer>3.1.12</untitled-ontology-2:nummer>
-    </owl:Class>
-    
-
-
-    <!-- http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#einsatzVonWasserfahrzeugen -->
-
-    <owl:Class rdf:about="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#einsatzVonWasserfahrzeugen">
-        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Aufgabe"/>
-        <untitled-ontology-2:nummer>3.1.13</untitled-ontology-2:nummer>
-    </owl:Class>
-    
-
-
-    <!-- http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#einspurigesKraftfahrzeug -->
-
-    <owl:Class rdf:about="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#einspurigesKraftfahrzeug">
-        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#landgebundenesFahrzeug"/>
-        <untitled-ontology-2:nummer>6.1.2</untitled-ontology-2:nummer>
-    </owl:Class>
-    
-
-
-    <!-- http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#endpunktBewegung -->
-
-    <owl:Class rdf:about="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#endpunktBewegung">
-        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#richtungen_Bewegungen"/>
-        <untitled-ontology-2:nummer>7.4</untitled-ontology-2:nummer>
-    </owl:Class>
-    
-
-
-    <!-- http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#erkundung -->
-
-    <owl:Class rdf:about="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#erkundung">
-        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Aufgabe"/>
-        <untitled-ontology-2:nummer>3.6.3</untitled-ontology-2:nummer>
-    </owl:Class>
-    
-
-
-    <!-- http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#europäischeUnion -->
-
-    <owl:Class rdf:about="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#europäischeUnion">
-        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#verwaltungsstufen"/>
-        <untitled-ontology-2:nummer>4.3.6</untitled-ontology-2:nummer>
-    </owl:Class>
-    
-
-
-    <!-- http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#fahrrad -->
-
-    <owl:Class rdf:about="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#fahrrad">
-        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#landgebundenesFahrzeug"/>
-        <untitled-ontology-2:nummer>6.1.10</untitled-ontology-2:nummer>
-    </owl:Class>
-    
-
-
-    <!-- http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#fernmeldewesen -->
-
-    <owl:Class rdf:about="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#fernmeldewesen">
-        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Aufgabe"/>
-        <untitled-ontology-2:nummer>3.6.2</untitled-ontology-2:nummer>
-    </owl:Class>
-    
-
-
-    <!-- http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#feuerwehr -->
-
-    <owl:Class rdf:about="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#feuerwehr">
-        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#organisation"/>
-        <untitled-ontology-2:nummer>2.1</untitled-ontology-2:nummer>
-    </owl:Class>
-    
-
-
-    <!-- http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#flugzeug -->
-
-    <owl:Class rdf:about="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#flugzeug">
-        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#luftfahrzeug"/>
-        <untitled-ontology-2:nummer>6.3.1</untitled-ontology-2:nummer>
-    </owl:Class>
-    
-
-
-    <!-- http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#führung -->
-
-    <owl:Class rdf:about="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#führung">
-        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Aufgabe"/>
-        <untitled-ontology-2:nummer>3.6.1</untitled-ontology-2:nummer>
-    </owl:Class>
-    
-
-
-    <!-- http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#gemeinde_kreisangehörigeStadt -->
-
-    <owl:Class rdf:about="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#gemeinde_kreisangehörigeStadt">
-        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#verwaltungsstufen"/>
-        <untitled-ontology-2:nummer>4.3.1</untitled-ontology-2:nummer>
-    </owl:Class>
-    
-
-
-    <!-- http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#gerettetePerson -->
-
-    <owl:Class rdf:about="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#gerettetePerson">
-        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#person"/>
-        <untitled-ontology-2:nummer>10.9.6</untitled-ontology-2:nummer>
-    </owl:Class>
-    
-
-
-    <!-- http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#gerichteteBewegung -->
-
-    <owl:Class rdf:about="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#gerichteteBewegung">
-        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#richtungen_Bewegungen"/>
-        <untitled-ontology-2:nummer>7.2</untitled-ontology-2:nummer>
+        <untitled-ontology-2:synonyms>75% Ausfall</untitled-ontology-2:synonyms>
     </owl:Class>
     
 
@@ -914,194 +1533,7 @@ ehemals betroffenes Gebiet</untitled-ontology-2:synonyms>
         <owl:equivalentClass rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#25ProzentAusfall"/>
         <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#SchwereAktiviät"/>
         <untitled-ontology-2:nummer>7.10</untitled-ontology-2:nummer>
-    </owl:Class>
-    
-
-
-    <!-- http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#geräte -->
-
-    <owl:Class rdf:about="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#geräte">
-        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#sonstigeEinsatzmittel"/>
-        <untitled-ontology-2:nummer>6.4.10</untitled-ontology-2:nummer>
-    </owl:Class>
-    
-
-
-    <!-- http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#gesundheitswesen -->
-
-    <owl:Class rdf:about="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#gesundheitswesen">
-        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Aufgabe"/>
-        <untitled-ontology-2:nummer>3.2.1</untitled-ontology-2:nummer>
-    </owl:Class>
-    
-
-
-    <!-- http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#großverband -->
-
-    <owl:Class rdf:about="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#großverband">
-        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#taktischeVerbände"/>
-        <untitled-ontology-2:nummer>4.2.3</untitled-ontology-2:nummer>
-    </owl:Class>
-    
-
-
-    <!-- http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#gruppe -->
-
-    <owl:Class rdf:about="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#gruppe">
-        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#taktischeEinheiten"/>
-        <untitled-ontology-2:nummer>4.1.3</untitled-ontology-2:nummer>
-    </owl:Class>
-    
-
-
-    <!-- http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#größenordnungen -->
-
-    <owl:Class rdf:about="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#größenordnungen">
-        <untitled-ontology-2:nummer>4</untitled-ontology-2:nummer>
-    </owl:Class>
-    
-
-
-    <!-- http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#hebegerät -->
-
-    <owl:Class rdf:about="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#hebegerät">
-        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#landgebundenesFahrzeug"/>
-        <untitled-ontology-2:nummer>6.1.12</untitled-ontology-2:nummer>
-    </owl:Class>
-    
-
-
-    <!-- http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#hebenVonLasten -->
-
-    <owl:Class rdf:about="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#hebenVonLasten">
-        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Aufgabe"/>
-        <untitled-ontology-2:nummer>3.1.5</untitled-ontology-2:nummer>
-    </owl:Class>
-    
-
-
-    <!-- http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#hilfsorganisation -->
-
-    <owl:Class rdf:about="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#hilfsorganisation">
-        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#organisation"/>
-        <untitled-ontology-2:nummer>2.3</untitled-ontology-2:nummer>
-    </owl:Class>
-    
-
-
-    <!-- http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#hubschrauber -->
-
-    <owl:Class rdf:about="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#hubschrauber">
-        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#luftfahrzeug"/>
-        <untitled-ontology-2:nummer>6.3.2</untitled-ontology-2:nummer>
-    </owl:Class>
-    
-
-
-    <!-- http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#instandhaltung_setzung -->
-
-    <owl:Class rdf:about="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#instandhaltung_setzung">
-        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#versorgung"/>
-        <untitled-ontology-2:nummer>3.4.7</untitled-ontology-2:nummer>
-    </owl:Class>
-    
-
-
-    <!-- http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#kampfmittelräumung -->
-
-    <owl:Class rdf:about="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#kampfmittelräumung">
-        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Aufgabe"/>
-        <untitled-ontology-2:nummer>3.1.8</untitled-ontology-2:nummer>
-    </owl:Class>
-    
-
-
-    <!-- http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#katSAlarm -->
-
-    <owl:Class rdf:about="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#katSAlarm">
-        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Fläche"/>
-        <untitled-ontology-2:nummer>1.15</untitled-ontology-2:nummer>
-    </owl:Class>
-    
-
-
-    <!-- http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#kettenfahrzeug -->
-
-    <owl:Class rdf:about="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#kettenfahrzeug">
-        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#landgebundenesFahrzeug"/>
-        <untitled-ontology-2:nummer>6.1.8</untitled-ontology-2:nummer>
-    </owl:Class>
-    
-
-
-    <!-- http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#kraftrad -->
-
-    <owl:Class rdf:about="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#kraftrad">
-        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#landgebundenesFahrzeug"/>
-        <untitled-ontology-2:nummer>6.1.9</untitled-ontology-2:nummer>
-    </owl:Class>
-    
-
-
-    <!-- http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#kreis_kreisfreieStadt -->
-
-    <owl:Class rdf:about="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#kreis_kreisfreieStadt">
-        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#verwaltungsstufen"/>
-        <untitled-ontology-2:nummer>4.3.2</untitled-ontology-2:nummer>
-    </owl:Class>
-    
-
-
-    <!-- http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#landgebundenesFahrzeug -->
-
-    <owl:Class rdf:about="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#landgebundenesFahrzeug">
-        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Fahrzeug"/>
-        <untitled-ontology-2:nummer>6.1.1</untitled-ontology-2:nummer>
-    </owl:Class>
-    
-
-
-    <!-- http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#lautsprecher -->
-
-    <owl:Class rdf:about="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#lautsprecher">
-        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#sonstigeEinsatzmittel"/>
-        <untitled-ontology-2:nummer>6.4.2</untitled-ontology-2:nummer>
-    </owl:Class>
-    
-
-
-    <!-- http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#luftfahrzeug -->
-
-    <owl:Class rdf:about="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#luftfahrzeug">
-        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Fahrzeug"/>
-        <untitled-ontology-2:nummer>6.3</untitled-ontology-2:nummer>
-    </owl:Class>
-    
-
-
-    <!-- http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#löscheinsatz -->
-
-    <owl:Class rdf:about="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#löscheinsatz">
-        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Aufgabe"/>
-        <untitled-ontology-2:nummer>3.1.1</untitled-ontology-2:nummer>
-    </owl:Class>
-    
-
-
-    <!-- http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#mehrspurigesKraftfahrzeug -->
-
-    <owl:Class rdf:about="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#mehrspurigesKraftfahrzeug">
-        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#landgebundenesFahrzeug"/>
-        <untitled-ontology-2:nummer>6.1.2</untitled-ontology-2:nummer>
-    </owl:Class>
-    
-
-
-    <!-- http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#messen_Spüren -->
-
-    <owl:Class rdf:about="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#messen_Spüren">
-        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Aufgabe"/>
-        <untitled-ontology-2:nummer>3.1.19</untitled-ontology-2:nummer>
+        <untitled-ontology-2:synonyms>25% Ausfall</untitled-ontology-2:synonyms>
     </owl:Class>
     
 
@@ -1111,174 +1543,8 @@ ehemals betroffenes Gebiet</untitled-ontology-2:synonyms>
     <owl:Class rdf:about="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#moderatErhöhteAktivität">
         <owl:equivalentClass rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#50ProzentAusfall"/>
         <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#SchwereAktiviät"/>
-    </owl:Class>
-    
-
-
-    <!-- http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#organisation -->
-
-    <owl:Class rdf:about="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#organisation">
-        <untitled-ontology-2:nummer>2</untitled-ontology-2:nummer>
-    </owl:Class>
-    
-
-
-    <!-- http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#ortenMitRettungshunden -->
-
-    <owl:Class rdf:about="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#ortenMitRettungshunden">
-        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Aufgabe"/>
-        <untitled-ontology-2:nummer>3.1.14</untitled-ontology-2:nummer>
-    </owl:Class>
-    
-
-
-    <!-- http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#ortsfestesDing -->
-
-    <owl:Class rdf:about="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#ortsfestesDing">
-        <untitled-ontology-2:nummer>1.19</untitled-ontology-2:nummer>
-    </owl:Class>
-    
-
-
-    <!-- http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#person -->
-
-    <owl:Class rdf:about="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#person">
-        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#BasisEinheiten"/>
-        <untitled-ontology-2:nummer>1.4</untitled-ontology-2:nummer>
-    </owl:Class>
-    
-
-
-    <!-- http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#rettenAusHöhenUndTiefen -->
-
-    <owl:Class rdf:about="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#rettenAusHöhenUndTiefen">
-        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Aufgabe"/>
-        <untitled-ontology-2:nummer>3.1.2</untitled-ontology-2:nummer>
-    </owl:Class>
-    
-
-
-    <!-- http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#richtungVortragEinesEinsatzes -->
-
-    <owl:Class rdf:about="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#richtungVortragEinesEinsatzes">
-        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#richtungen_Bewegungen"/>
-        <untitled-ontology-2:nummer>7.1</untitled-ontology-2:nummer>
-    </owl:Class>
-    
-
-
-    <!-- http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#richtungen_Bewegungen -->
-
-    <owl:Class rdf:about="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#richtungen_Bewegungen">
-        <untitled-ontology-2:nummer>7</untitled-ontology-2:nummer>
-    </owl:Class>
-    
-
-
-    <!-- http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#räumen -->
-
-    <owl:Class rdf:about="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#räumen">
-        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Aufgabe"/>
-        <untitled-ontology-2:nummer>3.1.7</untitled-ontology-2:nummer>
-    </owl:Class>
-    
-
-
-    <!-- http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#räumgerät -->
-
-    <owl:Class rdf:about="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#räumgerät">
-        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#landgebundenesFahrzeug"/>
-        <untitled-ontology-2:nummer>6.1.11</untitled-ontology-2:nummer>
-    </owl:Class>
-    
-
-
-    <!-- http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#sammeln -->
-
-    <owl:Class rdf:about="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#sammeln">
-        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#richtungen_Bewegungen"/>
-        <untitled-ontology-2:nummer>7.8</untitled-ontology-2:nummer>
-    </owl:Class>
-    
-
-
-    <!-- http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#schienefahrzeug -->
-
-    <owl:Class rdf:about="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#schienefahrzeug">
-        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#landgebundenesFahrzeug"/>
-        <untitled-ontology-2:nummer>6.1.7</untitled-ontology-2:nummer>
-    </owl:Class>
-    
-
-
-    <!-- http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#schlachten -->
-
-    <owl:Class rdf:about="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#schlachten">
-        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Aufgabe"/>
-        <untitled-ontology-2:nummer>3.5.2</untitled-ontology-2:nummer>
-    </owl:Class>
-    
-
-
-    <!-- http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#sirene -->
-
-    <owl:Class rdf:about="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#sirene">
-        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#sonstigeEinsatzmittel"/>
-        <untitled-ontology-2:nummer>6.4.1</untitled-ontology-2:nummer>
-    </owl:Class>
-    
-
-
-    <!-- http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#sonstigeEinrichtung -->
-
-    <owl:Class rdf:about="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#sonstigeEinrichtung">
-        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#organisation"/>
-        <untitled-ontology-2:nummer>2.6</untitled-ontology-2:nummer>
-    </owl:Class>
-    
-
-
-    <!-- http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#sonstigeEinsatzmittel -->
-
-    <owl:Class rdf:about="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#sonstigeEinsatzmittel">
-        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Gegenstände"/>
-        <untitled-ontology-2:nummer>6.4</untitled-ontology-2:nummer>
-    </owl:Class>
-    
-
-
-    <!-- http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#sonstigesSchadensgebiet -->
-
-    <owl:Class rdf:about="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#sonstigesSchadensgebiet">
-        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Fläche"/>
-        <untitled-ontology-2:nummer>1.10</untitled-ontology-2:nummer>
-    </owl:Class>
-    
-
-
-    <!-- http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#sprengen -->
-
-    <owl:Class rdf:about="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#sprengen">
-        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Aufgabe"/>
-        <untitled-ontology-2:nummer>3.1.9</untitled-ontology-2:nummer>
-    </owl:Class>
-    
-
-
-    <!-- http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#sprengmittel -->
-
-    <owl:Class rdf:about="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#sprengmittel">
-        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#sonstigeEinsatzmittel"/>
-        <untitled-ontology-2:nummer>6.4.3</untitled-ontology-2:nummer>
-    </owl:Class>
-    
-
-
-    <!-- http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#staffel -->
-
-    <owl:Class rdf:about="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#staffel">
-        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#taktischeEinheiten"/>
-        <untitled-ontology-2:nummer>4.1.2</untitled-ontology-2:nummer>
+        <untitled-ontology-2:nummer>7.11</untitled-ontology-2:nummer>
+        <untitled-ontology-2:synonyms>50% Ausfall</untitled-ontology-2:synonyms>
     </owl:Class>
     
 
@@ -1288,267 +1554,25 @@ ehemals betroffenes Gebiet</untitled-ontology-2:synonyms>
     <owl:Class rdf:about="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#starkErhöhteAktivität">
         <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#SchwereAktiviät"/>
         <untitled-ontology-2:nummer>7.13</untitled-ontology-2:nummer>
+        <untitled-ontology-2:synonyms>Totalausfall</untitled-ontology-2:synonyms>
     </owl:Class>
     
 
 
-    <!-- http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#taktischeEinheiten -->
+    <!-- http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#ÄrztlicheVersorgung -->
 
-    <owl:Class rdf:about="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#taktischeEinheiten">
-        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#größenordnungen"/>
-        <untitled-ontology-2:nummer>4.1</untitled-ontology-2:nummer>
-    </owl:Class>
-    
-
-
-    <!-- http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#taktischeVerbände -->
-
-    <owl:Class rdf:about="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#taktischeVerbände">
-        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#größenordnungen"/>
-        <untitled-ontology-2:nummer>4.2</untitled-ontology-2:nummer>
-    </owl:Class>
-    
-
-
-    <!-- http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#technischeHilfeleistung -->
-
-    <owl:Class rdf:about="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#technischeHilfeleistung">
+    <owl:Class rdf:about="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#ÄrztlicheVersorgung">
         <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Aufgabe"/>
-        <untitled-ontology-2:nummer>3.1.4</untitled-ontology-2:nummer>
+        <untitled-ontology-2:nummer>3.2.2</untitled-ontology-2:nummer>
     </owl:Class>
     
 
 
-    <!-- http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#technischesHilfwerk -->
+    <!-- http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Ölschadenbekämpfung -->
 
-    <owl:Class rdf:about="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#technischesHilfwerk">
-        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#organisation"/>
-        <untitled-ontology-2:nummer>2.2</untitled-ontology-2:nummer>
-    </owl:Class>
-    
-
-
-    <!-- http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#totePerson -->
-
-    <owl:Class rdf:about="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#totePerson">
-        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#person"/>
-        <untitled-ontology-2:nummer>10.9.3</untitled-ontology-2:nummer>
-    </owl:Class>
-    
-
-
-    <!-- http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#transport -->
-
-    <owl:Class rdf:about="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#transport">
+    <owl:Class rdf:about="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Ölschadenbekämpfung">
         <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Aufgabe"/>
-        <untitled-ontology-2:nummer>3.1.10</untitled-ontology-2:nummer>
-    </owl:Class>
-    
-
-
-    <!-- http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#trinkwasser -->
-
-    <owl:Class rdf:about="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#trinkwasser">
-        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#sonstigeEinsatzmittel"/>
-        <untitled-ontology-2:nummer>6.4.4</untitled-ontology-2:nummer>
-    </owl:Class>
-    
-
-
-    <!-- http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#trupp -->
-
-    <owl:Class rdf:about="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#trupp">
-        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#taktischeEinheiten"/>
-        <untitled-ontology-2:nummer>4.1.1</untitled-ontology-2:nummer>
-    </owl:Class>
-    
-
-
-    <!-- http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#unterbringung -->
-
-    <owl:Class rdf:about="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#unterbringung">
-        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Aufgabe"/>
-        <untitled-ontology-2:nummer>3.3.2</untitled-ontology-2:nummer>
-    </owl:Class>
-    
-
-
-    <!-- http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#verletztePerson -->
-
-    <owl:Class rdf:about="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#verletztePerson">
-        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#person"/>
-        <untitled-ontology-2:nummer>10.9.2</untitled-ontology-2:nummer>
-    </owl:Class>
-    
-
-
-    <!-- http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#vermisstePerson -->
-
-    <owl:Class rdf:about="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#vermisstePerson">
-        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#person"/>
-        <untitled-ontology-2:nummer>10.9.4</untitled-ontology-2:nummer>
-    </owl:Class>
-    
-
-
-    <!-- http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#verorgungElektrizität -->
-
-    <owl:Class rdf:about="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#verorgungElektrizität">
-        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#versorgung"/>
-        <untitled-ontology-2:nummer>3.4.6</untitled-ontology-2:nummer>
-    </owl:Class>
-    
-
-
-    <!-- http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#verorgungTrinkwasser -->
-
-    <owl:Class rdf:about="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#verorgungTrinkwasser">
-        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#versorgung"/>
-        <untitled-ontology-2:nummer>3.4.4</untitled-ontology-2:nummer>
-    </owl:Class>
-    
-
-
-    <!-- http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#verpflegung -->
-
-    <owl:Class rdf:about="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#verpflegung">
-        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#sonstigeEinsatzmittel"/>
-        <untitled-ontology-2:nummer>6.4.7</untitled-ontology-2:nummer>
-    </owl:Class>
-    
-
-
-    <!-- http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#verschüttetePerson -->
-
-    <owl:Class rdf:about="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#verschüttetePerson">
-        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#person"/>
-        <untitled-ontology-2:nummer>10.9.5</untitled-ontology-2:nummer>
-    </owl:Class>
-    
-
-
-    <!-- http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#versorgung -->
-
-    <owl:Class rdf:about="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#versorgung">
-        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Aufgabe"/>
-        <untitled-ontology-2:nummer>3.4.1</untitled-ontology-2:nummer>
-    </owl:Class>
-    
-
-
-    <!-- http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#versorgungBrauchwasser -->
-
-    <owl:Class rdf:about="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#versorgungBrauchwasser">
-        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#versorgung"/>
-        <untitled-ontology-2:nummer>3.4.5</untitled-ontology-2:nummer>
-    </owl:Class>
-    
-
-
-    <!-- http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#versorgungVerbrauchsgüterBetriebsstoffe -->
-
-    <owl:Class rdf:about="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#versorgungVerbrauchsgüterBetriebsstoffe">
-        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#versorgung"/>
-        <untitled-ontology-2:nummer>3.4.3</untitled-ontology-2:nummer>
-    </owl:Class>
-    
-
-
-    <!-- http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#versorgungVerpflegung -->
-
-    <owl:Class rdf:about="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#versorgungVerpflegung">
-        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#versorgung"/>
-        <untitled-ontology-2:nummer>3.4.2</untitled-ontology-2:nummer>
-    </owl:Class>
-    
-
-
-    <!-- http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#verwaltungsstufen -->
-
-    <owl:Class rdf:about="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#verwaltungsstufen">
-        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#größenordnungen"/>
-        <untitled-ontology-2:nummer>4.3</untitled-ontology-2:nummer>
-    </owl:Class>
-    
-
-
-    <!-- http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#veterinärwesen_Tier -->
-
-    <owl:Class rdf:about="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#veterinärwesen_Tier">
-        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Aufgabe"/>
-        <untitled-ontology-2:nummer>3.5.1</untitled-ontology-2:nummer>
-    </owl:Class>
-    
-
-
-    <!-- http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#warnen -->
-
-    <owl:Class rdf:about="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#warnen">
-        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Aufgabe"/>
-        <untitled-ontology-2:nummer>3.6.4</untitled-ontology-2:nummer>
-    </owl:Class>
-    
-
-
-    <!-- http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#wasserfahrzeug -->
-
-    <owl:Class rdf:about="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#wasserfahrzeug">
-        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Fahrzeug"/>
-        <untitled-ontology-2:nummer>6.2.1</untitled-ontology-2:nummer>
-    </owl:Class>
-    
-
-
-    <!-- http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#wasserrettung -->
-
-    <owl:Class rdf:about="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#wasserrettung">
-        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Aufgabe"/>
-        <untitled-ontology-2:nummer>3.1.15</untitled-ontology-2:nummer>
-    </owl:Class>
-    
-
-
-    <!-- http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#wasserversorgungFörderung -->
-
-    <owl:Class rdf:about="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#wasserversorgungFörderung">
-        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Aufgabe"/>
-        <untitled-ontology-2:nummer>3.1.3</untitled-ontology-2:nummer>
-    </owl:Class>
-    
-
-
-    <!-- http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#wechselladerfahrzeug -->
-
-    <owl:Class rdf:about="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#wechselladerfahrzeug">
-        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#landgebundenesFahrzeug"/>
-        <untitled-ontology-2:nummer>6.1.4</untitled-ontology-2:nummer>
-    </owl:Class>
-    
-
-
-    <!-- http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#zelt -->
-
-    <owl:Class rdf:about="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#zelt">
-        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#sonstigeEinsatzmittel"/>
-        <untitled-ontology-2:nummer>6.4.9</untitled-ontology-2:nummer>
-    </owl:Class>
-    
-
-
-    <!-- http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#zug -->
-
-    <owl:Class rdf:about="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#zug">
-        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#taktischeEinheiten"/>
-        <untitled-ontology-2:nummer>4.1.4</untitled-ontology-2:nummer>
-    </owl:Class>
-    
-
-
-    <!-- http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#zugtrupp -->
-
-    <owl:Class rdf:about="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#zugtrupp">
-        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#taktischeEinheiten"/>
-        <untitled-ontology-2:nummer>4.1.5</untitled-ontology-2:nummer>
+        <untitled-ontology-2:nummer>3.1.21</untitled-ontology-2:nummer>
     </owl:Class>
     
 
@@ -1562,29 +1586,12 @@ ehemals betroffenes Gebiet</untitled-ontology-2:synonyms>
     
 
 
-    <!-- http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#ärztlicheVersorgung -->
-
-    <owl:Class rdf:about="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#ärztlicheVersorgung">
-        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Aufgabe"/>
-        <untitled-ontology-2:nummer>3.2.2</untitled-ontology-2:nummer>
-    </owl:Class>
-    
-
-
-    <!-- http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#ölschadenbekämpfung -->
-
-    <owl:Class rdf:about="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#ölschadenbekämpfung">
-        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Aufgabe"/>
-        <untitled-ontology-2:nummer>3.1.21</untitled-ontology-2:nummer>
-    </owl:Class>
-    
-
-
     <!-- http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#25ProzentAusfall -->
 
     <owl:Class rdf:about="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#25ProzentAusfall">
         <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#SchwereAktiviät"/>
         <untitled-ontology-2:nummer>7.10</untitled-ontology-2:nummer>
+        <untitled-ontology-2:synonyms>geringfügige Aktivität</untitled-ontology-2:synonyms>
     </owl:Class>
     
 
@@ -1594,6 +1601,7 @@ ehemals betroffenes Gebiet</untitled-ontology-2:synonyms>
     <owl:Class rdf:about="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#50ProzentAusfall">
         <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#SchwereAktiviät"/>
         <untitled-ontology-2:nummer>7.11</untitled-ontology-2:nummer>
+        <untitled-ontology-2:synonyms>moderat erhöhte Akktivität</untitled-ontology-2:synonyms>
     </owl:Class>
     
 
@@ -1603,10 +1611,11 @@ ehemals betroffenes Gebiet</untitled-ontology-2:synonyms>
     <owl:Class rdf:about="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#75ProzentAusfall">
         <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#SchwereAktiviät"/>
         <untitled-ontology-2:nummer>7.12</untitled-ontology-2:nummer>
+        <untitled-ontology-2:synonyms>deutlich erhöhte Aktivität</untitled-ontology-2:synonyms>
     </owl:Class>
 </rdf:RDF>
 
 
 
-<!-- Generated by the OWL API (version 4.5.9.2019-02-01T07:24:44Z) https://github.com/owlcs/owlapi -->
+<!-- Generated by the OWL API (version 4.5.26.2023-07-17T20:34:13Z) https://github.com/owlcs/owlapi -->
 
