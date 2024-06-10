@@ -101,6 +101,9 @@
     <owl:Class rdf:about="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#ABC_CBRN_Schutz">
         <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Aufgabe"/>
         <untitled-ontology-2:nummer>3.1.18</untitled-ontology-2:nummer>
+        <untitled-ontology-2:synonyms>Gefahrstoffeinsatz</untitled-ontology-2:synonyms>
+        <rdfs:isDefinedBy>Als ABC-Schutz bezeichnet man den Schutz vor atomaren, biologischen und chemischen Gefahren einschließlich ABC-Waffen oder Gefahrgutunfällen, beispielsweise direkt durch ABC-Schutzmasken, Schutzräume und Bunkeranlagen, aber auch weiter gefasst durch Abspüren gefährdeter und Abgrenzen kontaminierter Bereiche.
+Im deutschsprachigen Raum gebräuchliche Alternativbezeichnungen zum Akronym „ABC“ sind:</rdfs:isDefinedBy>
     </owl:Class>
     
 
@@ -110,6 +113,7 @@
     <owl:Class rdf:about="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Abteilung">
         <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#TaktischeVerbände"/>
         <untitled-ontology-2:nummer>4.2.2</untitled-ontology-2:nummer>
+        <rdfs:isDefinedBy>Verband II = Abteilung (&gt; 2 Bereitschaften)</rdfs:isDefinedBy>
     </owl:Class>
     
 
@@ -137,6 +141,7 @@
 
     <owl:Class rdf:about="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Angeschlagen">
         <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Beeinträchtigung"/>
+        <rdfs:isDefinedBy>beschädigt</rdfs:isDefinedBy>
     </owl:Class>
     
 
@@ -146,6 +151,7 @@
     <owl:Class rdf:about="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Anhänger">
         <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#LandgebundenesFahrzeug"/>
         <untitled-ontology-2:nummer>6.1.6</untitled-ontology-2:nummer>
+        <rdfs:isDefinedBy>angehängter Wagen ohne eigenen Antrieb</rdfs:isDefinedBy>
     </owl:Class>
     
 
@@ -197,6 +203,7 @@
     <owl:Class rdf:about="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Bagger">
         <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#LandgebundenesFahrzeug"/>
         <untitled-ontology-2:nummer>6.1.13</untitled-ontology-2:nummer>
+        <rdfs:isDefinedBy>große Baumaschine zum Abtragen von Erdreich o. Ä.</rdfs:isDefinedBy>
     </owl:Class>
     
 
@@ -241,6 +248,7 @@ Führungsstelle im Einsatz</untitled-ontology-2:synonyms>
     <owl:Class rdf:about="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Bereitschaft">
         <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#TaktischeVerbände"/>
         <untitled-ontology-2:nummer>4.2.1</untitled-ontology-2:nummer>
+        <rdfs:isDefinedBy>Verband I = Bereitschaft (&gt; 2 Züge)</rdfs:isDefinedBy>
     </owl:Class>
     
 
@@ -250,6 +258,9 @@ Führungsstelle im Einsatz</untitled-ontology-2:synonyms>
     <owl:Class rdf:about="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Bergung">
         <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Aufgabe"/>
         <untitled-ontology-2:nummer>3.1.6</untitled-ontology-2:nummer>
+        <rdfs:isDefinedBy>Befreiung von Lebewesen (Mensch und Tier) aus einer nicht lebensbedrohlichen Lage, die jedoch ihre Bewegungsfreiheit einschränkt.
+Befreiung und Sicherstellung von toten bzw. leblosen Personen oder Tieren oder von gefährdeten Sachwerten (Kunstwerke, Gasflaschen etc.) aus dem Gefahrenbereich
+Befreiung und Sicherung von Personen und Sachgütern.</rdfs:isDefinedBy>
     </owl:Class>
     
 
@@ -268,6 +279,8 @@ Führungsstelle im Einsatz</untitled-ontology-2:synonyms>
     <owl:Class rdf:about="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Betreuung">
         <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Aufgabe"/>
         <untitled-ontology-2:nummer>3.3.1</untitled-ontology-2:nummer>
+        <rdfs:isDefinedBy>Auftrag des Betreuungsdienstes ist es, bei Störungen oder Ausfall gesellschaftlicher, sozialer oder medizinischer Strukturen, Menschen in Notlagen, die jedoch keiner sofortigen akut- medizinischen Behandlung bedürfen, Hilfe anzubieten. Der Betreuungsdienst ergänzt und unterstützt auch die Wohlfahrts- und Sozialarbeit im Rahmen des Komplexen Hilfeleistungssystems. Ziel ist die schnellstmögliche Rückkehr zu alltäglichen Lebensumständen bei Erhalt oder zur Wiederherstellung des körperlichen, geistigen sowie sozialen Wohlbefindens der Betroffenen. Die Eigenhilfe und Selbstbestimmung der Betroffenen ist besonders in den Vordergrund zu
+stellen und zu fördern</rdfs:isDefinedBy>
     </owl:Class>
     
 
@@ -277,6 +290,7 @@ Führungsstelle im Einsatz</untitled-ontology-2:synonyms>
     <owl:Class rdf:about="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#BetriebsstoffeVerbrauchsgüter">
         <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#SonstigeEinsatzmittel"/>
         <untitled-ontology-2:nummer>6.4.6</untitled-ontology-2:nummer>
+        <rdfs:isDefinedBy>Betriebsstoffe werden im Herstellungsprozess verbraucht und gehen nicht in das Erzeugnis ein</rdfs:isDefinedBy>
     </owl:Class>
     
 
@@ -295,6 +309,7 @@ Führungsstelle im Einsatz</untitled-ontology-2:synonyms>
     <owl:Class rdf:about="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Bezirk">
         <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Verwaltungsstufen"/>
         <untitled-ontology-2:nummer>4.3.3</untitled-ontology-2:nummer>
+        <rdfs:isDefinedBy>abgegrenztes Gebiet, einen Landstrich, eine Region, insbesondere aber eine hierarchische Gliederungstufe der Verwaltungsgliederung.</rdfs:isDefinedBy>
     </owl:Class>
     
 
@@ -311,6 +326,11 @@ Führungsstelle im Einsatz</untitled-ontology-2:synonyms>
 
     <owl:Class rdf:about="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Brand">
         <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#GefahrTyp"/>
+        <untitled-ontology-2:synonyms>Schadensfeuer</untitled-ontology-2:synonyms>
+        <rdfs:isDefinedBy>Als Brand gilt ein mit einer Lichterscheinung (Feuer, Flamme, Glut, Glimmen, Funken) verbundener Verbrennungs-, Seng- oder Schmelzvorgang, der ohne einen bestimmungsgemäßen Herd entstanden ist oder ihn unkontrolliert verlassen hat und sich aus eigener Kraft auszubreiten vermag. Wenn sich ein Feuer unkontrolliert ausbreitet und Personen-, Sach- bzw. Umweltschäden anrichtet, wird es durch die Feuerwehr bekämpft.
+Ein Brand wird auch als Schadensfeuer bezeichnet.
+Bei einem Brand werden die brennbaren Materialien und Luftsauerstoff in Verbrennungsprodukte, Wärme und Licht umgewandelt.
+Dieser Prozess führt zu Verlusten des Brennstoffs (Verbrauch des Materials).</rdfs:isDefinedBy>
     </owl:Class>
     
 
@@ -320,6 +340,7 @@ Führungsstelle im Einsatz</untitled-ontology-2:synonyms>
     <owl:Class rdf:about="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Brauchwasser">
         <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#SonstigeEinsatzmittel"/>
         <untitled-ontology-2:nummer>6.4.5</untitled-ontology-2:nummer>
+        <rdfs:isDefinedBy>für gewerbliche oder industrielle Zwecke bestimmtes Wasser, das nicht als Trinkwasser geeignet ist</rdfs:isDefinedBy>
     </owl:Class>
     
 
@@ -330,6 +351,7 @@ Führungsstelle im Einsatz</untitled-ontology-2:synonyms>
         <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#OrtsfestesDing"/>
         <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#SonstigeEinsatzmittel"/>
         <untitled-ontology-2:nummer>6.4.11</untitled-ontology-2:nummer>
+        <rdfs:isDefinedBy>Bauwerk, das einen Verkehrsweg o. Ä. über ein natürliches oder künstliches Hindernis führt</rdfs:isDefinedBy>
     </owl:Class>
     
 
@@ -339,6 +361,7 @@ Führungsstelle im Einsatz</untitled-ontology-2:synonyms>
     <owl:Class rdf:about="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Bundesland">
         <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Verwaltungsstufen"/>
         <untitled-ontology-2:nummer>4.3.4</untitled-ontology-2:nummer>
+        <rdfs:isDefinedBy>einzelner Staat eines Bundesstaates</rdfs:isDefinedBy>
     </owl:Class>
     
 
@@ -366,6 +389,7 @@ Führungsstelle im Einsatz</untitled-ontology-2:synonyms>
     <owl:Class rdf:about="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Container">
         <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#LandgebundenesFahrzeug"/>
         <untitled-ontology-2:nummer>6.1.5</untitled-ontology-2:nummer>
+        <rdfs:isDefinedBy>Großraum-Behälter zur Lagerung und zum Transport von Gütern.</rdfs:isDefinedBy>
     </owl:Class>
     
 
@@ -375,6 +399,11 @@ Führungsstelle im Einsatz</untitled-ontology-2:synonyms>
     <owl:Class rdf:about="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Deichverteidigung">
         <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Aufgabe"/>
         <untitled-ontology-2:nummer>3.1.17</untitled-ontology-2:nummer>
+        <rdfs:isDefinedBy>Begreift alle Maßnahmen in sich, die zur Hochwasser- und Eisabwehr
+bzw. Gefahrenabwehr notwendig sind. Dazu dient der Personeneinsatz
+(Deichwachen, Hilfsmannschaften, Fachpersonal, Behördenbedienstete,
+Organisation, Ordnungskräfte) und der Mitteleinsatz (Deichverteidigungs-
+materialien, Fuhrpark).</rdfs:isDefinedBy>
     </owl:Class>
     
 
@@ -384,6 +413,7 @@ Führungsstelle im Einsatz</untitled-ontology-2:synonyms>
     <owl:Class rdf:about="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Dekontamination">
         <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Aufgabe"/>
         <untitled-ontology-2:nummer>3.1.20</untitled-ontology-2:nummer>
+        <rdfs:isDefinedBy>Entfernen von gefährlichen Verunreinigungen (Kontaminationen) von Personen, Objekten oder ungeschützten Flächen und gehört damit zum ABC-Schutz. Die Gefährdungen können dabei aus radioaktiven, biologischen oder chemischen Gründen sein.</rdfs:isDefinedBy>
     </owl:Class>
     
 
@@ -401,6 +431,7 @@ Führungsstelle im Einsatz</untitled-ontology-2:synonyms>
 
     <owl:Class rdf:about="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Dürre">
         <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#GefahrTyp"/>
+        <rdfs:isDefinedBy>extremer, über einen längeren Zeitraum vorherrschender Zustand, in dem weniger Wasser oder Niederschlag verfügbar ist als erforderlich.</rdfs:isDefinedBy>
     </owl:Class>
     
 
@@ -464,6 +495,7 @@ Führungsstelle im Einsatz</untitled-ontology-2:synonyms>
     <owl:Class rdf:about="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#EinspurigesKraftfahrzeug">
         <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#LandgebundenesFahrzeug"/>
         <untitled-ontology-2:nummer>6.1.2</untitled-ontology-2:nummer>
+        <rdfs:isDefinedBy>Als einspurige Fahrzeuge gelten jene, deren Räder nur in einer Ebene – also genau hintereinander – angeordnet sind</rdfs:isDefinedBy>
     </owl:Class>
     
 
@@ -489,6 +521,8 @@ Führungsstelle im Einsatz</untitled-ontology-2:synonyms>
 
     <owl:Class rdf:about="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Entstehungsbrand">
         <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Brand"/>
+        <rdfs:isDefinedBy>die erste Phase eines Brandes. Das Feuer ist noch lokal um die Brandausbruchstelle herum konzentriert. Benachbarte Teile fangen nur Feuer, wenn sie von den Flammen direkt erfaßt werden. Der Entstehungsbrand entwickelt sich in der Regel mit zunehmender Branddauer zum Vollbrand.
+Jeder Brand, sofern es sich um keine Brandstiftung handelt, beginnt mit einem Entstehungsbrand. Hierbei handelt es sich nicht selten um einen Schwelbrand, ausgelöst durch Defekte in elektrischen Geräten, vergessene Herdplatten, unbeaufsichtigte Kerzen oder ähnliches. Entstehungsbrände können meist ohne besonderes Löschgerät mit einem Eimer Wasser gelöscht werden, sie reichen jedoch aus um genügend Rauch zu produzieren, dass Personen dadurch ernsthaft gefährdet werden. Deshalb sollte auch schon bei einem Entstehungsbrand Atemschutz getragen werden.</rdfs:isDefinedBy>
     </owl:Class>
     
 
@@ -498,6 +532,7 @@ Führungsstelle im Einsatz</untitled-ontology-2:synonyms>
     <owl:Class rdf:about="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Erkundung">
         <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Aufgabe"/>
         <untitled-ontology-2:nummer>3.6.3</untitled-ontology-2:nummer>
+        <rdfs:isDefinedBy>Erkundung ist das Sammeln aller erreichbaren Informationen über Art, Umfang und Ursache der Gefahren und Schäden sowie über Möglichkeiten der Gefahrenabwehr und Schadensbeseitigung.</rdfs:isDefinedBy>
     </owl:Class>
     
 
@@ -516,6 +551,8 @@ Führungsstelle im Einsatz</untitled-ontology-2:synonyms>
     <owl:Class rdf:about="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Explosion">
         <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#GefahrTyp"/>
         <untitled-ontology-2:nummer>10.9.28</untitled-ontology-2:nummer>
+        <rdfs:isDefinedBy>Eine Explosion ist eine Oxidations- oder Zerfallsreaktion mit plötzlichem Anstieg der Temperatur und des Druckes. Dabei kommt es zu einer plötzlichen Volumenausdehnung von Gasen und der Freisetzung von großen Energiemengen auf kleinem Raum, zum Beispiel durch Sprengstoffe, explosionsfähige Atmosphäre oder aufgestaute Gase etwa in Vulkanen.
+Die plötzliche Volumenerweiterung verursacht eine Druckwelle, die bei einer idealen (von einer Punktquelle ausgehenden) Explosion durch das Modell der Detonationswelle beschrieben werden kann.</rdfs:isDefinedBy>
     </owl:Class>
     
 
@@ -524,6 +561,7 @@ Führungsstelle im Einsatz</untitled-ontology-2:synonyms>
 
     <owl:Class rdf:about="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Explosivstoffe">
         <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#GefahrTyp"/>
+        <rdfs:isDefinedBy>feste und flüssige Stoffe sowie Stoffgemische, die bei ausreichender energetischer Aktivierung eine bestimmte starke chemische Reaktion durchlaufen, bei der sich Wärmeenergie und Gase entwickeln. Explosivstoffe haben bei ihrer Reaktion eine heftige expandierende Wirkung, die erhebliche Zerstörungen anrichten kann; bei unsachgemäßem Umgang besteht Lebensgefahr.</rdfs:isDefinedBy>
     </owl:Class>
     
 
@@ -533,6 +571,7 @@ Führungsstelle im Einsatz</untitled-ontology-2:synonyms>
     <owl:Class rdf:about="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Fahrrad">
         <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#LandgebundenesFahrzeug"/>
         <untitled-ontology-2:nummer>6.1.10</untitled-ontology-2:nummer>
+        <rdfs:isDefinedBy>zweirädriges Fahrzeug, dessen Räder hintereinander angeordnet sind und das durch Treten der Pedale angetrieben wird</rdfs:isDefinedBy>
     </owl:Class>
     
 
@@ -559,6 +598,7 @@ Führungsstelle im Einsatz</untitled-ontology-2:synonyms>
     <owl:Class rdf:about="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Fernmeldewesen">
         <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Aufgabe"/>
         <untitled-ontology-2:nummer>3.6.2</untitled-ontology-2:nummer>
+        <rdfs:isDefinedBy>Herstellen und Betreiben von Funk- und Fernsprechverbindungen sowie das Bereitstellen und die Wartung der technischen Kommunikationsausstattung</rdfs:isDefinedBy>
     </owl:Class>
     
 
@@ -568,6 +608,7 @@ Führungsstelle im Einsatz</untitled-ontology-2:synonyms>
     <owl:Class rdf:about="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Feuerwehr">
         <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Organisation"/>
         <untitled-ontology-2:nummer>2.1</untitled-ontology-2:nummer>
+        <rdfs:isDefinedBy>Die Feuerwehr ist entweder eine berufsmäßige oder freiwillige Organisation, die i. d. R. von der betreffenden Gemeinde unterhalten wird, mit der Aufgabe, bei Bränden, Unfällen, Überschwemmungen und ähnlichen Ereignissen Hilfe zu leisten, d. h. Menschen, Tiere und Sachwerte zu retten sowie die Umwelt zu schützen, zu löschen, zu bergen und zu schützen, wobei der Menschenrettung Priorität zukommt.</rdfs:isDefinedBy>
     </owl:Class>
     
 
@@ -577,6 +618,7 @@ Führungsstelle im Einsatz</untitled-ontology-2:synonyms>
     <owl:Class rdf:about="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Flugzeug">
         <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Luftfahrzeug"/>
         <untitled-ontology-2:nummer>6.3.1</untitled-ontology-2:nummer>
+        <rdfs:isDefinedBy>Luftfahrzeug mit horizontal an den Seiten seines Rumpfes angebrachten Tragflächen</rdfs:isDefinedBy>
     </owl:Class>
     
 
@@ -596,6 +638,8 @@ Führungsstelle im Einsatz</untitled-ontology-2:synonyms>
     <owl:Class rdf:about="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Flächenbrand">
         <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Brand"/>
         <untitled-ontology-2:nummer>1.6</untitled-ontology-2:nummer>
+        <rdfs:isDefinedBy>Unter einem Flächenbrand versteht man ein Feuer, das sich über einen größeren Bereich ausbreitet. Vor allem in der Natur kommt es vor, dass sich ein kleines, räumlich sehr begrenztes Feuer zu einem Flächenbrand entwickelt. Je größer ein Flächenbrand ist, umso schwieriger wird die Bekämpfung durch die Feuerwehr. Bei großen Bränden auf einer sehr großen Fläche kann es sogar vorkommen, dass ein Löschen mit herkömmlichen Mitteln gar nicht mehr möglich ist. In einem solchen Fall beschränken sich die Heldfer dann darauf, ein weiteres Ausbreiten des Flächenbrandes zu vermeiden. 
+Unter Flächenbrand versteht man in der Feuerwehr ein Schadfeuer im Freien am Boden.</rdfs:isDefinedBy>
     </owl:Class>
     
 
@@ -636,6 +680,7 @@ Dienststelle</untitled-ontology-2:synonyms>
         <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#BasisEinheiten"/>
         <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#OrtsfestesDing"/>
         <untitled-ontology-2:nummer>1.20</untitled-ontology-2:nummer>
+        <rdfs:isDefinedBy>Bauwerk, das Räume einschließt, betreten werden kann und dem Aufenthalt von Menschen, Tieren oder der Lagerung von Sachen dient.</rdfs:isDefinedBy>
     </owl:Class>
     
 
@@ -724,6 +769,7 @@ Dienststelle</untitled-ontology-2:synonyms>
     <owl:Class rdf:about="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Großverband">
         <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#TaktischeVerbände"/>
         <untitled-ontology-2:nummer>4.2.3</untitled-ontology-2:nummer>
+        <rdfs:isDefinedBy>Verband III = Großverband (&gt; 2 Abteilungen)</rdfs:isDefinedBy>
     </owl:Class>
     
 
@@ -733,6 +779,7 @@ Dienststelle</untitled-ontology-2:synonyms>
     <owl:Class rdf:about="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Gruppe">
         <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#TaktischeEinheiten"/>
         <untitled-ontology-2:nummer>4.1.3</untitled-ontology-2:nummer>
+        <rdfs:isDefinedBy>Taktische Einheit, bestehend aus 9 Personen</rdfs:isDefinedBy>
     </owl:Class>
     
 
@@ -750,6 +797,7 @@ Dienststelle</untitled-ontology-2:synonyms>
     <owl:Class rdf:about="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Hebegerät">
         <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#LandgebundenesFahrzeug"/>
         <untitled-ontology-2:nummer>6.1.12</untitled-ontology-2:nummer>
+        <rdfs:isDefinedBy>Geräte zum Heben und Bewegen von Lasten. Dabei wird die Last – im Gegensatz zu Aufzügen – nicht fest geführt, sondern freischwebend oder mitschwebend gehoben.</rdfs:isDefinedBy>
     </owl:Class>
     
 
@@ -768,6 +816,7 @@ Dienststelle</untitled-ontology-2:synonyms>
     <owl:Class rdf:about="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Hilfsorganisation">
         <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Organisation"/>
         <untitled-ontology-2:nummer>2.3</untitled-ontology-2:nummer>
+        <rdfs:isDefinedBy>Organisation mit dem Zweck, Menschen oder Tieren zu helfen oder Sachwerte wie besonders schützenswerte Kulturgüter zu schützen.</rdfs:isDefinedBy>
     </owl:Class>
     
 
@@ -787,6 +836,7 @@ Dienststelle</untitled-ontology-2:synonyms>
     <owl:Class rdf:about="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Hubschrauber">
         <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Luftfahrzeug"/>
         <untitled-ontology-2:nummer>6.3.2</untitled-ontology-2:nummer>
+        <rdfs:isDefinedBy>Flugzeug, das schmale, sich in der Waagerechten drehende Flügel hat und senkrecht startet</rdfs:isDefinedBy>
     </owl:Class>
     
 
@@ -796,6 +846,7 @@ Dienststelle</untitled-ontology-2:synonyms>
     <owl:Class rdf:about="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#InstandhaltungInstandsetzung">
         <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#VersorgungLogistik"/>
         <untitled-ontology-2:nummer>3.4.7</untitled-ontology-2:nummer>
+        <rdfs:isDefinedBy>Darunter ist zu verstehen, dass Feuerwehreinrichtungen in Stand gehalten werden und schadhafte Ausrüstungen, Geräte und Fahrzeuge unverzüglich der Benutzung entzogen werden.</rdfs:isDefinedBy>
     </owl:Class>
     
 
@@ -805,6 +856,8 @@ Dienststelle</untitled-ontology-2:synonyms>
     <owl:Class rdf:about="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Kampfmittelräumung">
         <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Aufgabe"/>
         <untitled-ontology-2:nummer>3.1.8</untitled-ontology-2:nummer>
+        <untitled-ontology-2:synonyms>Kampfmittelbeseitigung</untitled-ontology-2:synonyms>
+        <rdfs:isDefinedBy>Beseitigung von Kampfmitteln und sonstigen Hinterlassenschaften kriegerischer Auseinandersetzungen und somit der von ihnen ausgehenden Gefahr.</rdfs:isDefinedBy>
     </owl:Class>
     
 
@@ -814,6 +867,7 @@ Dienststelle</untitled-ontology-2:synonyms>
     <owl:Class rdf:about="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#KatSAlarm">
         <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Fläche"/>
         <untitled-ontology-2:nummer>1.15</untitled-ontology-2:nummer>
+        <untitled-ontology-2:synonyms>Alarm für den Katastrophenschutz</untitled-ontology-2:synonyms>
     </owl:Class>
     
 
@@ -823,6 +877,8 @@ Dienststelle</untitled-ontology-2:synonyms>
     <owl:Class rdf:about="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Kettenfahrzeug">
         <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#LandgebundenesFahrzeug"/>
         <untitled-ontology-2:nummer>6.1.8</untitled-ontology-2:nummer>
+        <untitled-ontology-2:synonyms>Raupenfahrzeug</untitled-ontology-2:synonyms>
+        <rdfs:isDefinedBy>Landfahrzeug, das mittels eines Kettenfahrwerks mit einer Gleiskette bewegt wird</rdfs:isDefinedBy>
     </owl:Class>
     
 
@@ -832,6 +888,7 @@ Dienststelle</untitled-ontology-2:synonyms>
     <owl:Class rdf:about="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Kontamination">
         <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#GefahrTyp"/>
         <untitled-ontology-2:nummer>1.11</untitled-ontology-2:nummer>
+        <rdfs:isDefinedBy>Kontamination ist die Verunreinigung der Oberflächen des Menschen, des Bodens, von Gewässern oder Gegenständen mit ABC-Gefahrstoffen</rdfs:isDefinedBy>
     </owl:Class>
     
 
@@ -841,6 +898,7 @@ Dienststelle</untitled-ontology-2:synonyms>
     <owl:Class rdf:about="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Kraftrad">
         <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#LandgebundenesFahrzeug"/>
         <untitled-ontology-2:nummer>6.1.9</untitled-ontology-2:nummer>
+        <rdfs:isDefinedBy>zweirädriges Kraftfahrzeug</rdfs:isDefinedBy>
     </owl:Class>
     
 
@@ -877,6 +935,7 @@ Dienststelle</untitled-ontology-2:synonyms>
     <owl:Class rdf:about="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Luftfahrzeug">
         <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Fahrzeug"/>
         <untitled-ontology-2:nummer>6.3</untitled-ontology-2:nummer>
+        <rdfs:isDefinedBy>Fahrzeug, das sich in der Luft fortbewegen kann</rdfs:isDefinedBy>
     </owl:Class>
     
 
@@ -886,6 +945,15 @@ Dienststelle</untitled-ontology-2:synonyms>
     <owl:Class rdf:about="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Löscheinsatz">
         <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Aufgabe"/>
         <untitled-ontology-2:nummer>3.1.1</untitled-ontology-2:nummer>
+        <rdfs:isDefinedBy>Der Löscheinsatz im Sinne dieser Vorschrift ist jede Tätigkeit der
+Feuerwehr, bei der Strahlrohre vorgenommen werden; beispielswei-
+se der Löschangriff bei einem Brandeinsatz, das Schützen gefährde-
+ter Menschen oder das Schützen gefährdeter Objekte durch Abrie-
+geln, sowie das Niederschlagen, Abdrängen oder Verwirbeln gefähr-
+licher Dämpfe und Gase.
+Der Löscheinsatz beinhaltet bei der Vornahme von Strahlrohren
+auch alle Maßnahmen, die von der taktischen Einheit zum Retten
+oder zum Schutz von Menschen durchgeführt werden.</rdfs:isDefinedBy>
     </owl:Class>
     
 
@@ -904,6 +972,7 @@ Dienststelle</untitled-ontology-2:synonyms>
     <owl:Class rdf:about="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#MehrspurigesKraftfahrzeug">
         <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#LandgebundenesFahrzeug"/>
         <untitled-ontology-2:nummer>6.1.2</untitled-ontology-2:nummer>
+        <rdfs:isDefinedBy>von einem Motor angetriebenes Straßenfahrzeug, welches mehrere Spuren auf einer Fahrbahn benötigt</rdfs:isDefinedBy>
     </owl:Class>
     
 
@@ -913,6 +982,7 @@ Dienststelle</untitled-ontology-2:synonyms>
     <owl:Class rdf:about="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#MessenSpüren">
         <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Aufgabe"/>
         <untitled-ontology-2:nummer>3.1.19</untitled-ontology-2:nummer>
+        <rdfs:isDefinedBy>Konzentrationsbestimmung und Suche nach freigesetzten Gefahrstoffen und denen von ihnen ausgehenden Gefahren mit einfachen Nachweismöglichkeiten, die eine ja/nein Aussage ermöglichen.</rdfs:isDefinedBy>
     </owl:Class>
     
 
@@ -929,6 +999,7 @@ Dienststelle</untitled-ontology-2:synonyms>
 
     <owl:Class rdf:about="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#NichtBefahrbar">
         <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Beeinträchtigung"/>
+        <rdfs:isDefinedBy>blockiert</rdfs:isDefinedBy>
     </owl:Class>
     
 
@@ -1026,6 +1097,7 @@ ehemals betroffenes Gebiet</untitled-ontology-2:synonyms>
     <owl:Class rdf:about="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Räumen">
         <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Aufgabe"/>
         <untitled-ontology-2:nummer>3.1.7</untitled-ontology-2:nummer>
+        <rdfs:isDefinedBy>Notfallmäßiges ungeplantes Herausbringen von Personen aus einem Gefahrenbereich</rdfs:isDefinedBy>
     </owl:Class>
     
 
@@ -1053,6 +1125,7 @@ ehemals betroffenes Gebiet</untitled-ontology-2:synonyms>
     <owl:Class rdf:about="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Schienefahrzeug">
         <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#LandgebundenesFahrzeug"/>
         <untitled-ontology-2:nummer>6.1.7</untitled-ontology-2:nummer>
+        <rdfs:isDefinedBy>Fahrzeug, das auf Schienen fährt oder gleitet</rdfs:isDefinedBy>
     </owl:Class>
     
 
@@ -1078,6 +1151,7 @@ ehemals betroffenes Gebiet</untitled-ontology-2:synonyms>
 
     <owl:Class rdf:about="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#SchwierigBefahrbar">
         <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Beeinträchtigung"/>
+        <rdfs:isDefinedBy>teilblockiert</rdfs:isDefinedBy>
     </owl:Class>
     
 
@@ -1087,6 +1161,7 @@ ehemals betroffenes Gebiet</untitled-ontology-2:synonyms>
     <owl:Class rdf:about="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Sirene">
         <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#SonstigeEinsatzmittel"/>
         <untitled-ontology-2:nummer>6.4.1</untitled-ontology-2:nummer>
+        <rdfs:isDefinedBy>Gerät, das laute, meist lang anhaltende, heulende Töne erzeugt, mit denen Signale besonders zur Warnung bei Gefahr gegeben werden</rdfs:isDefinedBy>
     </owl:Class>
     
 
@@ -1132,6 +1207,7 @@ ehemals betroffenes Gebiet</untitled-ontology-2:synonyms>
     <owl:Class rdf:about="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Sprengmittel">
         <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#SonstigeEinsatzmittel"/>
         <untitled-ontology-2:nummer>6.4.3</untitled-ontology-2:nummer>
+        <rdfs:isDefinedBy>zur Sprengung notwendiges Mittel (wie Sprengstoff, Zündschnur)</rdfs:isDefinedBy>
     </owl:Class>
     
 
@@ -1141,6 +1217,7 @@ ehemals betroffenes Gebiet</untitled-ontology-2:synonyms>
     <owl:Class rdf:about="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Staffel">
         <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#TaktischeEinheiten"/>
         <untitled-ontology-2:nummer>4.1.2</untitled-ontology-2:nummer>
+        <rdfs:isDefinedBy>eine Einheit der Feuerwehr. Sie besteht aus zwei Trupps, einem Maschinisten und dem Staffelführer. Die Staffel ist auf vielen Fahrzeugen als Besatzung zu finden.</rdfs:isDefinedBy>
     </owl:Class>
     
 
@@ -1168,6 +1245,7 @@ ehemals betroffenes Gebiet</untitled-ontology-2:synonyms>
     <owl:Class rdf:about="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#TaktischeEinheiten">
         <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Größenordnungen"/>
         <untitled-ontology-2:nummer>4.1</untitled-ontology-2:nummer>
+        <rdfs:isDefinedBy>Zusammenfassung von Personal und Material</rdfs:isDefinedBy>
     </owl:Class>
     
 
@@ -1177,6 +1255,11 @@ ehemals betroffenes Gebiet</untitled-ontology-2:synonyms>
     <owl:Class rdf:about="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#TaktischeVerbände">
         <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Größenordnungen"/>
         <untitled-ontology-2:nummer>4.2</untitled-ontology-2:nummer>
+        <rdfs:isDefinedBy>Werden mindestens drei Züge eingesetzt, spricht man von Verbänden.
+Hierbei wird der Verbandsführer von mind. einer Führungsstaffel oder einer Führungsgruppe beim Leiten des Einsatzes unterstützt.
+Meistens besteht die Kreisfeuerwehrbereitschaft (bestehen nicht in allen Bundesländern) aus mind. einem Verband. Die Größe und Zusammensetzung eines Verbands ist sehr verschieden. Gerade bei Großeinsätzen können auch Verbände gebildet werden, die aus mehreren Fachdiensten bestehen. Teilweise wird der Begriff Verband auch nur als Oberbegriff für taktische Einheiten oberhalb des Zuges benutzt. Analog zu militärischen Strukturen gibt es hier weitere Unterteilungen:
+
+Verband I = Bereitschaft (&gt; 2 Züge) Verband II = Abteilung (&gt; 2 Bereitschaften) Verband III = Großverband (&gt; 2 Abteilungen)</rdfs:isDefinedBy>
     </owl:Class>
     
 
@@ -1195,6 +1278,7 @@ ehemals betroffenes Gebiet</untitled-ontology-2:synonyms>
     <owl:Class rdf:about="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#TechnischesHilfwerk">
         <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Organisation"/>
         <untitled-ontology-2:nummer>2.2</untitled-ontology-2:nummer>
+        <rdfs:isDefinedBy>Die Bundesanstalt Technisches Hilfswerk ist die deutsche Zivil- und Katastrophenschutzorganisation des Bundes mit ehrenamtlichen Helfern und hauptamtlichen Mitarbeitern im Geschäftsbereich des Bundesministeriums des Innern und für Heimat.</rdfs:isDefinedBy>
     </owl:Class>
     
 
@@ -1203,6 +1287,7 @@ ehemals betroffenes Gebiet</untitled-ontology-2:synonyms>
 
     <owl:Class rdf:about="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Teilzerstört">
         <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Beeinträchtigung"/>
+        <rdfs:isDefinedBy>teilweise zusammengebrochen</rdfs:isDefinedBy>
     </owl:Class>
     
 
@@ -1219,6 +1304,7 @@ ehemals betroffenes Gebiet</untitled-ontology-2:synonyms>
 
     <owl:Class rdf:about="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#TotalZerstört">
         <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Beeinträchtigung"/>
+        <rdfs:isDefinedBy>total zusammengebrochen</rdfs:isDefinedBy>
     </owl:Class>
     
 
@@ -1257,6 +1343,7 @@ ehemals betroffenes Gebiet</untitled-ontology-2:synonyms>
     <owl:Class rdf:about="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Trinkwasser">
         <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#SonstigeEinsatzmittel"/>
         <untitled-ontology-2:nummer>6.4.4</untitled-ontology-2:nummer>
+        <rdfs:isDefinedBy>Wasser für den menschlichen Bedarf, das zum Trinken, zum Kochen, zur Zubereitung von Speisen und Getränken bestimmt ist</rdfs:isDefinedBy>
     </owl:Class>
     
 
@@ -1266,6 +1353,7 @@ ehemals betroffenes Gebiet</untitled-ontology-2:synonyms>
     <owl:Class rdf:about="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Trupp">
         <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#TaktischeEinheiten"/>
         <untitled-ontology-2:nummer>4.1.1</untitled-ontology-2:nummer>
+        <rdfs:isDefinedBy>die kleinste selbständige Einheit der Feuerwehr besteht aus zwei Feuerwehrleuten. Der erfahrenere soll der Truppführer, der weniger erfahrene der ihm unterstellte Truppmann sein. Ein Trupp erfüllt die ihm gestellten Aufgaben immer zusammen. In größeren Einheiten wie Staffel oder Löschgruppe gibt es mehrere Trupps, die je nach Aufgabe bezeichnet werden. Es gibt Angriffstrupp, Wassertrupp und Schlauchtrupp.</rdfs:isDefinedBy>
     </owl:Class>
     
 
@@ -1284,6 +1372,7 @@ ehemals betroffenes Gebiet</untitled-ontology-2:synonyms>
     <owl:Class rdf:about="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Unterkunft">
         <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#SonstigeEinsatzmittel"/>
         <untitled-ontology-2:nummer>6.4.8</untitled-ontology-2:nummer>
+        <rdfs:isDefinedBy>geschützte Stelle, die zumindest dem Übernachten dient. Die meisten Unterkünfte dienen dem Wohnen.</rdfs:isDefinedBy>
     </owl:Class>
     
 
@@ -1328,6 +1417,7 @@ ehemals betroffenes Gebiet</untitled-ontology-2:synonyms>
     <owl:Class rdf:about="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Verpflegung">
         <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#SonstigeEinsatzmittel"/>
         <untitled-ontology-2:nummer>6.4.7</untitled-ontology-2:nummer>
+        <rdfs:isDefinedBy>Versorgung mit Nahrungs- und Genussmitteln bzw. Speisen und Getränken</rdfs:isDefinedBy>
     </owl:Class>
     
 
@@ -1416,6 +1506,7 @@ ehemals betroffenes Gebiet</untitled-ontology-2:synonyms>
 
     <owl:Class rdf:about="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Vollbrand">
         <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Brand"/>
+        <rdfs:isDefinedBy>die letzte Phase eines Brandes. Man spricht vom Vollbrand eines Zimmers, wenn bereits alle brennbaren Gegenstände im Raum Feuer gefangen haben. In geschlossenen Räumen wird der Vollbrand oft vom Feuerübersprung eingeleitet. Der Vollbrand eines Gebäudes bedeutet, daß das Gebäude in vollem Umfang in Flammen steht.</rdfs:isDefinedBy>
     </owl:Class>
     
 
@@ -1477,6 +1568,7 @@ ehemals betroffenes Gebiet</untitled-ontology-2:synonyms>
     <owl:Class rdf:about="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Wechselladerfahrzeug">
         <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#LandgebundenesFahrzeug"/>
         <untitled-ontology-2:nummer>6.1.4</untitled-ontology-2:nummer>
+        <rdfs:isDefinedBy>Wechselladerfahrzeuge sind Lastkraftwagen oder Anhänger, welche als Trägerfahrzeuge zum Transport von Abrollbehältern konzipiert sind.</rdfs:isDefinedBy>
     </owl:Class>
     
 
@@ -1495,6 +1587,7 @@ ehemals betroffenes Gebiet</untitled-ontology-2:synonyms>
     <owl:Class rdf:about="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Zug">
         <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#TaktischeEinheiten"/>
         <untitled-ontology-2:nummer>4.1.4</untitled-ontology-2:nummer>
+        <rdfs:isDefinedBy>eine taktische Einheit der Feuerwehr. Ein Zug besteht aus zwei Gruppen (je 9 Feuerwehrleute) und dem Zugtrupp (4 Feuerwehrleute), somit aus 22 Feuerwehrleuten. Ein Löschzug rückt i.d.R. mit folgenden Fahrzeugen aus: Einsatzleitwagen, Löschgruppenfahrzeug, Tanklöschfahrzeug, Drehleiter. Außerdem gibt es den Rüstzug, der bei der technischen Hilfeleistung ausrückt. Dieser besteht meist aus Einsatzleitwagen, Löschgruppenfahrzeug (LF bzw. HLF), Tanklöschfahrzeug, Rüstwagen. Bei Berufsfeuerwehren fahren auf den Löschfahrzeugen meist Staffelbesatzungen, was dann einen etwas geringeren Personalansatz bringt.</rdfs:isDefinedBy>
     </owl:Class>
     
 
@@ -1504,6 +1597,7 @@ ehemals betroffenes Gebiet</untitled-ontology-2:synonyms>
     <owl:Class rdf:about="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#Zugtrupp">
         <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/manueljohn/ontologies/2023/10/untitled-ontology-2#TaktischeEinheiten"/>
         <untitled-ontology-2:nummer>4.1.5</untitled-ontology-2:nummer>
+        <rdfs:isDefinedBy>die Helfer des Zugführers. Um größere Einsätze leiten zu können gibt es Führungsassistenten, die dem Zugführer bei der Einsatzleitung helfen. Das Fahrzeug des Zugtrupps ist i.d.R. ein Einsatzleitwagen. Er wird von einem Maschinisten gefahren, der Zugführer und zwei Führungsassistenten fahren darin mit.</rdfs:isDefinedBy>
     </owl:Class>
     
 
@@ -1617,5 +1711,5 @@ ehemals betroffenes Gebiet</untitled-ontology-2:synonyms>
 
 
 
-<!-- Generated by the OWL API (version 4.5.26.2023-07-17T20:34:13Z) https://github.com/owlcs/owlapi -->
+<!-- Generated by the OWL API (version 4.5.25.2023-02-15T19:15:49Z) https://github.com/owlcs/owlapi -->
 
