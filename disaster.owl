@@ -8,10 +8,10 @@
      xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
      xmlns:untitled-ontology-2="http://www.dfki.de/lt/onto/adrz/disaster.owl#">
     <owl:Ontology rdf:about="http://www.dfki.de/lt/onto/adrz/disaster.owl"/>
+    
 
 
-
-    <!--
+    <!-- 
     ///////////////////////////////////////////////////////////////////////////////////////
     //
     // Annotation properties
@@ -19,7 +19,7 @@
     ///////////////////////////////////////////////////////////////////////////////////////
      -->
 
-
+    
 
 
     <!-- http://www.dfki.de/lt/onto/adrz/disaster.owl#nummer -->
@@ -28,16 +28,16 @@
         <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
         <rdfs:domain rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
     </owl:AnnotationProperty>
-
+    
 
 
     <!-- http://www.dfki.de/lt/onto/adrz/disaster.owl#synonyms -->
 
     <owl:AnnotationProperty rdf:about="http://www.dfki.de/lt/onto/adrz/disaster.owl#synonyms"/>
+    
 
 
-
-    <!--
+    <!-- 
     ///////////////////////////////////////////////////////////////////////////////////////
     //
     // Object Properties
@@ -45,7 +45,7 @@
     ///////////////////////////////////////////////////////////////////////////////////////
      -->
 
-
+    
 
 
     <!-- http://www.dfki.de/lt/onto/adrz/disaster.owl#hatAufgabe -->
@@ -54,13 +54,13 @@
         <rdfs:domain rdf:resource="http://www.dfki.de/lt/onto/adrz/disaster.owl#Fahrzeug"/>
         <rdfs:range rdf:resource="http://www.dfki.de/lt/onto/adrz/disaster.owl#Gefahrenabwehr"/>
     </owl:ObjectProperty>
-
+    
 
 
     <!-- http://www.dfki.de/lt/onto/adrz/disaster.owl#hatFunktion -->
 
     <owl:ObjectProperty rdf:about="http://www.dfki.de/lt/onto/adrz/disaster.owl#hatFunktion"/>
-
+    
 
 
     <!-- http://www.dfki.de/lt/onto/adrz/disaster.owl#hatGrößenordnung -->
@@ -69,7 +69,7 @@
         <rdfs:domain rdf:resource="http://www.dfki.de/lt/onto/adrz/disaster.owl#Größenordnungen"/>
         <rdfs:range rdf:resource="http://www.dfki.de/lt/onto/adrz/disaster.owl#BasisEinheiten"/>
     </owl:ObjectProperty>
-
+    
 
 
     <!-- http://www.dfki.de/lt/onto/adrz/disaster.owl#istOrganisationsZugeordnet -->
@@ -78,16 +78,16 @@
         <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
         <rdfs:range rdf:resource="http://www.dfki.de/lt/onto/adrz/disaster.owl#Organisation"/>
     </owl:ObjectProperty>
-
+    
 
 
     <!-- http://www.dfki.de/lt/onto/adrz/disaster.owl#zustand -->
 
     <owl:ObjectProperty rdf:about="http://www.dfki.de/lt/onto/adrz/disaster.owl#zustand"/>
+    
 
 
-
-    <!--
+    <!-- 
     ///////////////////////////////////////////////////////////////////////////////////////
     //
     // Classes
@@ -95,7 +95,7 @@
     ///////////////////////////////////////////////////////////////////////////////////////
      -->
 
-
+    
 
 
     <!-- http://www.dfki.de/lt/onto/adrz/disaster.owl#ABC_CBRN_Schutz -->
@@ -107,7 +107,7 @@
         <rdfs:isDefinedBy>Als ABC-Schutz bezeichnet man den Schutz vor atomaren, biologischen und chemischen Gefahren einschließlich ABC-Waffen oder Gefahrgutunfällen, beispielsweise direkt durch ABC-Schutzmasken, Schutzräume und Bunkeranlagen, aber auch weiter gefasst durch Abspüren gefährdeter und Abgrenzen kontaminierter Bereiche.
 Im deutschsprachigen Raum gebräuchliche Alternativbezeichnungen zum Akronym „ABC“ sind:</rdfs:isDefinedBy>
     </owl:Class>
-
+    
 
 
     <!-- http://www.dfki.de/lt/onto/adrz/disaster.owl#Abteilung -->
@@ -117,7 +117,7 @@ Im deutschsprachigen Raum gebräuchliche Alternativbezeichnungen zum Akronym „
         <untitled-ontology-2:nummer>4.2.2</untitled-ontology-2:nummer>
         <rdfs:isDefinedBy>Verband II = Abteilung (&gt; 2 Bereitschaften)</rdfs:isDefinedBy>
     </owl:Class>
-
+    
 
 
     <!-- http://www.dfki.de/lt/onto/adrz/disaster.owl#Akut -->
@@ -130,7 +130,7 @@ Im deutschsprachigen Raum gebräuchliche Alternativbezeichnungen zum Akronym „
 Gesichert
 Bestätigt</untitled-ontology-2:synonyms>
     </owl:Class>
-
+    
 
 
     <!-- http://www.dfki.de/lt/onto/adrz/disaster.owl#AkuteGefahr -->
@@ -138,8 +138,10 @@ Bestätigt</untitled-ontology-2:synonyms>
     <owl:Class rdf:about="http://www.dfki.de/lt/onto/adrz/disaster.owl#AkuteGefahr">
         <rdfs:subClassOf rdf:resource="http://www.dfki.de/lt/onto/adrz/disaster.owl#VerlaufFläche"/>
         <untitled-ontology-2:nummer rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">1.13</untitled-ontology-2:nummer>
+        <untitled-ontology-2:synonyms>konkrete Gefahr</untitled-ontology-2:synonyms>
+        <rdfs:isDefinedBy>Eine Gefahr, die aktuell droht und daher sofortige Maßnahmen erfordert.</rdfs:isDefinedBy>
     </owl:Class>
-
+    
 
 
     <!-- http://www.dfki.de/lt/onto/adrz/disaster.owl#Angeschlagen -->
@@ -148,7 +150,7 @@ Bestätigt</untitled-ontology-2:synonyms>
         <rdfs:subClassOf rdf:resource="http://www.dfki.de/lt/onto/adrz/disaster.owl#Zerstörung"/>
         <untitled-ontology-2:synonyms>beschädigt</untitled-ontology-2:synonyms>
     </owl:Class>
-
+    
 
 
     <!-- http://www.dfki.de/lt/onto/adrz/disaster.owl#Anhänger -->
@@ -158,7 +160,7 @@ Bestätigt</untitled-ontology-2:synonyms>
         <untitled-ontology-2:nummer>6.1.6</untitled-ontology-2:nummer>
         <rdfs:isDefinedBy>angehängter Wagen ohne eigenen Antrieb</rdfs:isDefinedBy>
     </owl:Class>
-
+    
 
 
     <!-- http://www.dfki.de/lt/onto/adrz/disaster.owl#Anlass -->
@@ -167,21 +169,22 @@ Bestätigt</untitled-ontology-2:synonyms>
         <untitled-ontology-2:nummer>1.17</untitled-ontology-2:nummer>
         <untitled-ontology-2:synonyms>Ereignis</untitled-ontology-2:synonyms>
     </owl:Class>
-
+    
 
 
     <!-- http://www.dfki.de/lt/onto/adrz/disaster.owl#Attribute -->
 
     <owl:Class rdf:about="http://www.dfki.de/lt/onto/adrz/disaster.owl#Attribute"/>
-
+    
 
 
     <!-- http://www.dfki.de/lt/onto/adrz/disaster.owl#Aufnahme -->
 
     <owl:Class rdf:about="http://www.dfki.de/lt/onto/adrz/disaster.owl#Aufnahme">
         <rdfs:subClassOf rdf:resource="http://www.dfki.de/lt/onto/adrz/disaster.owl#Erkundung"/>
+        <untitled-ontology-2:synonyms>Aufzeichnung</untitled-ontology-2:synonyms>
     </owl:Class>
-
+    
 
 
     <!-- http://www.dfki.de/lt/onto/adrz/disaster.owl#AusfallDerVersorgung -->
@@ -190,7 +193,7 @@ Bestätigt</untitled-ontology-2:synonyms>
         <rdfs:subClassOf rdf:resource="http://www.dfki.de/lt/onto/adrz/disaster.owl#Fläche"/>
         <untitled-ontology-2:nummer>1.9</untitled-ontology-2:nummer>
     </owl:Class>
-
+    
 
 
     <!-- http://www.dfki.de/lt/onto/adrz/disaster.owl#AusgangspunktEinerBewegung -->
@@ -199,7 +202,7 @@ Bestätigt</untitled-ontology-2:synonyms>
         <rdfs:subClassOf rdf:resource="http://www.dfki.de/lt/onto/adrz/disaster.owl#RichtungenBewegungen"/>
         <untitled-ontology-2:nummer>7.3</untitled-ontology-2:nummer>
     </owl:Class>
-
+    
 
 
     <!-- http://www.dfki.de/lt/onto/adrz/disaster.owl#Bagger -->
@@ -209,13 +212,13 @@ Bestätigt</untitled-ontology-2:synonyms>
         <untitled-ontology-2:nummer>6.1.13</untitled-ontology-2:nummer>
         <rdfs:isDefinedBy>große Baumaschine zum Abtragen von Erdreich o. Ä.</rdfs:isDefinedBy>
     </owl:Class>
-
+    
 
 
     <!-- http://www.dfki.de/lt/onto/adrz/disaster.owl#BasisEinheiten -->
 
     <owl:Class rdf:about="http://www.dfki.de/lt/onto/adrz/disaster.owl#BasisEinheiten"/>
-
+    
 
 
     <!-- http://www.dfki.de/lt/onto/adrz/disaster.owl#Beeinträchtigung -->
@@ -223,7 +226,7 @@ Bestätigt</untitled-ontology-2:synonyms>
     <owl:Class rdf:about="http://www.dfki.de/lt/onto/adrz/disaster.owl#Beeinträchtigung">
         <rdfs:subClassOf rdf:resource="http://www.dfki.de/lt/onto/adrz/disaster.owl#Attribute"/>
     </owl:Class>
-
+    
 
 
     <!-- http://www.dfki.de/lt/onto/adrz/disaster.owl#Befehlsstelle -->
@@ -241,7 +244,7 @@ Bestätigt</untitled-ontology-2:synonyms>
 Führungsstelle
 Führungsstelle im Einsatz</untitled-ontology-2:synonyms>
     </owl:Class>
-
+    
 
 
     <!-- http://www.dfki.de/lt/onto/adrz/disaster.owl#Beleuchten -->
@@ -250,15 +253,16 @@ Führungsstelle im Einsatz</untitled-ontology-2:synonyms>
         <rdfs:subClassOf rdf:resource="http://www.dfki.de/lt/onto/adrz/disaster.owl#Gefahrenabwehr"/>
         <untitled-ontology-2:nummer>3.1.11</untitled-ontology-2:nummer>
     </owl:Class>
-
+    
 
 
     <!-- http://www.dfki.de/lt/onto/adrz/disaster.owl#Beleuchtung -->
 
     <owl:Class rdf:about="http://www.dfki.de/lt/onto/adrz/disaster.owl#Beleuchtung">
         <rdfs:subClassOf rdf:resource="http://www.dfki.de/lt/onto/adrz/disaster.owl#Einsatzmittel"/>
+        <rdfs:isDefinedBy>Lichterzeugung mithilfe einer künstlichen Lichtquelle sowie die folgende Sichtbarmachung von Objekten, die nicht selbst leuchten</rdfs:isDefinedBy>
     </owl:Class>
-
+    
 
 
     <!-- http://www.dfki.de/lt/onto/adrz/disaster.owl#Bereitschaft -->
@@ -268,7 +272,7 @@ Führungsstelle im Einsatz</untitled-ontology-2:synonyms>
         <untitled-ontology-2:nummer>4.2.1</untitled-ontology-2:nummer>
         <rdfs:isDefinedBy>Verband I = Bereitschaft (&gt; 2 Züge)</rdfs:isDefinedBy>
     </owl:Class>
-
+    
 
 
     <!-- http://www.dfki.de/lt/onto/adrz/disaster.owl#Bergung -->
@@ -280,7 +284,7 @@ Führungsstelle im Einsatz</untitled-ontology-2:synonyms>
 Befreiung und Sicherstellung von toten bzw. leblosen Personen oder Tieren oder von gefährdeten Sachwerten (Kunstwerke, Gasflaschen etc.) aus dem Gefahrenbereich
 Befreiung und Sicherung von Personen und Sachgütern.</rdfs:isDefinedBy>
     </owl:Class>
-
+    
 
 
     <!-- http://www.dfki.de/lt/onto/adrz/disaster.owl#BeseitigenVonWasserschäden -->
@@ -292,7 +296,7 @@ Befreiung und Sicherung von Personen und Sachgütern.</rdfs:isDefinedBy>
 Lenzen
 Beseitigen von Wasserschäden</untitled-ontology-2:synonyms>
     </owl:Class>
-
+    
 
 
     <!-- http://www.dfki.de/lt/onto/adrz/disaster.owl#Betreuung -->
@@ -303,7 +307,7 @@ Beseitigen von Wasserschäden</untitled-ontology-2:synonyms>
         <rdfs:isDefinedBy>Auftrag des Betreuungsdienstes ist es, bei Störungen oder Ausfall gesellschaftlicher, sozialer oder medizinischer Strukturen, Menschen in Notlagen, die jedoch keiner sofortigen akut- medizinischen Behandlung bedürfen, Hilfe anzubieten. Der Betreuungsdienst ergänzt und unterstützt auch die Wohlfahrts- und Sozialarbeit im Rahmen des Komplexen Hilfeleistungssystems. Ziel ist die schnellstmögliche Rückkehr zu alltäglichen Lebensumständen bei Erhalt oder zur Wiederherstellung des körperlichen, geistigen sowie sozialen Wohlbefindens der Betroffenen. Die Eigenhilfe und Selbstbestimmung der Betroffenen ist besonders in den Vordergrund zu
 stellen und zu fördern</rdfs:isDefinedBy>
     </owl:Class>
-
+    
 
 
     <!-- http://www.dfki.de/lt/onto/adrz/disaster.owl#Betreuungsstelle -->
@@ -317,7 +321,7 @@ stellen und zu fördern</rdfs:isDefinedBy>
             </owl:Restriction>
         </rdfs:subClassOf>
     </owl:Class>
-
+    
 
 
     <!-- http://www.dfki.de/lt/onto/adrz/disaster.owl#Betreuungswesen -->
@@ -326,7 +330,7 @@ stellen und zu fördern</rdfs:isDefinedBy>
         <rdfs:subClassOf rdf:resource="http://www.dfki.de/lt/onto/adrz/disaster.owl#Maßname"/>
         <untitled-ontology-2:nummer rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">3.3</untitled-ontology-2:nummer>
     </owl:Class>
-
+    
 
 
     <!-- http://www.dfki.de/lt/onto/adrz/disaster.owl#BetriebsstoffeVerbrauchsgüter -->
@@ -336,7 +340,7 @@ stellen und zu fördern</rdfs:isDefinedBy>
         <untitled-ontology-2:nummer>6.4.6</untitled-ontology-2:nummer>
         <rdfs:isDefinedBy>Betriebsstoffe werden im Herstellungsprozess verbraucht und gehen nicht in das Erzeugnis ein</rdfs:isDefinedBy>
     </owl:Class>
-
+    
 
 
     <!-- http://www.dfki.de/lt/onto/adrz/disaster.owl#BewegungInZweiRichtungen -->
@@ -345,7 +349,7 @@ stellen und zu fördern</rdfs:isDefinedBy>
         <rdfs:subClassOf rdf:resource="http://www.dfki.de/lt/onto/adrz/disaster.owl#RichtungenBewegungen"/>
         <untitled-ontology-2:nummer>7.5</untitled-ontology-2:nummer>
     </owl:Class>
-
+    
 
 
     <!-- http://www.dfki.de/lt/onto/adrz/disaster.owl#Bezirk -->
@@ -355,7 +359,7 @@ stellen und zu fördern</rdfs:isDefinedBy>
         <untitled-ontology-2:nummer>4.3.3</untitled-ontology-2:nummer>
         <rdfs:isDefinedBy>abgegrenztes Gebiet, einen Landstrich, eine Region, insbesondere aber eine hierarchische Gliederungstufe der Verwaltungsgliederung.</rdfs:isDefinedBy>
     </owl:Class>
-
+    
 
 
     <!-- http://www.dfki.de/lt/onto/adrz/disaster.owl#Biologisch -->
@@ -363,7 +367,7 @@ stellen und zu fördern</rdfs:isDefinedBy>
     <owl:Class rdf:about="http://www.dfki.de/lt/onto/adrz/disaster.owl#Biologisch">
         <rdfs:subClassOf rdf:resource="http://www.dfki.de/lt/onto/adrz/disaster.owl#Kontamination"/>
     </owl:Class>
-
+    
 
 
     <!-- http://www.dfki.de/lt/onto/adrz/disaster.owl#Brand -->
@@ -376,7 +380,7 @@ Ein Brand wird auch als Schadensfeuer bezeichnet.
 Bei einem Brand werden die brennbaren Materialien und Luftsauerstoff in Verbrennungsprodukte, Wärme und Licht umgewandelt.
 Dieser Prozess führt zu Verlusten des Brennstoffs (Verbrauch des Materials).</rdfs:isDefinedBy>
     </owl:Class>
-
+    
 
 
     <!-- http://www.dfki.de/lt/onto/adrz/disaster.owl#Brauchwasser -->
@@ -386,7 +390,7 @@ Dieser Prozess führt zu Verlusten des Brennstoffs (Verbrauch des Materials).</r
         <untitled-ontology-2:nummer>6.4.5</untitled-ontology-2:nummer>
         <rdfs:isDefinedBy>für gewerbliche oder industrielle Zwecke bestimmtes Wasser, das nicht als Trinkwasser geeignet ist</rdfs:isDefinedBy>
     </owl:Class>
-
+    
 
 
     <!-- http://www.dfki.de/lt/onto/adrz/disaster.owl#Brücke -->
@@ -397,7 +401,7 @@ Dieser Prozess führt zu Verlusten des Brennstoffs (Verbrauch des Materials).</r
         <untitled-ontology-2:nummer>6.4.11</untitled-ontology-2:nummer>
         <rdfs:isDefinedBy>Bauwerk, das einen Verkehrsweg o. Ä. über ein natürliches oder künstliches Hindernis führt</rdfs:isDefinedBy>
     </owl:Class>
-
+    
 
 
     <!-- http://www.dfki.de/lt/onto/adrz/disaster.owl#Bundesland -->
@@ -407,7 +411,7 @@ Dieser Prozess führt zu Verlusten des Brennstoffs (Verbrauch des Materials).</r
         <untitled-ontology-2:nummer>4.3.4</untitled-ontology-2:nummer>
         <rdfs:isDefinedBy>einzelner Staat eines Bundesstaates</rdfs:isDefinedBy>
     </owl:Class>
-
+    
 
 
     <!-- http://www.dfki.de/lt/onto/adrz/disaster.owl#BundesrepublikDeutschland -->
@@ -416,7 +420,7 @@ Dieser Prozess führt zu Verlusten des Brennstoffs (Verbrauch des Materials).</r
         <rdfs:subClassOf rdf:resource="http://www.dfki.de/lt/onto/adrz/disaster.owl#Verwaltungsstufen"/>
         <untitled-ontology-2:nummer>4.3.5</untitled-ontology-2:nummer>
     </owl:Class>
-
+    
 
 
     <!-- http://www.dfki.de/lt/onto/adrz/disaster.owl#Bundeswehr -->
@@ -425,15 +429,16 @@ Dieser Prozess führt zu Verlusten des Brennstoffs (Verbrauch des Materials).</r
         <rdfs:subClassOf rdf:resource="http://www.dfki.de/lt/onto/adrz/disaster.owl#Organisation"/>
         <untitled-ontology-2:nummer>2.7</untitled-ontology-2:nummer>
     </owl:Class>
-
+    
 
 
     <!-- http://www.dfki.de/lt/onto/adrz/disaster.owl#Computer -->
 
     <owl:Class rdf:about="http://www.dfki.de/lt/onto/adrz/disaster.owl#Computer">
         <rdfs:subClassOf rdf:resource="http://www.dfki.de/lt/onto/adrz/disaster.owl#Kommunikation"/>
+        <untitled-ontology-2:synonyms>elektronische Rechenanlage</untitled-ontology-2:synonyms>
     </owl:Class>
-
+    
 
 
     <!-- http://www.dfki.de/lt/onto/adrz/disaster.owl#Container -->
@@ -443,7 +448,7 @@ Dieser Prozess führt zu Verlusten des Brennstoffs (Verbrauch des Materials).</r
         <untitled-ontology-2:nummer>6.1.5</untitled-ontology-2:nummer>
         <rdfs:isDefinedBy>Großraum-Behälter zur Lagerung und zum Transport von Gütern.</rdfs:isDefinedBy>
     </owl:Class>
-
+    
 
 
     <!-- http://www.dfki.de/lt/onto/adrz/disaster.owl#Deichverteidigung -->
@@ -451,13 +456,10 @@ Dieser Prozess führt zu Verlusten des Brennstoffs (Verbrauch des Materials).</r
     <owl:Class rdf:about="http://www.dfki.de/lt/onto/adrz/disaster.owl#Deichverteidigung">
         <rdfs:subClassOf rdf:resource="http://www.dfki.de/lt/onto/adrz/disaster.owl#Gefahrenabwehr"/>
         <untitled-ontology-2:nummer>3.1.17</untitled-ontology-2:nummer>
-        <rdfs:isDefinedBy>Begreift alle Maßnahmen in sich, die zur Hochwasser- und Eisabwehr
-bzw. Gefahrenabwehr notwendig sind. Dazu dient der Personeneinsatz
-(Deichwachen, Hilfsmannschaften, Fachpersonal, Behördenbedienstete,
-Organisation, Ordnungskräfte) und der Mitteleinsatz (Deichverteidigungs-
-materialien, Fuhrpark).</rdfs:isDefinedBy>
+        <rdfs:isDefinedBy>Begreift alle Maßnahmen in sich, die zur Hochwasser- und Eisabwehr bzw. Gefahrenabwehr notwendig sind. Dazu dient der Personeneinsatz (Deichwachen, Hilfsmannschaften, Fachpersonal, Behördenbedienstete,
+Organisation, Ordnungskräfte) und der Mitteleinsatz (Deichverteidigungs-materialien, Fuhrpark).</rdfs:isDefinedBy>
     </owl:Class>
-
+    
 
 
     <!-- http://www.dfki.de/lt/onto/adrz/disaster.owl#Dekontamination -->
@@ -467,7 +469,7 @@ materialien, Fuhrpark).</rdfs:isDefinedBy>
         <untitled-ontology-2:nummer>3.1.20</untitled-ontology-2:nummer>
         <rdfs:isDefinedBy>Entfernen von gefährlichen Verunreinigungen (Kontaminationen) von Personen, Objekten oder ungeschützten Flächen und gehört damit zum ABC-Schutz. Die Gefährdungen können dabei aus radioaktiven, biologischen oder chemischen Gründen sein.</rdfs:isDefinedBy>
     </owl:Class>
-
+    
 
 
     <!-- http://www.dfki.de/lt/onto/adrz/disaster.owl#DrohendeGefahr -->
@@ -475,16 +477,19 @@ materialien, Fuhrpark).</rdfs:isDefinedBy>
     <owl:Class rdf:about="http://www.dfki.de/lt/onto/adrz/disaster.owl#DrohendeGefahr">
         <rdfs:subClassOf rdf:resource="http://www.dfki.de/lt/onto/adrz/disaster.owl#VerlaufFläche"/>
         <untitled-ontology-2:nummer>1.12</untitled-ontology-2:nummer>
+        <untitled-ontology-2:synonyms>bevorstehende Gefahr</untitled-ontology-2:synonyms>
     </owl:Class>
-
+    
 
 
     <!-- http://www.dfki.de/lt/onto/adrz/disaster.owl#Drohne -->
 
     <owl:Class rdf:about="http://www.dfki.de/lt/onto/adrz/disaster.owl#Drohne">
         <rdfs:subClassOf rdf:resource="http://www.dfki.de/lt/onto/adrz/disaster.owl#Luftfahrzeug"/>
+        <untitled-ontology-2:synonyms>unbemanntes Luftfahrzeug</untitled-ontology-2:synonyms>
+        <rdfs:isDefinedBy>Luftfahrzeug ohne eine an Bord befindliche Besatzung, dessen Steuerung und Navigation entweder ferngesteuert, entlang eines vorprogrammierten Flugwegs oder auch vollständig autonom erfolgt</rdfs:isDefinedBy>
     </owl:Class>
-
+    
 
 
     <!-- http://www.dfki.de/lt/onto/adrz/disaster.owl#Dürre -->
@@ -493,7 +498,7 @@ materialien, Fuhrpark).</rdfs:isDefinedBy>
         <rdfs:subClassOf rdf:resource="http://www.dfki.de/lt/onto/adrz/disaster.owl#Gefahr"/>
         <rdfs:isDefinedBy>extremer, über einen längeren Zeitraum vorherrschender Zustand, in dem weniger Wasser oder Niederschlag verfügbar ist als erforderlich.</rdfs:isDefinedBy>
     </owl:Class>
-
+    
 
 
     <!-- http://www.dfki.de/lt/onto/adrz/disaster.owl#Dürregebiet -->
@@ -501,8 +506,9 @@ materialien, Fuhrpark).</rdfs:isDefinedBy>
     <owl:Class rdf:about="http://www.dfki.de/lt/onto/adrz/disaster.owl#Dürregebiet">
         <rdfs:subClassOf rdf:resource="http://www.dfki.de/lt/onto/adrz/disaster.owl#Fläche"/>
         <untitled-ontology-2:nummer>1.8</untitled-ontology-2:nummer>
+        <rdfs:isDefinedBy>von Dürre betroffenes Gebiet oder Fläche</rdfs:isDefinedBy>
     </owl:Class>
-
+    
 
 
     <!-- http://www.dfki.de/lt/onto/adrz/disaster.owl#EhemalsBetroffenesGebiet -->
@@ -511,7 +517,7 @@ materialien, Fuhrpark).</rdfs:isDefinedBy>
         <rdfs:subClassOf rdf:resource="http://www.dfki.de/lt/onto/adrz/disaster.owl#Fläche"/>
         <untitled-ontology-2:nummer>1.14</untitled-ontology-2:nummer>
     </owl:Class>
-
+    
 
 
     <!-- http://www.dfki.de/lt/onto/adrz/disaster.owl#Einrichtung -->
@@ -519,7 +525,7 @@ materialien, Fuhrpark).</rdfs:isDefinedBy>
     <owl:Class rdf:about="http://www.dfki.de/lt/onto/adrz/disaster.owl#Einrichtung">
         <untitled-ontology-2:nummer>1.3</untitled-ontology-2:nummer>
     </owl:Class>
-
+    
 
 
     <!-- http://www.dfki.de/lt/onto/adrz/disaster.owl#EinrichtungDerFührung -->
@@ -528,7 +534,7 @@ materialien, Fuhrpark).</rdfs:isDefinedBy>
         <rdfs:subClassOf rdf:resource="http://www.dfki.de/lt/onto/adrz/disaster.owl#Organisation"/>
         <untitled-ontology-2:nummer>2.4</untitled-ontology-2:nummer>
     </owl:Class>
-
+    
 
 
     <!-- http://www.dfki.de/lt/onto/adrz/disaster.owl#EinsatzVonLuftfahrzeugen -->
@@ -536,8 +542,9 @@ materialien, Fuhrpark).</rdfs:isDefinedBy>
     <owl:Class rdf:about="http://www.dfki.de/lt/onto/adrz/disaster.owl#EinsatzVonLuftfahrzeugen">
         <rdfs:subClassOf rdf:resource="http://www.dfki.de/lt/onto/adrz/disaster.owl#Gefahrenabwehr"/>
         <untitled-ontology-2:nummer>3.1.12</untitled-ontology-2:nummer>
+        <rdfs:isDefinedBy>Nutzen von Luftfahrzeugen (von der Drohne, über den Hubschrauber bis hin zum Flächenflugzeug)  im laufenden Einsatzgeschehen, abhängig von den konkreten Einsatzmöglichkeiten jedes Fluggeräts</rdfs:isDefinedBy>
     </owl:Class>
-
+    
 
 
     <!-- http://www.dfki.de/lt/onto/adrz/disaster.owl#EinsatzVonWasserfahrzeugen -->
@@ -545,8 +552,9 @@ materialien, Fuhrpark).</rdfs:isDefinedBy>
     <owl:Class rdf:about="http://www.dfki.de/lt/onto/adrz/disaster.owl#EinsatzVonWasserfahrzeugen">
         <rdfs:subClassOf rdf:resource="http://www.dfki.de/lt/onto/adrz/disaster.owl#Gefahrenabwehr"/>
         <untitled-ontology-2:nummer>3.1.13</untitled-ontology-2:nummer>
+        <rdfs:isDefinedBy>Einsatz von Wasserfahrzeugen im laufenden Einsatzgeschehen</rdfs:isDefinedBy>
     </owl:Class>
-
+    
 
 
     <!-- http://www.dfki.de/lt/onto/adrz/disaster.owl#Einsatzmittel -->
@@ -554,8 +562,9 @@ materialien, Fuhrpark).</rdfs:isDefinedBy>
     <owl:Class rdf:about="http://www.dfki.de/lt/onto/adrz/disaster.owl#Einsatzmittel">
         <rdfs:subClassOf rdf:resource="http://www.dfki.de/lt/onto/adrz/disaster.owl#Gegenstand"/>
         <untitled-ontology-2:nummer>6.4</untitled-ontology-2:nummer>
+        <rdfs:isDefinedBy>Arbeitsmittel und Werkzeuge, die der Polizei, dem Justizvollzugsdienst, der Feuerwehr, dem Rettungsdienst und anderen Hilfsorganisationen dazu dienen, einen Einsatz zu führen beziehungsweise zu bewältigen</rdfs:isDefinedBy>
     </owl:Class>
-
+    
 
 
     <!-- http://www.dfki.de/lt/onto/adrz/disaster.owl#EinspurigesKraftfahrzeug -->
@@ -565,7 +574,7 @@ materialien, Fuhrpark).</rdfs:isDefinedBy>
         <untitled-ontology-2:nummer>6.1.2</untitled-ontology-2:nummer>
         <rdfs:isDefinedBy>Als einspurige Fahrzeuge gelten jene, deren Räder nur in einer Ebene – also genau hintereinander – angeordnet sind</rdfs:isDefinedBy>
     </owl:Class>
-
+    
 
 
     <!-- http://www.dfki.de/lt/onto/adrz/disaster.owl#Elektrizität -->
@@ -575,15 +584,17 @@ materialien, Fuhrpark).</rdfs:isDefinedBy>
         <untitled-ontology-2:synonyms xml:lang="de">Elektrizität
 Hochspannung</untitled-ontology-2:synonyms>
     </owl:Class>
-
+    
 
 
     <!-- http://www.dfki.de/lt/onto/adrz/disaster.owl#ElektrizitätsAusfall -->
 
     <owl:Class rdf:about="http://www.dfki.de/lt/onto/adrz/disaster.owl#ElektrizitätsAusfall">
         <rdfs:subClassOf rdf:resource="http://www.dfki.de/lt/onto/adrz/disaster.owl#Versorgungsausfall"/>
+        <untitled-ontology-2:synonyms>Stromausfall</untitled-ontology-2:synonyms>
+        <rdfs:isDefinedBy>plötzlich ungeplant auftretende Netzstörung im Stromnetz, durch die unbeabsichtigt die Elektrizitätsversorgung der Stromverbraucher unterbrochen ist</rdfs:isDefinedBy>
     </owl:Class>
-
+    
 
 
     <!-- http://www.dfki.de/lt/onto/adrz/disaster.owl#EndpunktEinerBewegung -->
@@ -592,7 +603,7 @@ Hochspannung</untitled-ontology-2:synonyms>
         <rdfs:subClassOf rdf:resource="http://www.dfki.de/lt/onto/adrz/disaster.owl#RichtungenBewegungen"/>
         <untitled-ontology-2:nummer>7.4</untitled-ontology-2:nummer>
     </owl:Class>
-
+    
 
 
     <!-- http://www.dfki.de/lt/onto/adrz/disaster.owl#Entstehungsbrand -->
@@ -602,7 +613,7 @@ Hochspannung</untitled-ontology-2:synonyms>
         <rdfs:isDefinedBy>die erste Phase eines Brandes. Das Feuer ist noch lokal um die Brandausbruchstelle herum konzentriert. Benachbarte Teile fangen nur Feuer, wenn sie von den Flammen direkt erfaßt werden. Der Entstehungsbrand entwickelt sich in der Regel mit zunehmender Branddauer zum Vollbrand.
 Jeder Brand, sofern es sich um keine Brandstiftung handelt, beginnt mit einem Entstehungsbrand. Hierbei handelt es sich nicht selten um einen Schwelbrand, ausgelöst durch Defekte in elektrischen Geräten, vergessene Herdplatten, unbeaufsichtigte Kerzen oder ähnliches. Entstehungsbrände können meist ohne besonderes Löschgerät mit einem Eimer Wasser gelöscht werden, sie reichen jedoch aus um genügend Rauch zu produzieren, dass Personen dadurch ernsthaft gefährdet werden. Deshalb sollte auch schon bei einem Entstehungsbrand Atemschutz getragen werden.</rdfs:isDefinedBy>
     </owl:Class>
-
+    
 
 
     <!-- http://www.dfki.de/lt/onto/adrz/disaster.owl#Erkundung -->
@@ -612,7 +623,7 @@ Jeder Brand, sofern es sich um keine Brandstiftung handelt, beginnt mit einem En
         <untitled-ontology-2:nummer>3.6.3</untitled-ontology-2:nummer>
         <rdfs:isDefinedBy>Erkundung ist das Sammeln aller erreichbaren Informationen über Art, Umfang und Ursache der Gefahren und Schäden sowie über Möglichkeiten der Gefahrenabwehr und Schadensbeseitigung.</rdfs:isDefinedBy>
     </owl:Class>
-
+    
 
 
     <!-- http://www.dfki.de/lt/onto/adrz/disaster.owl#EuropäischeUnion -->
@@ -621,7 +632,7 @@ Jeder Brand, sofern es sich um keine Brandstiftung handelt, beginnt mit einem En
         <rdfs:subClassOf rdf:resource="http://www.dfki.de/lt/onto/adrz/disaster.owl#Verwaltungsstufen"/>
         <untitled-ontology-2:nummer>4.3.6</untitled-ontology-2:nummer>
     </owl:Class>
-
+    
 
 
     <!-- http://www.dfki.de/lt/onto/adrz/disaster.owl#Explosion -->
@@ -632,7 +643,7 @@ Jeder Brand, sofern es sich um keine Brandstiftung handelt, beginnt mit einem En
         <rdfs:isDefinedBy>Eine Explosion ist eine Oxidations- oder Zerfallsreaktion mit plötzlichem Anstieg der Temperatur und des Druckes. Dabei kommt es zu einer plötzlichen Volumenausdehnung von Gasen und der Freisetzung von großen Energiemengen auf kleinem Raum, zum Beispiel durch Sprengstoffe, explosionsfähige Atmosphäre oder aufgestaute Gase etwa in Vulkanen.
 Die plötzliche Volumenerweiterung verursacht eine Druckwelle, die bei einer idealen (von einer Punktquelle ausgehenden) Explosion durch das Modell der Detonationswelle beschrieben werden kann.</rdfs:isDefinedBy>
     </owl:Class>
-
+    
 
 
     <!-- http://www.dfki.de/lt/onto/adrz/disaster.owl#Explosivstoffe -->
@@ -641,7 +652,7 @@ Die plötzliche Volumenerweiterung verursacht eine Druckwelle, die bei einer ide
         <rdfs:subClassOf rdf:resource="http://www.dfki.de/lt/onto/adrz/disaster.owl#Gefahr"/>
         <rdfs:isDefinedBy>feste und flüssige Stoffe sowie Stoffgemische, die bei ausreichender energetischer Aktivierung eine bestimmte starke chemische Reaktion durchlaufen, bei der sich Wärmeenergie und Gase entwickeln. Explosivstoffe haben bei ihrer Reaktion eine heftige expandierende Wirkung, die erhebliche Zerstörungen anrichten kann; bei unsachgemäßem Umgang besteht Lebensgefahr.</rdfs:isDefinedBy>
     </owl:Class>
-
+    
 
 
     <!-- http://www.dfki.de/lt/onto/adrz/disaster.owl#Fahrrad -->
@@ -651,15 +662,16 @@ Die plötzliche Volumenerweiterung verursacht eine Druckwelle, die bei einer ide
         <untitled-ontology-2:nummer>6.1.10</untitled-ontology-2:nummer>
         <rdfs:isDefinedBy>zweirädriges Fahrzeug, dessen Räder hintereinander angeordnet sind und das durch Treten der Pedale angetrieben wird</rdfs:isDefinedBy>
     </owl:Class>
-
+    
 
 
     <!-- http://www.dfki.de/lt/onto/adrz/disaster.owl#Fahrzeug -->
 
     <owl:Class rdf:about="http://www.dfki.de/lt/onto/adrz/disaster.owl#Fahrzeug">
         <rdfs:subClassOf rdf:resource="http://www.dfki.de/lt/onto/adrz/disaster.owl#Gegenstand"/>
+        <rdfs:isDefinedBy>Oberbegriff für mobile Verkehrs- und Transportmittel, die dem Transport von Personen, Tieren und/oder Gütern dienen.</rdfs:isDefinedBy>
     </owl:Class>
-
+    
 
 
     <!-- http://www.dfki.de/lt/onto/adrz/disaster.owl#Fallend -->
@@ -667,8 +679,9 @@ Die plötzliche Volumenerweiterung verursacht eine Druckwelle, die bei einer ide
     <owl:Class rdf:about="http://www.dfki.de/lt/onto/adrz/disaster.owl#Fallend">
         <rdfs:subClassOf rdf:resource="http://www.dfki.de/lt/onto/adrz/disaster.owl#Tendenz"/>
         <untitled-ontology-2:nummer>7.9</untitled-ontology-2:nummer>
+        <rdfs:isDefinedBy>sich nach unten bewegend</rdfs:isDefinedBy>
     </owl:Class>
-
+    
 
 
     <!-- http://www.dfki.de/lt/onto/adrz/disaster.owl#Fernmeldewesen -->
@@ -678,7 +691,7 @@ Die plötzliche Volumenerweiterung verursacht eine Druckwelle, die bei einer ide
         <untitled-ontology-2:nummer>3.6.2</untitled-ontology-2:nummer>
         <rdfs:isDefinedBy>Herstellen und Betreiben von Funk- und Fernsprechverbindungen sowie das Bereitstellen und die Wartung der technischen Kommunikationsausstattung</rdfs:isDefinedBy>
     </owl:Class>
-
+    
 
 
     <!-- http://www.dfki.de/lt/onto/adrz/disaster.owl#Feuerwehr -->
@@ -688,7 +701,7 @@ Die plötzliche Volumenerweiterung verursacht eine Druckwelle, die bei einer ide
         <untitled-ontology-2:nummer>2.1</untitled-ontology-2:nummer>
         <rdfs:isDefinedBy>Die Feuerwehr ist entweder eine berufsmäßige oder freiwillige Organisation, die i. d. R. von der betreffenden Gemeinde unterhalten wird, mit der Aufgabe, bei Bränden, Unfällen, Überschwemmungen und ähnlichen Ereignissen Hilfe zu leisten, d. h. Menschen, Tiere und Sachwerte zu retten sowie die Umwelt zu schützen, zu löschen, zu bergen und zu schützen, wobei der Menschenrettung Priorität zukommt.</rdfs:isDefinedBy>
     </owl:Class>
-
+    
 
 
     <!-- http://www.dfki.de/lt/onto/adrz/disaster.owl#Flugzeug -->
@@ -698,7 +711,7 @@ Die plötzliche Volumenerweiterung verursacht eine Druckwelle, die bei einer ide
         <untitled-ontology-2:nummer>6.3.1</untitled-ontology-2:nummer>
         <rdfs:isDefinedBy>Luftfahrzeug mit horizontal an den Seiten seines Rumpfes angebrachten Tragflächen</rdfs:isDefinedBy>
     </owl:Class>
-
+    
 
 
     <!-- http://www.dfki.de/lt/onto/adrz/disaster.owl#Fläche -->
@@ -708,7 +721,7 @@ Die plötzliche Volumenerweiterung verursacht eine Druckwelle, die bei einer ide
         <untitled-ontology-2:nummer>1.5</untitled-ontology-2:nummer>
         <untitled-ontology-2:synonyms>Gebiet</untitled-ontology-2:synonyms>
     </owl:Class>
-
+    
 
 
     <!-- http://www.dfki.de/lt/onto/adrz/disaster.owl#Flächenbrand -->
@@ -719,7 +732,7 @@ Die plötzliche Volumenerweiterung verursacht eine Druckwelle, die bei einer ide
         <rdfs:isDefinedBy>Unter einem Flächenbrand versteht man ein Feuer, das sich über einen größeren Bereich ausbreitet. Vor allem in der Natur kommt es vor, dass sich ein kleines, räumlich sehr begrenztes Feuer zu einem Flächenbrand entwickelt. Je größer ein Flächenbrand ist, umso schwieriger wird die Bekämpfung durch die Feuerwehr. Bei großen Bränden auf einer sehr großen Fläche kann es sogar vorkommen, dass ein Löschen mit herkömmlichen Mitteln gar nicht mehr möglich ist. In einem solchen Fall beschränken sich die Heldfer dann darauf, ein weiteres Ausbreiten des Flächenbrandes zu vermeiden.
 Unter Flächenbrand versteht man in der Feuerwehr ein Schadfeuer im Freien am Boden.</rdfs:isDefinedBy>
     </owl:Class>
-
+    
 
 
     <!-- http://www.dfki.de/lt/onto/adrz/disaster.owl#Formation -->
@@ -732,7 +745,7 @@ Taktische Einheit
 Taktischer Verband
 Dienststelle</untitled-ontology-2:synonyms>
     </owl:Class>
-
+    
 
 
     <!-- http://www.dfki.de/lt/onto/adrz/disaster.owl#FortentwickelterBrand -->
@@ -740,23 +753,28 @@ Dienststelle</untitled-ontology-2:synonyms>
     <owl:Class rdf:about="http://www.dfki.de/lt/onto/adrz/disaster.owl#FortentwickelterBrand">
         <rdfs:subClassOf rdf:resource="http://www.dfki.de/lt/onto/adrz/disaster.owl#Brand"/>
     </owl:Class>
-
+    
 
 
     <!-- http://www.dfki.de/lt/onto/adrz/disaster.owl#Foto -->
 
     <owl:Class rdf:about="http://www.dfki.de/lt/onto/adrz/disaster.owl#Foto">
         <rdfs:subClassOf rdf:resource="http://www.dfki.de/lt/onto/adrz/disaster.owl#Aufnahme"/>
+        <untitled-ontology-2:synonyms>Bildaufnahme
+Fotografie</untitled-ontology-2:synonyms>
+        <rdfs:isDefinedBy>Prozess der Erfassung und Darstellung von Bildern durch eine Kamera oder ein ähnliches Gerät
+Anfertigen einer Fotografie</rdfs:isDefinedBy>
     </owl:Class>
-
+    
 
 
     <!-- http://www.dfki.de/lt/onto/adrz/disaster.owl#Funkgerät -->
 
     <owl:Class rdf:about="http://www.dfki.de/lt/onto/adrz/disaster.owl#Funkgerät">
         <rdfs:subClassOf rdf:resource="http://www.dfki.de/lt/onto/adrz/disaster.owl#Kommunikation"/>
+        <rdfs:isDefinedBy>Sende- und Empfangsgerät für die Nachrichtenübermittlung über Funk</rdfs:isDefinedBy>
     </owl:Class>
-
+    
 
 
     <!-- http://www.dfki.de/lt/onto/adrz/disaster.owl#Führung -->
@@ -765,7 +783,7 @@ Dienststelle</untitled-ontology-2:synonyms>
         <rdfs:subClassOf rdf:resource="http://www.dfki.de/lt/onto/adrz/disaster.owl#Gefahrenabwehr"/>
         <untitled-ontology-2:nummer>3.6.1</untitled-ontology-2:nummer>
     </owl:Class>
-
+    
 
 
     <!-- http://www.dfki.de/lt/onto/adrz/disaster.owl#FührungLeitung -->
@@ -773,7 +791,7 @@ Dienststelle</untitled-ontology-2:synonyms>
     <owl:Class rdf:about="http://www.dfki.de/lt/onto/adrz/disaster.owl#FührungLeitung">
         <rdfs:subClassOf rdf:resource="http://www.dfki.de/lt/onto/adrz/disaster.owl#Maßname"/>
     </owl:Class>
-
+    
 
 
     <!-- http://www.dfki.de/lt/onto/adrz/disaster.owl#Gebäude -->
@@ -783,7 +801,7 @@ Dienststelle</untitled-ontology-2:synonyms>
         <untitled-ontology-2:nummer>1.20</untitled-ontology-2:nummer>
         <rdfs:isDefinedBy>Bauwerk, das Räume einschließt, betreten werden kann und dem Aufenthalt von Menschen, Tieren oder der Lagerung von Sachen dient.</rdfs:isDefinedBy>
     </owl:Class>
-
+    
 
 
     <!-- http://www.dfki.de/lt/onto/adrz/disaster.owl#Gefahr -->
@@ -791,8 +809,9 @@ Dienststelle</untitled-ontology-2:synonyms>
     <owl:Class rdf:about="http://www.dfki.de/lt/onto/adrz/disaster.owl#Gefahr">
         <rdfs:subClassOf rdf:resource="http://www.dfki.de/lt/onto/adrz/disaster.owl#Anlass"/>
         <untitled-ontology-2:nummer>1.18</untitled-ontology-2:nummer>
+        <rdfs:isDefinedBy>Zustand, Umstand oder Vorgang, durch dessen Einwirkung ein Schaden an einem Schutzgut entstehen kann.</rdfs:isDefinedBy>
     </owl:Class>
-
+    
 
 
     <!-- http://www.dfki.de/lt/onto/adrz/disaster.owl#Gefahrenabwehr -->
@@ -801,7 +820,7 @@ Dienststelle</untitled-ontology-2:synonyms>
         <rdfs:subClassOf rdf:resource="http://www.dfki.de/lt/onto/adrz/disaster.owl#Maßname"/>
         <untitled-ontology-2:nummer>3</untitled-ontology-2:nummer>
     </owl:Class>
-
+    
 
 
     <!-- http://www.dfki.de/lt/onto/adrz/disaster.owl#GefährlicheStoffe -->
@@ -809,7 +828,7 @@ Dienststelle</untitled-ontology-2:synonyms>
     <owl:Class rdf:about="http://www.dfki.de/lt/onto/adrz/disaster.owl#GefährlicheStoffe">
         <rdfs:subClassOf rdf:resource="http://www.dfki.de/lt/onto/adrz/disaster.owl#Kontamination"/>
     </owl:Class>
-
+    
 
 
     <!-- http://www.dfki.de/lt/onto/adrz/disaster.owl#Gegenstand -->
@@ -818,7 +837,7 @@ Dienststelle</untitled-ontology-2:synonyms>
         <rdfs:subClassOf rdf:resource="http://www.dfki.de/lt/onto/adrz/disaster.owl#PhysicalThing"/>
         <untitled-ontology-2:nummer>6</untitled-ontology-2:nummer>
     </owl:Class>
-
+    
 
 
     <!-- http://www.dfki.de/lt/onto/adrz/disaster.owl#GemeindeKreisangehörigeStadt -->
@@ -827,7 +846,7 @@ Dienststelle</untitled-ontology-2:synonyms>
         <rdfs:subClassOf rdf:resource="http://www.dfki.de/lt/onto/adrz/disaster.owl#Verwaltungsstufen"/>
         <untitled-ontology-2:nummer>4.3.1</untitled-ontology-2:nummer>
     </owl:Class>
-
+    
 
 
     <!-- http://www.dfki.de/lt/onto/adrz/disaster.owl#Gerettet -->
@@ -835,7 +854,7 @@ Dienststelle</untitled-ontology-2:synonyms>
     <owl:Class rdf:about="http://www.dfki.de/lt/onto/adrz/disaster.owl#Gerettet">
         <rdfs:subClassOf rdf:resource="http://www.dfki.de/lt/onto/adrz/disaster.owl#StatusLebewesen"/>
     </owl:Class>
-
+    
 
 
     <!-- http://www.dfki.de/lt/onto/adrz/disaster.owl#GerichteteBewegung -->
@@ -844,7 +863,7 @@ Dienststelle</untitled-ontology-2:synonyms>
         <rdfs:subClassOf rdf:resource="http://www.dfki.de/lt/onto/adrz/disaster.owl#RichtungenBewegungen"/>
         <untitled-ontology-2:nummer>7.2</untitled-ontology-2:nummer>
     </owl:Class>
-
+    
 
 
     <!-- http://www.dfki.de/lt/onto/adrz/disaster.owl#Geräte -->
@@ -852,8 +871,9 @@ Dienststelle</untitled-ontology-2:synonyms>
     <owl:Class rdf:about="http://www.dfki.de/lt/onto/adrz/disaster.owl#Geräte">
         <rdfs:subClassOf rdf:resource="http://www.dfki.de/lt/onto/adrz/disaster.owl#Einsatzmittel"/>
         <untitled-ontology-2:nummer>6.4.10</untitled-ontology-2:nummer>
+        <rdfs:isDefinedBy>Gebrauchsgegenstände, die dem Menschen als Werkzeug, Vorrichtung oder Ausrüstungsgegenstand dienen</rdfs:isDefinedBy>
     </owl:Class>
-
+    
 
 
     <!-- http://www.dfki.de/lt/onto/adrz/disaster.owl#Gesundheitswesen -->
@@ -861,8 +881,9 @@ Dienststelle</untitled-ontology-2:synonyms>
     <owl:Class rdf:about="http://www.dfki.de/lt/onto/adrz/disaster.owl#Gesundheitswesen">
         <rdfs:subClassOf rdf:resource="http://www.dfki.de/lt/onto/adrz/disaster.owl#Maßname"/>
         <untitled-ontology-2:nummer>3.2.1</untitled-ontology-2:nummer>
+        <rdfs:isDefinedBy>Das Gesundheitswesen stellt die medizinische Versorgung der Bevölkerung und der Einsatzkräfte sicher – auch als Partnerorganisation im Bevölkerungsschutz. Dazu gehören ebenfalls vorsorgliche Massnahmen im Hinblick auf Katastrophen und Notlagen sowie die psychologische Betreuung.</rdfs:isDefinedBy>
     </owl:Class>
-
+    
 
 
     <!-- http://www.dfki.de/lt/onto/adrz/disaster.owl#Großverband -->
@@ -872,7 +893,7 @@ Dienststelle</untitled-ontology-2:synonyms>
         <untitled-ontology-2:nummer>4.2.3</untitled-ontology-2:nummer>
         <rdfs:isDefinedBy>Verband III = Großverband (&gt; 2 Abteilungen)</rdfs:isDefinedBy>
     </owl:Class>
-
+    
 
 
     <!-- http://www.dfki.de/lt/onto/adrz/disaster.owl#Gruppe -->
@@ -882,7 +903,7 @@ Dienststelle</untitled-ontology-2:synonyms>
         <untitled-ontology-2:nummer>4.1.3</untitled-ontology-2:nummer>
         <rdfs:isDefinedBy>Taktische Einheit, bestehend aus 9 Personen</rdfs:isDefinedBy>
     </owl:Class>
-
+    
 
 
     <!-- http://www.dfki.de/lt/onto/adrz/disaster.owl#Größenordnungen -->
@@ -890,7 +911,7 @@ Dienststelle</untitled-ontology-2:synonyms>
     <owl:Class rdf:about="http://www.dfki.de/lt/onto/adrz/disaster.owl#Größenordnungen">
         <untitled-ontology-2:nummer>4</untitled-ontology-2:nummer>
     </owl:Class>
-
+    
 
 
     <!-- http://www.dfki.de/lt/onto/adrz/disaster.owl#Hebegerät -->
@@ -900,7 +921,7 @@ Dienststelle</untitled-ontology-2:synonyms>
         <untitled-ontology-2:nummer>6.1.12</untitled-ontology-2:nummer>
         <rdfs:isDefinedBy>Geräte zum Heben und Bewegen von Lasten. Dabei wird die Last – im Gegensatz zu Aufzügen – nicht fest geführt, sondern freischwebend oder mitschwebend gehoben.</rdfs:isDefinedBy>
     </owl:Class>
-
+    
 
 
     <!-- http://www.dfki.de/lt/onto/adrz/disaster.owl#HebenVonLasten -->
@@ -909,7 +930,7 @@ Dienststelle</untitled-ontology-2:synonyms>
         <rdfs:subClassOf rdf:resource="http://www.dfki.de/lt/onto/adrz/disaster.owl#Gefahrenabwehr"/>
         <untitled-ontology-2:nummer>3.1.5</untitled-ontology-2:nummer>
     </owl:Class>
-
+    
 
 
     <!-- http://www.dfki.de/lt/onto/adrz/disaster.owl#Hilfsorganisation -->
@@ -919,7 +940,7 @@ Dienststelle</untitled-ontology-2:synonyms>
         <untitled-ontology-2:nummer>2.3</untitled-ontology-2:nummer>
         <rdfs:isDefinedBy>Organisation mit dem Zweck, Menschen oder Tieren zu helfen oder Sachwerte wie besonders schützenswerte Kulturgüter zu schützen.</rdfs:isDefinedBy>
     </owl:Class>
-
+    
 
 
     <!-- http://www.dfki.de/lt/onto/adrz/disaster.owl#Hinweis -->
@@ -929,7 +950,7 @@ Dienststelle</untitled-ontology-2:synonyms>
         <untitled-ontology-2:nummer>10.9.20</untitled-ontology-2:nummer>
         <untitled-ontology-2:nummer>9.1</untitled-ontology-2:nummer>
     </owl:Class>
-
+    
 
 
     <!-- http://www.dfki.de/lt/onto/adrz/disaster.owl#Hubschrauber -->
@@ -939,15 +960,16 @@ Dienststelle</untitled-ontology-2:synonyms>
         <untitled-ontology-2:nummer>6.3.2</untitled-ontology-2:nummer>
         <rdfs:isDefinedBy>Flugzeug, das schmale, sich in der Waagerechten drehende Flügel hat und senkrecht startet</rdfs:isDefinedBy>
     </owl:Class>
-
+    
 
 
     <!-- http://www.dfki.de/lt/onto/adrz/disaster.owl#Hydrant -->
 
     <owl:Class rdf:about="http://www.dfki.de/lt/onto/adrz/disaster.owl#Hydrant">
         <rdfs:subClassOf rdf:resource="http://www.dfki.de/lt/onto/adrz/disaster.owl#Brauchwasser"/>
+        <rdfs:isDefinedBy>Ein Hydrant ist Teil der zentralen Löschwasserversorgung von Städten und Gemeinden. Er ermöglicht der Feuerwehr die Wasserentnahme aus dem öffentlichen Wasserleitungsnetz (Sammelwasserversorgung).</rdfs:isDefinedBy>
     </owl:Class>
-
+    
 
 
     <!-- http://www.dfki.de/lt/onto/adrz/disaster.owl#InstandhaltungInstandsetzung -->
@@ -960,7 +982,7 @@ Instandsetzung
 materielle Infrastruktur</untitled-ontology-2:synonyms>
         <rdfs:isDefinedBy>Darunter ist zu verstehen, dass Feuerwehreinrichtungen in Stand gehalten werden und schadhafte Ausrüstungen, Geräte und Fahrzeuge unverzüglich der Benutzung entzogen werden.</rdfs:isDefinedBy>
     </owl:Class>
-
+    
 
 
     <!-- http://www.dfki.de/lt/onto/adrz/disaster.owl#Kampfmittelräumung -->
@@ -972,7 +994,7 @@ materielle Infrastruktur</untitled-ontology-2:synonyms>
 Kampfmittelbeseitigung</untitled-ontology-2:synonyms>
         <rdfs:isDefinedBy>Beseitigung von Kampfmitteln und sonstigen Hinterlassenschaften kriegerischer Auseinandersetzungen und somit der von ihnen ausgehenden Gefahr.</rdfs:isDefinedBy>
     </owl:Class>
-
+    
 
 
     <!-- http://www.dfki.de/lt/onto/adrz/disaster.owl#KatSAlarm -->
@@ -982,7 +1004,7 @@ Kampfmittelbeseitigung</untitled-ontology-2:synonyms>
         <untitled-ontology-2:nummer>1.15</untitled-ontology-2:nummer>
         <untitled-ontology-2:synonyms>Alarm für den Katastrophenschutz</untitled-ontology-2:synonyms>
     </owl:Class>
-
+    
 
 
     <!-- http://www.dfki.de/lt/onto/adrz/disaster.owl#Kettenfahrzeug -->
@@ -993,15 +1015,16 @@ Kampfmittelbeseitigung</untitled-ontology-2:synonyms>
         <untitled-ontology-2:synonyms>Raupenfahrzeug</untitled-ontology-2:synonyms>
         <rdfs:isDefinedBy>Landfahrzeug, das mittels eines Kettenfahrwerks mit einer Gleiskette bewegt wird</rdfs:isDefinedBy>
     </owl:Class>
-
+    
 
 
     <!-- http://www.dfki.de/lt/onto/adrz/disaster.owl#Kommunikation -->
 
     <owl:Class rdf:about="http://www.dfki.de/lt/onto/adrz/disaster.owl#Kommunikation">
         <rdfs:subClassOf rdf:resource="http://www.dfki.de/lt/onto/adrz/disaster.owl#Einsatzmittel"/>
+        <rdfs:isDefinedBy>Austausch oder die Übertragung von Informationen,</rdfs:isDefinedBy>
     </owl:Class>
-
+    
 
 
     <!-- http://www.dfki.de/lt/onto/adrz/disaster.owl#Kontamination -->
@@ -1011,7 +1034,7 @@ Kampfmittelbeseitigung</untitled-ontology-2:synonyms>
         <untitled-ontology-2:nummer>1.11</untitled-ontology-2:nummer>
         <rdfs:isDefinedBy>Kontamination ist die Verunreinigung der Oberflächen des Menschen, des Bodens, von Gewässern oder Gegenständen mit ABC-Gefahrstoffen</rdfs:isDefinedBy>
     </owl:Class>
-
+    
 
 
     <!-- http://www.dfki.de/lt/onto/adrz/disaster.owl#Kraftrad -->
@@ -1021,7 +1044,7 @@ Kampfmittelbeseitigung</untitled-ontology-2:synonyms>
         <untitled-ontology-2:nummer>6.1.9</untitled-ontology-2:nummer>
         <rdfs:isDefinedBy>zweirädriges Kraftfahrzeug</rdfs:isDefinedBy>
     </owl:Class>
-
+    
 
 
     <!-- http://www.dfki.de/lt/onto/adrz/disaster.owl#KreisKreisfreieStadt -->
@@ -1030,7 +1053,7 @@ Kampfmittelbeseitigung</untitled-ontology-2:synonyms>
         <rdfs:subClassOf rdf:resource="http://www.dfki.de/lt/onto/adrz/disaster.owl#Verwaltungsstufen"/>
         <untitled-ontology-2:nummer>4.3.2</untitled-ontology-2:nummer>
     </owl:Class>
-
+    
 
 
     <!-- http://www.dfki.de/lt/onto/adrz/disaster.owl#LandgebundenesFahrzeug -->
@@ -1038,16 +1061,19 @@ Kampfmittelbeseitigung</untitled-ontology-2:synonyms>
     <owl:Class rdf:about="http://www.dfki.de/lt/onto/adrz/disaster.owl#LandgebundenesFahrzeug">
         <rdfs:subClassOf rdf:resource="http://www.dfki.de/lt/onto/adrz/disaster.owl#Fahrzeug"/>
         <untitled-ontology-2:nummer>6.1.1</untitled-ontology-2:nummer>
+        <untitled-ontology-2:synonyms>Landfahrzeug</untitled-ontology-2:synonyms>
+        <rdfs:isDefinedBy>Fahrzeug, das ausschließlich oder überwiegend auf der Landfläche eine Distanz überwindet</rdfs:isDefinedBy>
     </owl:Class>
-
+    
 
 
     <!-- http://www.dfki.de/lt/onto/adrz/disaster.owl#Lastwagen -->
 
     <owl:Class rdf:about="http://www.dfki.de/lt/onto/adrz/disaster.owl#Lastwagen">
         <rdfs:subClassOf rdf:resource="http://www.dfki.de/lt/onto/adrz/disaster.owl#MehrspurigesKraftfahrzeug"/>
+        <rdfs:isDefinedBy>zu den Nutzfahrzeugen gehörendes Kraftfahrzeug, mit dem Güter befördert werden</rdfs:isDefinedBy>
     </owl:Class>
-
+    
 
 
     <!-- http://www.dfki.de/lt/onto/adrz/disaster.owl#Lautsprecher -->
@@ -1055,8 +1081,9 @@ Kampfmittelbeseitigung</untitled-ontology-2:synonyms>
     <owl:Class rdf:about="http://www.dfki.de/lt/onto/adrz/disaster.owl#Lautsprecher">
         <rdfs:subClassOf rdf:resource="http://www.dfki.de/lt/onto/adrz/disaster.owl#Einsatzmittel"/>
         <untitled-ontology-2:nummer>6.4.2</untitled-ontology-2:nummer>
+        <rdfs:isDefinedBy>elektrisches Gerät, das Töne [verstärkt] wiedergibt</rdfs:isDefinedBy>
     </owl:Class>
-
+    
 
 
     <!-- http://www.dfki.de/lt/onto/adrz/disaster.owl#Lebewesen -->
@@ -1070,7 +1097,7 @@ Kampfmittelbeseitigung</untitled-ontology-2:synonyms>
             </owl:Restriction>
         </rdfs:subClassOf>
     </owl:Class>
-
+    
 
 
     <!-- http://www.dfki.de/lt/onto/adrz/disaster.owl#Luftfahrzeug -->
@@ -1080,7 +1107,7 @@ Kampfmittelbeseitigung</untitled-ontology-2:synonyms>
         <untitled-ontology-2:nummer>6.3</untitled-ontology-2:nummer>
         <rdfs:isDefinedBy>Fahrzeug, das sich in der Luft fortbewegen kann</rdfs:isDefinedBy>
     </owl:Class>
-
+    
 
 
     <!-- http://www.dfki.de/lt/onto/adrz/disaster.owl#Löscheinsatz -->
@@ -1088,17 +1115,10 @@ Kampfmittelbeseitigung</untitled-ontology-2:synonyms>
     <owl:Class rdf:about="http://www.dfki.de/lt/onto/adrz/disaster.owl#Löscheinsatz">
         <rdfs:subClassOf rdf:resource="http://www.dfki.de/lt/onto/adrz/disaster.owl#Gefahrenabwehr"/>
         <untitled-ontology-2:nummer>3.1.1</untitled-ontology-2:nummer>
-        <rdfs:isDefinedBy>Der Löscheinsatz im Sinne dieser Vorschrift ist jede Tätigkeit der
-Feuerwehr, bei der Strahlrohre vorgenommen werden; beispielswei-
-se der Löschangriff bei einem Brandeinsatz, das Schützen gefährde-
-ter Menschen oder das Schützen gefährdeter Objekte durch Abrie-
-geln, sowie das Niederschlagen, Abdrängen oder Verwirbeln gefähr-
-licher Dämpfe und Gase.
-Der Löscheinsatz beinhaltet bei der Vornahme von Strahlrohren
-auch alle Maßnahmen, die von der taktischen Einheit zum Retten
-oder zum Schutz von Menschen durchgeführt werden.</rdfs:isDefinedBy>
+        <rdfs:isDefinedBy>Der Löscheinsatz im Sinne dieser Vorschrift ist jede Tätigkeit der Feuerwehr, bei der Strahlrohre vorgenommen werden; beispielsweise der Löschangriff bei einem Brandeinsatz, das Schützen gefährdeter Menschen oder das Schützen gefährdeter Objekte durch Abriegeln, sowie das Niederschlagen, Abdrängen oder Verwirbeln gefährlicher Dämpfe und Gase.
+Der Löscheinsatz beinhaltet bei der Vornahme von Strahlrohren auch alle Maßnahmen, die von der taktischen Einheit zum Retten oder zum Schutz von Menschen durchgeführt werden.</rdfs:isDefinedBy>
     </owl:Class>
-
+    
 
 
     <!-- http://www.dfki.de/lt/onto/adrz/disaster.owl#Maßname -->
@@ -1106,7 +1126,7 @@ oder zum Schutz von Menschen durchgeführt werden.</rdfs:isDefinedBy>
     <owl:Class rdf:about="http://www.dfki.de/lt/onto/adrz/disaster.owl#Maßname">
         <untitled-ontology-2:nummer>1.16</untitled-ontology-2:nummer>
     </owl:Class>
-
+    
 
 
     <!-- http://www.dfki.de/lt/onto/adrz/disaster.owl#MehrspurigesKraftfahrzeug -->
@@ -1116,7 +1136,7 @@ oder zum Schutz von Menschen durchgeführt werden.</rdfs:isDefinedBy>
         <untitled-ontology-2:nummer>6.1.2</untitled-ontology-2:nummer>
         <rdfs:isDefinedBy>von einem Motor angetriebenes Straßenfahrzeug, welches mehrere Spuren auf einer Fahrbahn benötigt</rdfs:isDefinedBy>
     </owl:Class>
-
+    
 
 
     <!-- http://www.dfki.de/lt/onto/adrz/disaster.owl#MessenSpüren -->
@@ -1126,15 +1146,16 @@ oder zum Schutz von Menschen durchgeführt werden.</rdfs:isDefinedBy>
         <untitled-ontology-2:nummer>3.1.19</untitled-ontology-2:nummer>
         <rdfs:isDefinedBy>Konzentrationsbestimmung und Suche nach freigesetzten Gefahrstoffen und denen von ihnen ausgehenden Gefahren mit einfachen Nachweismöglichkeiten, die eine ja/nein Aussage ermöglichen.</rdfs:isDefinedBy>
     </owl:Class>
-
+    
 
 
     <!-- http://www.dfki.de/lt/onto/adrz/disaster.owl#Mineralöl -->
 
     <owl:Class rdf:about="http://www.dfki.de/lt/onto/adrz/disaster.owl#Mineralöl">
         <rdfs:subClassOf rdf:resource="http://www.dfki.de/lt/onto/adrz/disaster.owl#Kontamination"/>
+        <rdfs:isDefinedBy>Kontamination von Lebensmitteln durch Mineralöl.</rdfs:isDefinedBy>
     </owl:Class>
-
+    
 
 
     <!-- http://www.dfki.de/lt/onto/adrz/disaster.owl#NichtBefahrbar -->
@@ -1143,7 +1164,7 @@ oder zum Schutz von Menschen durchgeführt werden.</rdfs:isDefinedBy>
         <rdfs:subClassOf rdf:resource="http://www.dfki.de/lt/onto/adrz/disaster.owl#Zugänglichkeit"/>
         <rdfs:isDefinedBy>blockiert</rdfs:isDefinedBy>
     </owl:Class>
-
+    
 
 
     <!-- http://www.dfki.de/lt/onto/adrz/disaster.owl#NochBetroffen -->
@@ -1154,7 +1175,7 @@ oder zum Schutz von Menschen durchgeführt werden.</rdfs:isDefinedBy>
         <untitled-ontology-2:synonyms>von einer Gefahr noch betroffenes Gebiet
 ehemals betroffenes Gebiet</untitled-ontology-2:synonyms>
     </owl:Class>
-
+    
 
 
     <!-- http://www.dfki.de/lt/onto/adrz/disaster.owl#Organisation -->
@@ -1162,7 +1183,7 @@ ehemals betroffenes Gebiet</untitled-ontology-2:synonyms>
     <owl:Class rdf:about="http://www.dfki.de/lt/onto/adrz/disaster.owl#Organisation">
         <untitled-ontology-2:nummer>2</untitled-ontology-2:nummer>
     </owl:Class>
-
+    
 
 
     <!-- http://www.dfki.de/lt/onto/adrz/disaster.owl#OrtenMitRettungshunden -->
@@ -1170,8 +1191,9 @@ ehemals betroffenes Gebiet</untitled-ontology-2:synonyms>
     <owl:Class rdf:about="http://www.dfki.de/lt/onto/adrz/disaster.owl#OrtenMitRettungshunden">
         <rdfs:subClassOf rdf:resource="http://www.dfki.de/lt/onto/adrz/disaster.owl#Gefahrenabwehr"/>
         <untitled-ontology-2:nummer>3.1.14</untitled-ontology-2:nummer>
+        <rdfs:isDefinedBy>Personenrettung durch den Einsatz des biologischen Ortungsmittels Hund. Dies geschieht bei der Flächensuche und individuellen Vermisstensuche (&quot;Mantrailing&quot;) in Zusammenarbeit mit der Polizei und bei Trümmerlagen im Rahmen der originären Feuerwehrtätigkeit.</rdfs:isDefinedBy>
     </owl:Class>
-
+    
 
 
     <!-- http://www.dfki.de/lt/onto/adrz/disaster.owl#Ortsfest -->
@@ -1180,7 +1202,7 @@ ehemals betroffenes Gebiet</untitled-ontology-2:synonyms>
         <rdfs:subClassOf rdf:resource="http://www.dfki.de/lt/onto/adrz/disaster.owl#Gegenstand"/>
         <untitled-ontology-2:nummer>1.19</untitled-ontology-2:nummer>
     </owl:Class>
-
+    
 
 
     <!-- http://www.dfki.de/lt/onto/adrz/disaster.owl#Person -->
@@ -1188,14 +1210,15 @@ ehemals betroffenes Gebiet</untitled-ontology-2:synonyms>
     <owl:Class rdf:about="http://www.dfki.de/lt/onto/adrz/disaster.owl#Person">
         <rdfs:subClassOf rdf:resource="http://www.dfki.de/lt/onto/adrz/disaster.owl#Lebewesen"/>
         <untitled-ontology-2:nummer>1.4</untitled-ontology-2:nummer>
+        <untitled-ontology-2:synonyms>Mensch</untitled-ontology-2:synonyms>
     </owl:Class>
-
+    
 
 
     <!-- http://www.dfki.de/lt/onto/adrz/disaster.owl#PhysicalThing -->
 
     <owl:Class rdf:about="http://www.dfki.de/lt/onto/adrz/disaster.owl#PhysicalThing"/>
-
+    
 
 
     <!-- http://www.dfki.de/lt/onto/adrz/disaster.owl#PolizeiBundespolizeiZoll -->
@@ -1204,15 +1227,16 @@ ehemals betroffenes Gebiet</untitled-ontology-2:synonyms>
         <rdfs:subClassOf rdf:resource="http://www.dfki.de/lt/onto/adrz/disaster.owl#Organisation"/>
         <untitled-ontology-2:nummer>2.5</untitled-ontology-2:nummer>
     </owl:Class>
-
+    
 
 
     <!-- http://www.dfki.de/lt/onto/adrz/disaster.owl#Radioaktivität -->
 
     <owl:Class rdf:about="http://www.dfki.de/lt/onto/adrz/disaster.owl#Radioaktivität">
         <rdfs:subClassOf rdf:resource="http://www.dfki.de/lt/onto/adrz/disaster.owl#Kontamination"/>
+        <rdfs:isDefinedBy>ungewollte Verunreinigung von Oberflächen, Gegenständen oder Lebewesen mit radioaktiven Substanzen, die eine Gefahr für Gesundheit und Umwelt darstellt</rdfs:isDefinedBy>
     </owl:Class>
-
+    
 
 
     <!-- http://www.dfki.de/lt/onto/adrz/disaster.owl#RettenAusHöhenUndTiefen -->
@@ -1220,8 +1244,11 @@ ehemals betroffenes Gebiet</untitled-ontology-2:synonyms>
     <owl:Class rdf:about="http://www.dfki.de/lt/onto/adrz/disaster.owl#RettenAusHöhenUndTiefen">
         <rdfs:subClassOf rdf:resource="http://www.dfki.de/lt/onto/adrz/disaster.owl#Gefahrenabwehr"/>
         <untitled-ontology-2:nummer>3.1.2</untitled-ontology-2:nummer>
+        <untitled-ontology-2:synonyms>Höhenrettung
+Tiefenrettung</untitled-ontology-2:synonyms>
+        <rdfs:isDefinedBy>Aufsuchen, rettungsdienstliche bzw. notärztliche Versorgung und Evakuierung von Menschen aus Notlagen in Höhen oder Tiefen</rdfs:isDefinedBy>
     </owl:Class>
-
+    
 
 
     <!-- http://www.dfki.de/lt/onto/adrz/disaster.owl#RichtungEinesEinsatzes -->
@@ -1230,7 +1257,7 @@ ehemals betroffenes Gebiet</untitled-ontology-2:synonyms>
         <rdfs:subClassOf rdf:resource="http://www.dfki.de/lt/onto/adrz/disaster.owl#RichtungenBewegungen"/>
         <untitled-ontology-2:nummer>7.1</untitled-ontology-2:nummer>
     </owl:Class>
-
+    
 
 
     <!-- http://www.dfki.de/lt/onto/adrz/disaster.owl#RichtungenBewegungen -->
@@ -1239,15 +1266,16 @@ ehemals betroffenes Gebiet</untitled-ontology-2:synonyms>
         <rdfs:subClassOf rdf:resource="http://www.dfki.de/lt/onto/adrz/disaster.owl#Attribute"/>
         <untitled-ontology-2:nummer>7</untitled-ontology-2:nummer>
     </owl:Class>
-
+    
 
 
     <!-- http://www.dfki.de/lt/onto/adrz/disaster.owl#Roboter -->
 
     <owl:Class rdf:about="http://www.dfki.de/lt/onto/adrz/disaster.owl#Roboter">
         <rdfs:subClassOf rdf:resource="http://www.dfki.de/lt/onto/adrz/disaster.owl#LandgebundenesFahrzeug"/>
+        <rdfs:isDefinedBy>Automat, der ferngesteuert oder nach Sensorsignalen bzw. einprogrammierten Befehlsfolgen anstelle eines Menschen bestimmte mechanische Tätigkeiten verrichtet</rdfs:isDefinedBy>
     </owl:Class>
-
+    
 
 
     <!-- http://www.dfki.de/lt/onto/adrz/disaster.owl#Räumen -->
@@ -1260,8 +1288,10 @@ Beseitigung von Hindernissen
 Freimachen
 Freiräumen</untitled-ontology-2:synonyms>
     </owl:Class>
+    
 
-    <!-- http://www.dfki.de/lt/onto/adrz/disaster.owl#Räumen -->
+
+    <!-- http://www.dfki.de/lt/onto/adrz/disaster.owl#Räumen_Gebäude -->
 
     <owl:Class rdf:about="http://www.dfki.de/lt/onto/adrz/disaster.owl#Räumen_Gebäude">
         <rdfs:subClassOf rdf:resource="http://www.dfki.de/lt/onto/adrz/disaster.owl#Gefahrenabwehr"/>
@@ -1270,14 +1300,17 @@ Freiräumen</untitled-ontology-2:synonyms>
 </untitled-ontology-2:synonyms>
         <rdfs:isDefinedBy>Notfallmäßiges ungeplantes Herausbringen von Personen aus einem Gefahrenbereich</rdfs:isDefinedBy>
     </owl:Class>
+    
+
 
     <!-- http://www.dfki.de/lt/onto/adrz/disaster.owl#Räumgerät -->
 
     <owl:Class rdf:about="http://www.dfki.de/lt/onto/adrz/disaster.owl#Räumgerät">
         <rdfs:subClassOf rdf:resource="http://www.dfki.de/lt/onto/adrz/disaster.owl#LandgebundenesFahrzeug"/>
         <untitled-ontology-2:nummer>6.1.11</untitled-ontology-2:nummer>
+        <rdfs:isDefinedBy>Fahrzeug zum Entfernen oder Zerstören von Hindernissen, z.B. Raupe, Radlader</rdfs:isDefinedBy>
     </owl:Class>
-
+    
 
 
     <!-- http://www.dfki.de/lt/onto/adrz/disaster.owl#Sammeln -->
@@ -1286,7 +1319,7 @@ Freiräumen</untitled-ontology-2:synonyms>
         <rdfs:subClassOf rdf:resource="http://www.dfki.de/lt/onto/adrz/disaster.owl#RichtungenBewegungen"/>
         <untitled-ontology-2:nummer>7.8</untitled-ontology-2:nummer>
     </owl:Class>
-
+    
 
 
     <!-- http://www.dfki.de/lt/onto/adrz/disaster.owl#Sammelstelle -->
@@ -1295,7 +1328,7 @@ Freiräumen</untitled-ontology-2:synonyms>
         <rdfs:subClassOf rdf:resource="http://www.dfki.de/lt/onto/adrz/disaster.owl#Einrichtung"/>
         <untitled-ontology-2:nummer>10.3.22</untitled-ontology-2:nummer>
     </owl:Class>
-
+    
 
 
     <!-- http://www.dfki.de/lt/onto/adrz/disaster.owl#Schienenfahrzeug -->
@@ -1305,7 +1338,7 @@ Freiräumen</untitled-ontology-2:synonyms>
         <untitled-ontology-2:nummer>6.1.7</untitled-ontology-2:nummer>
         <rdfs:isDefinedBy>Fahrzeug, das auf Schienen fährt oder gleitet</rdfs:isDefinedBy>
     </owl:Class>
-
+    
 
 
     <!-- http://www.dfki.de/lt/onto/adrz/disaster.owl#Schlachten -->
@@ -1314,7 +1347,7 @@ Freiräumen</untitled-ontology-2:synonyms>
         <rdfs:subClassOf rdf:resource="http://www.dfki.de/lt/onto/adrz/disaster.owl#VeterinärwesenTier"/>
         <untitled-ontology-2:nummer>3.5.2</untitled-ontology-2:nummer>
     </owl:Class>
-
+    
 
 
     <!-- http://www.dfki.de/lt/onto/adrz/disaster.owl#SchwereAktiviät -->
@@ -1322,7 +1355,7 @@ Freiräumen</untitled-ontology-2:synonyms>
     <owl:Class rdf:about="http://www.dfki.de/lt/onto/adrz/disaster.owl#SchwereAktiviät">
         <rdfs:subClassOf rdf:resource="http://www.dfki.de/lt/onto/adrz/disaster.owl#Attribute"/>
     </owl:Class>
-
+    
 
 
     <!-- http://www.dfki.de/lt/onto/adrz/disaster.owl#SchwierigBefahrbar -->
@@ -1331,7 +1364,7 @@ Freiräumen</untitled-ontology-2:synonyms>
         <rdfs:subClassOf rdf:resource="http://www.dfki.de/lt/onto/adrz/disaster.owl#Zugänglichkeit"/>
         <rdfs:isDefinedBy>teilblockiert</rdfs:isDefinedBy>
     </owl:Class>
-
+    
 
 
     <!-- http://www.dfki.de/lt/onto/adrz/disaster.owl#Sirene -->
@@ -1341,15 +1374,16 @@ Freiräumen</untitled-ontology-2:synonyms>
         <untitled-ontology-2:nummer>6.4.1</untitled-ontology-2:nummer>
         <rdfs:isDefinedBy>Gerät, das laute, meist lang anhaltende, heulende Töne erzeugt, mit denen Signale besonders zur Warnung bei Gefahr gegeben werden</rdfs:isDefinedBy>
     </owl:Class>
-
+    
 
 
     <!-- http://www.dfki.de/lt/onto/adrz/disaster.owl#Smartphone -->
 
     <owl:Class rdf:about="http://www.dfki.de/lt/onto/adrz/disaster.owl#Smartphone">
         <rdfs:subClassOf rdf:resource="http://www.dfki.de/lt/onto/adrz/disaster.owl#Kommunikation"/>
+        <rdfs:isDefinedBy>Mobiltelefon mit umfangreichen Computer-Funktionen. Smartphones zeichnen sich vor allem durch die Bedienung über einen kapazitiven Touchscreen aus sowie die Möglichkeit der einfachen Installation vieler verschiedener Apps.</rdfs:isDefinedBy>
     </owl:Class>
-
+    
 
 
     <!-- http://www.dfki.de/lt/onto/adrz/disaster.owl#SonstigeEinrichtung -->
@@ -1358,7 +1392,7 @@ Freiräumen</untitled-ontology-2:synonyms>
         <rdfs:subClassOf rdf:resource="http://www.dfki.de/lt/onto/adrz/disaster.owl#Organisation"/>
         <untitled-ontology-2:nummer>2.6</untitled-ontology-2:nummer>
     </owl:Class>
-
+    
 
 
     <!-- http://www.dfki.de/lt/onto/adrz/disaster.owl#SonstigesSchadensgebiet -->
@@ -1367,7 +1401,7 @@ Freiräumen</untitled-ontology-2:synonyms>
         <rdfs:subClassOf rdf:resource="http://www.dfki.de/lt/onto/adrz/disaster.owl#Fläche"/>
         <untitled-ontology-2:nummer>1.10</untitled-ontology-2:nummer>
     </owl:Class>
-
+    
 
 
     <!-- http://www.dfki.de/lt/onto/adrz/disaster.owl#Sprengen -->
@@ -1375,8 +1409,10 @@ Freiräumen</untitled-ontology-2:synonyms>
     <owl:Class rdf:about="http://www.dfki.de/lt/onto/adrz/disaster.owl#Sprengen">
         <rdfs:subClassOf rdf:resource="http://www.dfki.de/lt/onto/adrz/disaster.owl#Gefahrenabwehr"/>
         <untitled-ontology-2:nummer>3.1.9</untitled-ontology-2:nummer>
+        <rdfs:isDefinedBy>Zerstörung eines Objektes oder Hindernis durch Sprengstoff, u.a. im Rahmen von Rette- und Bergesprengungen bei Katastropheneinsätzen,
+Dammsprengungen und dem Entfernen von Verklausungen bei Hochwassereinsätzen, Safe-T-Cut Sprengungen im Zuge von Katastropheneinsätzen durch Windbrüche, Lawinenauslösesprengungen im Gelände und per Hubschrauber und sämtlichen Sprengungen bei Gefahr in Verzug</rdfs:isDefinedBy>
     </owl:Class>
-
+    
 
 
     <!-- http://www.dfki.de/lt/onto/adrz/disaster.owl#Sprengmittel -->
@@ -1386,7 +1422,7 @@ Freiräumen</untitled-ontology-2:synonyms>
         <untitled-ontology-2:nummer>6.4.3</untitled-ontology-2:nummer>
         <rdfs:isDefinedBy>zur Sprengung notwendiges Mittel (wie Sprengstoff, Zündschnur)</rdfs:isDefinedBy>
     </owl:Class>
-
+    
 
 
     <!-- http://www.dfki.de/lt/onto/adrz/disaster.owl#Staffel -->
@@ -1396,7 +1432,7 @@ Freiräumen</untitled-ontology-2:synonyms>
         <untitled-ontology-2:nummer>4.1.2</untitled-ontology-2:nummer>
         <rdfs:isDefinedBy>eine Einheit der Feuerwehr. Sie besteht aus zwei Trupps, einem Maschinisten und dem Staffelführer. Die Staffel ist auf vielen Fahrzeugen als Besatzung zu finden.</rdfs:isDefinedBy>
     </owl:Class>
-
+    
 
 
     <!-- http://www.dfki.de/lt/onto/adrz/disaster.owl#Stagnant -->
@@ -1404,8 +1440,10 @@ Freiräumen</untitled-ontology-2:synonyms>
     <owl:Class rdf:about="http://www.dfki.de/lt/onto/adrz/disaster.owl#Stagnant">
         <rdfs:subClassOf rdf:resource="http://www.dfki.de/lt/onto/adrz/disaster.owl#Tendenz"/>
         <untitled-ontology-2:nummer>7.8</untitled-ontology-2:nummer>
+        <untitled-ontology-2:synonyms>stillstehend
+ruhend</untitled-ontology-2:synonyms>
     </owl:Class>
-
+    
 
 
     <!-- http://www.dfki.de/lt/onto/adrz/disaster.owl#StatusLebewesen -->
@@ -1413,7 +1451,7 @@ Freiräumen</untitled-ontology-2:synonyms>
     <owl:Class rdf:about="http://www.dfki.de/lt/onto/adrz/disaster.owl#StatusLebewesen">
         <rdfs:subClassOf rdf:resource="http://www.dfki.de/lt/onto/adrz/disaster.owl#Attribute"/>
     </owl:Class>
-
+    
 
 
     <!-- http://www.dfki.de/lt/onto/adrz/disaster.owl#Steigend -->
@@ -1421,16 +1459,18 @@ Freiräumen</untitled-ontology-2:synonyms>
     <owl:Class rdf:about="http://www.dfki.de/lt/onto/adrz/disaster.owl#Steigend">
         <rdfs:subClassOf rdf:resource="http://www.dfki.de/lt/onto/adrz/disaster.owl#Tendenz"/>
         <untitled-ontology-2:nummer>7.7</untitled-ontology-2:nummer>
+        <rdfs:isDefinedBy>sich nach oben bewegend</rdfs:isDefinedBy>
     </owl:Class>
-
+    
 
 
     <!-- http://www.dfki.de/lt/onto/adrz/disaster.owl#Tablet -->
 
     <owl:Class rdf:about="http://www.dfki.de/lt/onto/adrz/disaster.owl#Tablet">
         <rdfs:subClassOf rdf:resource="http://www.dfki.de/lt/onto/adrz/disaster.owl#Kommunikation"/>
+        <rdfs:isDefinedBy>tragbarer, flacher Computer in besonders leichter Ausführung mit einem Touchscreen, aber, anders als bei Notebooks, ohne ausklappbare mechanische Tastatur. Ein Tablet ist eine spezielle Bauform eines Personal Computers, die zu den Handheld-Geräten zählt.</rdfs:isDefinedBy>
     </owl:Class>
-
+    
 
 
     <!-- http://www.dfki.de/lt/onto/adrz/disaster.owl#TaktischeEinheiten -->
@@ -1440,7 +1480,7 @@ Freiräumen</untitled-ontology-2:synonyms>
         <untitled-ontology-2:nummer>4.1</untitled-ontology-2:nummer>
         <rdfs:isDefinedBy>Zusammenfassung von Personal und Material</rdfs:isDefinedBy>
     </owl:Class>
-
+    
 
 
     <!-- http://www.dfki.de/lt/onto/adrz/disaster.owl#TaktischeVerbände -->
@@ -1454,7 +1494,7 @@ Meistens besteht die Kreisfeuerwehrbereitschaft (bestehen nicht in allen Bundesl
 
 Verband I = Bereitschaft (&gt; 2 Züge) Verband II = Abteilung (&gt; 2 Bereitschaften) Verband III = Großverband (&gt; 2 Abteilungen)</rdfs:isDefinedBy>
     </owl:Class>
-
+    
 
 
     <!-- http://www.dfki.de/lt/onto/adrz/disaster.owl#TechnischeHilfeleistung -->
@@ -1462,8 +1502,9 @@ Verband I = Bereitschaft (&gt; 2 Züge) Verband II = Abteilung (&gt; 2 Bereitsch
     <owl:Class rdf:about="http://www.dfki.de/lt/onto/adrz/disaster.owl#TechnischeHilfeleistung">
         <rdfs:subClassOf rdf:resource="http://www.dfki.de/lt/onto/adrz/disaster.owl#Gefahrenabwehr"/>
         <untitled-ontology-2:nummer>3.1.4</untitled-ontology-2:nummer>
+        <rdfs:isDefinedBy>Maßnahmen zur Abwehr von Gefahren für Leben, Gesundheit oder Sachen, die aus Explosionen, Überschwemmungen, Unfällen und ähnlichen Ereignissen entstehen und mit den entsprechenden Einsatzmitteln durchgeführt werden</rdfs:isDefinedBy>
     </owl:Class>
-
+    
 
 
     <!-- http://www.dfki.de/lt/onto/adrz/disaster.owl#TechnischesHilfwerk -->
@@ -1473,7 +1514,7 @@ Verband I = Bereitschaft (&gt; 2 Züge) Verband II = Abteilung (&gt; 2 Bereitsch
         <untitled-ontology-2:nummer>2.2</untitled-ontology-2:nummer>
         <rdfs:isDefinedBy>Die Bundesanstalt Technisches Hilfswerk ist die deutsche Zivil- und Katastrophenschutzorganisation des Bundes mit ehrenamtlichen Helfern und hauptamtlichen Mitarbeitern im Geschäftsbereich des Bundesministeriums des Innern und für Heimat.</rdfs:isDefinedBy>
     </owl:Class>
-
+    
 
 
     <!-- http://www.dfki.de/lt/onto/adrz/disaster.owl#Teilzerstört -->
@@ -1482,7 +1523,7 @@ Verband I = Bereitschaft (&gt; 2 Züge) Verband II = Abteilung (&gt; 2 Bereitsch
         <rdfs:subClassOf rdf:resource="http://www.dfki.de/lt/onto/adrz/disaster.owl#Zerstörung"/>
         <rdfs:isDefinedBy>teilweise zusammengebrochen</rdfs:isDefinedBy>
     </owl:Class>
-
+    
 
 
     <!-- http://www.dfki.de/lt/onto/adrz/disaster.owl#Tendenz -->
@@ -1490,7 +1531,7 @@ Verband I = Bereitschaft (&gt; 2 Züge) Verband II = Abteilung (&gt; 2 Bereitsch
     <owl:Class rdf:about="http://www.dfki.de/lt/onto/adrz/disaster.owl#Tendenz">
         <rdfs:subClassOf rdf:resource="http://www.dfki.de/lt/onto/adrz/disaster.owl#Attribute"/>
     </owl:Class>
-
+    
 
 
     <!-- http://www.dfki.de/lt/onto/adrz/disaster.owl#Tier -->
@@ -1498,7 +1539,7 @@ Verband I = Bereitschaft (&gt; 2 Züge) Verband II = Abteilung (&gt; 2 Bereitsch
     <owl:Class rdf:about="http://www.dfki.de/lt/onto/adrz/disaster.owl#Tier">
         <rdfs:subClassOf rdf:resource="http://www.dfki.de/lt/onto/adrz/disaster.owl#Lebewesen"/>
     </owl:Class>
-
+    
 
 
     <!-- http://www.dfki.de/lt/onto/adrz/disaster.owl#Tot -->
@@ -1506,7 +1547,7 @@ Verband I = Bereitschaft (&gt; 2 Züge) Verband II = Abteilung (&gt; 2 Bereitsch
     <owl:Class rdf:about="http://www.dfki.de/lt/onto/adrz/disaster.owl#Tot">
         <rdfs:subClassOf rdf:resource="http://www.dfki.de/lt/onto/adrz/disaster.owl#StatusLebewesen"/>
     </owl:Class>
-
+    
 
 
     <!-- http://www.dfki.de/lt/onto/adrz/disaster.owl#TotalZerstört -->
@@ -1515,7 +1556,7 @@ Verband I = Bereitschaft (&gt; 2 Züge) Verband II = Abteilung (&gt; 2 Bereitsch
         <rdfs:subClassOf rdf:resource="http://www.dfki.de/lt/onto/adrz/disaster.owl#Zerstörung"/>
         <rdfs:isDefinedBy>total zusammengebrochen</rdfs:isDefinedBy>
     </owl:Class>
-
+    
 
 
     <!-- http://www.dfki.de/lt/onto/adrz/disaster.owl#Totalausfall -->
@@ -1526,7 +1567,7 @@ Verband I = Bereitschaft (&gt; 2 Züge) Verband II = Abteilung (&gt; 2 Bereitsch
         <untitled-ontology-2:nummer>7.13</untitled-ontology-2:nummer>
         <untitled-ontology-2:synonyms>stark erhöhte Aktivität</untitled-ontology-2:synonyms>
     </owl:Class>
-
+    
 
 
     <!-- http://www.dfki.de/lt/onto/adrz/disaster.owl#Transport -->
@@ -1534,8 +1575,9 @@ Verband I = Bereitschaft (&gt; 2 Züge) Verband II = Abteilung (&gt; 2 Bereitsch
     <owl:Class rdf:about="http://www.dfki.de/lt/onto/adrz/disaster.owl#Transport">
         <rdfs:subClassOf rdf:resource="http://www.dfki.de/lt/onto/adrz/disaster.owl#Gefahrenabwehr"/>
         <untitled-ontology-2:nummer>3.1.10</untitled-ontology-2:nummer>
+        <rdfs:isDefinedBy>Beförderung von Gütern, Personen, Tieren oder Nachrichten durch Transportmittel von einem Ort zu einem anderen Ort.</rdfs:isDefinedBy>
     </owl:Class>
-
+    
 
 
     <!-- http://www.dfki.de/lt/onto/adrz/disaster.owl#Trinkwasser -->
@@ -1545,7 +1587,7 @@ Verband I = Bereitschaft (&gt; 2 Züge) Verband II = Abteilung (&gt; 2 Bereitsch
         <untitled-ontology-2:nummer>6.4.4</untitled-ontology-2:nummer>
         <rdfs:isDefinedBy>Wasser für den menschlichen Bedarf, das zum Trinken, zum Kochen, zur Zubereitung von Speisen und Getränken bestimmt ist</rdfs:isDefinedBy>
     </owl:Class>
-
+    
 
 
     <!-- http://www.dfki.de/lt/onto/adrz/disaster.owl#Trupp -->
@@ -1555,7 +1597,7 @@ Verband I = Bereitschaft (&gt; 2 Züge) Verband II = Abteilung (&gt; 2 Bereitsch
         <untitled-ontology-2:nummer>4.1.1</untitled-ontology-2:nummer>
         <rdfs:isDefinedBy>die kleinste selbständige Einheit der Feuerwehr besteht aus zwei Feuerwehrleuten. Der erfahrenere soll der Truppführer, der weniger erfahrene der ihm unterstellte Truppmann sein. Ein Trupp erfüllt die ihm gestellten Aufgaben immer zusammen. In größeren Einheiten wie Staffel oder Löschgruppe gibt es mehrere Trupps, die je nach Aufgabe bezeichnet werden. Es gibt Angriffstrupp, Wassertrupp und Schlauchtrupp.</rdfs:isDefinedBy>
     </owl:Class>
-
+    
 
 
     <!-- http://www.dfki.de/lt/onto/adrz/disaster.owl#Unterbringung -->
@@ -1563,8 +1605,9 @@ Verband I = Bereitschaft (&gt; 2 Züge) Verband II = Abteilung (&gt; 2 Bereitsch
     <owl:Class rdf:about="http://www.dfki.de/lt/onto/adrz/disaster.owl#Unterbringung">
         <rdfs:subClassOf rdf:resource="http://www.dfki.de/lt/onto/adrz/disaster.owl#Betreuungswesen"/>
         <untitled-ontology-2:nummer>3.3.2</untitled-ontology-2:nummer>
+        <rdfs:isDefinedBy>Die Unterbringung nach Betreuungsrecht ist eine mit Freiheitsentziehung verbundene Unterbringung in einem Krankenhaus, einem Heim oder auch in einer Wohnung.</rdfs:isDefinedBy>
     </owl:Class>
-
+    
 
 
     <!-- http://www.dfki.de/lt/onto/adrz/disaster.owl#Unterkunft -->
@@ -1574,7 +1617,7 @@ Verband I = Bereitschaft (&gt; 2 Züge) Verband II = Abteilung (&gt; 2 Bereitsch
         <untitled-ontology-2:nummer>6.4.8</untitled-ontology-2:nummer>
         <rdfs:isDefinedBy>geschützte Stelle, die zumindest dem Übernachten dient. Die meisten Unterkünfte dienen dem Wohnen.</rdfs:isDefinedBy>
     </owl:Class>
-
+    
 
 
     <!-- http://www.dfki.de/lt/onto/adrz/disaster.owl#VerlaufFläche -->
@@ -1582,7 +1625,7 @@ Verband I = Bereitschaft (&gt; 2 Züge) Verband II = Abteilung (&gt; 2 Bereitsch
     <owl:Class rdf:about="http://www.dfki.de/lt/onto/adrz/disaster.owl#VerlaufFläche">
         <rdfs:subClassOf rdf:resource="http://www.dfki.de/lt/onto/adrz/disaster.owl#Attribute"/>
     </owl:Class>
-
+    
 
 
     <!-- http://www.dfki.de/lt/onto/adrz/disaster.owl#Verletzt -->
@@ -1590,7 +1633,7 @@ Verband I = Bereitschaft (&gt; 2 Züge) Verband II = Abteilung (&gt; 2 Bereitsch
     <owl:Class rdf:about="http://www.dfki.de/lt/onto/adrz/disaster.owl#Verletzt">
         <rdfs:subClassOf rdf:resource="http://www.dfki.de/lt/onto/adrz/disaster.owl#StatusLebewesen"/>
     </owl:Class>
-
+    
 
 
     <!-- http://www.dfki.de/lt/onto/adrz/disaster.owl#Vermisst -->
@@ -1598,7 +1641,7 @@ Verband I = Bereitschaft (&gt; 2 Züge) Verband II = Abteilung (&gt; 2 Bereitsch
     <owl:Class rdf:about="http://www.dfki.de/lt/onto/adrz/disaster.owl#Vermisst">
         <rdfs:subClassOf rdf:resource="http://www.dfki.de/lt/onto/adrz/disaster.owl#StatusLebewesen"/>
     </owl:Class>
-
+    
 
 
     <!-- http://www.dfki.de/lt/onto/adrz/disaster.owl#Vermutung -->
@@ -1613,7 +1656,7 @@ Möglichkeit
 nicht bestätigte Information
 unbestätigte Information</untitled-ontology-2:synonyms>
     </owl:Class>
-
+    
 
 
     <!-- http://www.dfki.de/lt/onto/adrz/disaster.owl#Verpflegung -->
@@ -1623,7 +1666,7 @@ unbestätigte Information</untitled-ontology-2:synonyms>
         <untitled-ontology-2:nummer>6.4.7</untitled-ontology-2:nummer>
         <rdfs:isDefinedBy>Versorgung mit Nahrungs- und Genussmitteln bzw. Speisen und Getränken</rdfs:isDefinedBy>
     </owl:Class>
-
+    
 
 
     <!-- http://www.dfki.de/lt/onto/adrz/disaster.owl#Verschüttet -->
@@ -1631,7 +1674,7 @@ unbestätigte Information</untitled-ontology-2:synonyms>
     <owl:Class rdf:about="http://www.dfki.de/lt/onto/adrz/disaster.owl#Verschüttet">
         <rdfs:subClassOf rdf:resource="http://www.dfki.de/lt/onto/adrz/disaster.owl#StatusLebewesen"/>
     </owl:Class>
-
+    
 
 
     <!-- http://www.dfki.de/lt/onto/adrz/disaster.owl#VersorgungBrauchwasser -->
@@ -1639,8 +1682,9 @@ unbestätigte Information</untitled-ontology-2:synonyms>
     <owl:Class rdf:about="http://www.dfki.de/lt/onto/adrz/disaster.owl#VersorgungBrauchwasser">
         <rdfs:subClassOf rdf:resource="http://www.dfki.de/lt/onto/adrz/disaster.owl#VersorgungLogistik"/>
         <untitled-ontology-2:nummer>3.4.5</untitled-ontology-2:nummer>
+        <rdfs:isDefinedBy>Vorrichtungen und Abläufe zur Bereitstellung von Brauchwasser</rdfs:isDefinedBy>
     </owl:Class>
-
+    
 
 
     <!-- http://www.dfki.de/lt/onto/adrz/disaster.owl#VersorgungElektrizität -->
@@ -1648,8 +1692,9 @@ unbestätigte Information</untitled-ontology-2:synonyms>
     <owl:Class rdf:about="http://www.dfki.de/lt/onto/adrz/disaster.owl#VersorgungElektrizität">
         <rdfs:subClassOf rdf:resource="http://www.dfki.de/lt/onto/adrz/disaster.owl#VersorgungLogistik"/>
         <untitled-ontology-2:nummer>3.4.6</untitled-ontology-2:nummer>
+        <rdfs:isDefinedBy>Vorrichtungen und Abläufe zur Bereitstellung von Elektrizität / Strom</rdfs:isDefinedBy>
     </owl:Class>
-
+    
 
 
     <!-- http://www.dfki.de/lt/onto/adrz/disaster.owl#VersorgungLogistik -->
@@ -1658,7 +1703,7 @@ unbestätigte Information</untitled-ontology-2:synonyms>
         <rdfs:subClassOf rdf:resource="http://www.dfki.de/lt/onto/adrz/disaster.owl#Maßname"/>
         <untitled-ontology-2:nummer>3.4.1</untitled-ontology-2:nummer>
     </owl:Class>
-
+    
 
 
     <!-- http://www.dfki.de/lt/onto/adrz/disaster.owl#VersorgungTrinkwasser -->
@@ -1666,8 +1711,9 @@ unbestätigte Information</untitled-ontology-2:synonyms>
     <owl:Class rdf:about="http://www.dfki.de/lt/onto/adrz/disaster.owl#VersorgungTrinkwasser">
         <rdfs:subClassOf rdf:resource="http://www.dfki.de/lt/onto/adrz/disaster.owl#VersorgungLogistik"/>
         <untitled-ontology-2:nummer>3.4.4</untitled-ontology-2:nummer>
+        <rdfs:isDefinedBy>Vorrichtungen und Abläufe zur Bereitstellung von Trinkwasser</rdfs:isDefinedBy>
     </owl:Class>
-
+    
 
 
     <!-- http://www.dfki.de/lt/onto/adrz/disaster.owl#VersorgungVerbrauchsgüterBetriebsstoffe -->
@@ -1676,7 +1722,7 @@ unbestätigte Information</untitled-ontology-2:synonyms>
         <rdfs:subClassOf rdf:resource="http://www.dfki.de/lt/onto/adrz/disaster.owl#VersorgungLogistik"/>
         <untitled-ontology-2:nummer>3.4.3</untitled-ontology-2:nummer>
     </owl:Class>
-
+    
 
 
     <!-- http://www.dfki.de/lt/onto/adrz/disaster.owl#VersorgungVerpflegung -->
@@ -1684,16 +1730,18 @@ unbestätigte Information</untitled-ontology-2:synonyms>
     <owl:Class rdf:about="http://www.dfki.de/lt/onto/adrz/disaster.owl#VersorgungVerpflegung">
         <rdfs:subClassOf rdf:resource="http://www.dfki.de/lt/onto/adrz/disaster.owl#VersorgungLogistik"/>
         <untitled-ontology-2:nummer>3.4.2</untitled-ontology-2:nummer>
+        <rdfs:isDefinedBy>Vorrichtungen und Abläufe zur Bereitstellung von Verpflegung wie Nahrung, Getränke etc.</rdfs:isDefinedBy>
     </owl:Class>
-
+    
 
 
     <!-- http://www.dfki.de/lt/onto/adrz/disaster.owl#Versorgungsausfall -->
 
     <owl:Class rdf:about="http://www.dfki.de/lt/onto/adrz/disaster.owl#Versorgungsausfall">
         <rdfs:subClassOf rdf:resource="http://www.dfki.de/lt/onto/adrz/disaster.owl#Gefahr"/>
+        <rdfs:isDefinedBy>ungeplante Versorgungsunterbrechung</rdfs:isDefinedBy>
     </owl:Class>
-
+    
 
 
     <!-- http://www.dfki.de/lt/onto/adrz/disaster.owl#Verwaltungsstufen -->
@@ -1702,7 +1750,7 @@ unbestätigte Information</untitled-ontology-2:synonyms>
         <rdfs:subClassOf rdf:resource="http://www.dfki.de/lt/onto/adrz/disaster.owl#Größenordnungen"/>
         <untitled-ontology-2:nummer>4.3</untitled-ontology-2:nummer>
     </owl:Class>
-
+    
 
 
     <!-- http://www.dfki.de/lt/onto/adrz/disaster.owl#VeterinärwesenTier -->
@@ -1711,15 +1759,17 @@ unbestätigte Information</untitled-ontology-2:synonyms>
         <rdfs:subClassOf rdf:resource="http://www.dfki.de/lt/onto/adrz/disaster.owl#Maßname"/>
         <untitled-ontology-2:nummer>3.5.1</untitled-ontology-2:nummer>
     </owl:Class>
-
+    
 
 
     <!-- http://www.dfki.de/lt/onto/adrz/disaster.owl#Video -->
 
     <owl:Class rdf:about="http://www.dfki.de/lt/onto/adrz/disaster.owl#Video">
         <rdfs:subClassOf rdf:resource="http://www.dfki.de/lt/onto/adrz/disaster.owl#Aufnahme"/>
+        <untitled-ontology-2:synonyms>Videoaufnahme</untitled-ontology-2:synonyms>
+        <rdfs:isDefinedBy>mithilfe von Videotechnik hergestellte Aufnahme</rdfs:isDefinedBy>
     </owl:Class>
-
+    
 
 
     <!-- http://www.dfki.de/lt/onto/adrz/disaster.owl#Vollbrand -->
@@ -1728,7 +1778,7 @@ unbestätigte Information</untitled-ontology-2:synonyms>
         <rdfs:subClassOf rdf:resource="http://www.dfki.de/lt/onto/adrz/disaster.owl#Brand"/>
         <rdfs:isDefinedBy>die letzte Phase eines Brandes. Man spricht vom Vollbrand eines Zimmers, wenn bereits alle brennbaren Gegenstände im Raum Feuer gefangen haben. In geschlossenen Räumen wird der Vollbrand oft vom Feuerübersprung eingeleitet. Der Vollbrand eines Gebäudes bedeutet, daß das Gebäude in vollem Umfang in Flammen steht.</rdfs:isDefinedBy>
     </owl:Class>
-
+    
 
 
     <!-- http://www.dfki.de/lt/onto/adrz/disaster.owl#Warnen -->
@@ -1736,24 +1786,27 @@ unbestätigte Information</untitled-ontology-2:synonyms>
     <owl:Class rdf:about="http://www.dfki.de/lt/onto/adrz/disaster.owl#Warnen">
         <rdfs:subClassOf rdf:resource="http://www.dfki.de/lt/onto/adrz/disaster.owl#Gefahrenabwehr"/>
         <untitled-ontology-2:nummer>3.6.4</untitled-ontology-2:nummer>
+        <rdfs:isDefinedBy>auf eine drohende Gefahr, z.B. Großbrände, Unwetter, Hochwasser, Bombenentschärfungen, Schadstoffaustritte, hinweisen</rdfs:isDefinedBy>
     </owl:Class>
-
+    
 
 
     <!-- http://www.dfki.de/lt/onto/adrz/disaster.owl#WasserAusfall -->
 
     <owl:Class rdf:about="http://www.dfki.de/lt/onto/adrz/disaster.owl#WasserAusfall">
         <rdfs:subClassOf rdf:resource="http://www.dfki.de/lt/onto/adrz/disaster.owl#Versorgungsausfall"/>
+        <rdfs:isDefinedBy>ungeplante Unterbrechung der Wasserversorgung</rdfs:isDefinedBy>
     </owl:Class>
-
+    
 
 
     <!-- http://www.dfki.de/lt/onto/adrz/disaster.owl#Wassereinbruch -->
 
     <owl:Class rdf:about="http://www.dfki.de/lt/onto/adrz/disaster.owl#Wassereinbruch">
         <rdfs:subClassOf rdf:resource="http://www.dfki.de/lt/onto/adrz/disaster.owl#Gefahr"/>
+        <rdfs:isDefinedBy>plötzliches Eindringen von Wasser</rdfs:isDefinedBy>
     </owl:Class>
-
+    
 
 
     <!-- http://www.dfki.de/lt/onto/adrz/disaster.owl#Wasserfahrzeug -->
@@ -1761,8 +1814,9 @@ unbestätigte Information</untitled-ontology-2:synonyms>
     <owl:Class rdf:about="http://www.dfki.de/lt/onto/adrz/disaster.owl#Wasserfahrzeug">
         <rdfs:subClassOf rdf:resource="http://www.dfki.de/lt/onto/adrz/disaster.owl#Fahrzeug"/>
         <untitled-ontology-2:nummer>6.2.1</untitled-ontology-2:nummer>
+        <rdfs:isDefinedBy>Fahrzeug, das sich im oder auf dem Wasser fortbewegen kann</rdfs:isDefinedBy>
     </owl:Class>
-
+    
 
 
     <!-- http://www.dfki.de/lt/onto/adrz/disaster.owl#Wasserrettung -->
@@ -1770,8 +1824,9 @@ unbestätigte Information</untitled-ontology-2:synonyms>
     <owl:Class rdf:about="http://www.dfki.de/lt/onto/adrz/disaster.owl#Wasserrettung">
         <rdfs:subClassOf rdf:resource="http://www.dfki.de/lt/onto/adrz/disaster.owl#Gefahrenabwehr"/>
         <untitled-ontology-2:nummer>3.1.15</untitled-ontology-2:nummer>
+        <rdfs:isDefinedBy>Hilfemaßnahmen bei Bade-, Boots- und Eisunfällen sowie Flugunfällen im Wasser</rdfs:isDefinedBy>
     </owl:Class>
-
+    
 
 
     <!-- http://www.dfki.de/lt/onto/adrz/disaster.owl#WasserversorgungFörderung -->
@@ -1783,7 +1838,7 @@ unbestätigte Information</untitled-ontology-2:synonyms>
 Wasserförderung
 Bereitstellung von Wasser</untitled-ontology-2:synonyms>
     </owl:Class>
-
+    
 
 
     <!-- http://www.dfki.de/lt/onto/adrz/disaster.owl#Wechselladerfahrzeug -->
@@ -1793,7 +1848,7 @@ Bereitstellung von Wasser</untitled-ontology-2:synonyms>
         <untitled-ontology-2:nummer>6.1.4</untitled-ontology-2:nummer>
         <rdfs:isDefinedBy>Wechselladerfahrzeuge sind Lastkraftwagen oder Anhänger, welche als Trägerfahrzeuge zum Transport von Abrollbehältern konzipiert sind.</rdfs:isDefinedBy>
     </owl:Class>
-
+    
 
 
     <!-- http://www.dfki.de/lt/onto/adrz/disaster.owl#Zelt -->
@@ -1801,8 +1856,10 @@ Bereitstellung von Wasser</untitled-ontology-2:synonyms>
     <owl:Class rdf:about="http://www.dfki.de/lt/onto/adrz/disaster.owl#Zelt">
         <rdfs:subClassOf rdf:resource="http://www.dfki.de/lt/onto/adrz/disaster.owl#Einsatzmittel"/>
         <untitled-ontology-2:nummer>6.4.9</untitled-ontology-2:nummer>
+        <rdfs:isDefinedBy>aus Stoff oder aus Fellen mithilfe von Stangen leicht auf- und abzubauende Behausung
+leichter, oft temporärer Bau, dessen Hülle aus Membranen (v. a. aus Textilien, Planen, aber auch aus Leder, Folie etc.) besteht. In der Regel besteht ein Zelt aus dieser „Zelthaut“ und einer leichten, innen liegenden Tragkonstruktion (Gerüst). Die Tragkonstruktion, meist als Zeltstangen bezeichnet, besteht meist aus einem Skelett an Stäben aus Holz, Bambus, glasfaserverstärktem Kunststoff oder Metall einerseits und Seil-Abspannungen andererseits.</rdfs:isDefinedBy>
     </owl:Class>
-
+    
 
 
     <!-- http://www.dfki.de/lt/onto/adrz/disaster.owl#Zerstörung -->
@@ -1810,7 +1867,7 @@ Bereitstellung von Wasser</untitled-ontology-2:synonyms>
     <owl:Class rdf:about="http://www.dfki.de/lt/onto/adrz/disaster.owl#Zerstörung">
         <rdfs:subClassOf rdf:resource="http://www.dfki.de/lt/onto/adrz/disaster.owl#Beeinträchtigung"/>
     </owl:Class>
-
+    
 
 
     <!-- http://www.dfki.de/lt/onto/adrz/disaster.owl#Zug -->
@@ -1820,7 +1877,7 @@ Bereitstellung von Wasser</untitled-ontology-2:synonyms>
         <untitled-ontology-2:nummer>4.1.4</untitled-ontology-2:nummer>
         <rdfs:isDefinedBy>eine taktische Einheit der Feuerwehr. Ein Zug besteht aus zwei Gruppen (je 9 Feuerwehrleute) und dem Zugtrupp (4 Feuerwehrleute), somit aus 22 Feuerwehrleuten. Ein Löschzug rückt i.d.R. mit folgenden Fahrzeugen aus: Einsatzleitwagen, Löschgruppenfahrzeug, Tanklöschfahrzeug, Drehleiter. Außerdem gibt es den Rüstzug, der bei der technischen Hilfeleistung ausrückt. Dieser besteht meist aus Einsatzleitwagen, Löschgruppenfahrzeug (LF bzw. HLF), Tanklöschfahrzeug, Rüstwagen. Bei Berufsfeuerwehren fahren auf den Löschfahrzeugen meist Staffelbesatzungen, was dann einen etwas geringeren Personalansatz bringt.</rdfs:isDefinedBy>
     </owl:Class>
-
+    
 
 
     <!-- http://www.dfki.de/lt/onto/adrz/disaster.owl#Zugtrupp -->
@@ -1830,7 +1887,7 @@ Bereitstellung von Wasser</untitled-ontology-2:synonyms>
         <untitled-ontology-2:nummer>4.1.5</untitled-ontology-2:nummer>
         <rdfs:isDefinedBy>die Helfer des Zugführers. Um größere Einsätze leiten zu können gibt es Führungsassistenten, die dem Zugführer bei der Einsatzleitung helfen. Das Fahrzeug des Zugtrupps ist i.d.R. ein Einsatzleitwagen. Er wird von einem Maschinisten gefahren, der Zugführer und zwei Führungsassistenten fahren darin mit.</rdfs:isDefinedBy>
     </owl:Class>
-
+    
 
 
     <!-- http://www.dfki.de/lt/onto/adrz/disaster.owl#Zugänglichkeit -->
@@ -1841,7 +1898,7 @@ Bereitstellung von Wasser</untitled-ontology-2:synonyms>
 Befahrbarkeit
 Zugang</untitled-ontology-2:synonyms>
     </owl:Class>
-
+    
 
 
     <!-- http://www.dfki.de/lt/onto/adrz/disaster.owl#deutlichErhöhteAktivität -->
@@ -1852,7 +1909,7 @@ Zugang</untitled-ontology-2:synonyms>
         <untitled-ontology-2:nummer>7.12</untitled-ontology-2:nummer>
         <untitled-ontology-2:synonyms>75% Ausfall</untitled-ontology-2:synonyms>
     </owl:Class>
-
+    
 
 
     <!-- http://www.dfki.de/lt/onto/adrz/disaster.owl#geringfügigeAktivität -->
@@ -1863,7 +1920,7 @@ Zugang</untitled-ontology-2:synonyms>
         <untitled-ontology-2:nummer>7.10</untitled-ontology-2:nummer>
         <untitled-ontology-2:synonyms>25% Ausfall</untitled-ontology-2:synonyms>
     </owl:Class>
-
+    
 
 
     <!-- http://www.dfki.de/lt/onto/adrz/disaster.owl#moderatErhöhteAktivität -->
@@ -1874,7 +1931,7 @@ Zugang</untitled-ontology-2:synonyms>
         <untitled-ontology-2:nummer>7.11</untitled-ontology-2:nummer>
         <untitled-ontology-2:synonyms>50% Ausfall</untitled-ontology-2:synonyms>
     </owl:Class>
-
+    
 
 
     <!-- http://www.dfki.de/lt/onto/adrz/disaster.owl#starkErhöhteAktivität -->
@@ -1884,7 +1941,7 @@ Zugang</untitled-ontology-2:synonyms>
         <untitled-ontology-2:nummer>7.13</untitled-ontology-2:nummer>
         <untitled-ontology-2:synonyms>Totalausfall</untitled-ontology-2:synonyms>
     </owl:Class>
-
+    
 
 
     <!-- http://www.dfki.de/lt/onto/adrz/disaster.owl#ÄrztlicheVersorgung -->
@@ -1892,8 +1949,9 @@ Zugang</untitled-ontology-2:synonyms>
     <owl:Class rdf:about="http://www.dfki.de/lt/onto/adrz/disaster.owl#ÄrztlicheVersorgung">
         <rdfs:subClassOf rdf:resource="http://www.dfki.de/lt/onto/adrz/disaster.owl#Gesundheitswesen"/>
         <untitled-ontology-2:nummer>3.2.2</untitled-ontology-2:nummer>
+        <untitled-ontology-2:synonyms>Medizinische Versorgung</untitled-ontology-2:synonyms>
     </owl:Class>
-
+    
 
 
     <!-- http://www.dfki.de/lt/onto/adrz/disaster.owl#Ölschadenbekämpfung -->
@@ -1901,8 +1959,9 @@ Zugang</untitled-ontology-2:synonyms>
     <owl:Class rdf:about="http://www.dfki.de/lt/onto/adrz/disaster.owl#Ölschadenbekämpfung">
         <rdfs:subClassOf rdf:resource="http://www.dfki.de/lt/onto/adrz/disaster.owl#ABC_CBRN_Schutz"/>
         <untitled-ontology-2:nummer>3.1.21</untitled-ontology-2:nummer>
+        <rdfs:isDefinedBy>Bewältigung von Einsätzen mit gefährlichen Stoffen, insbesondere Mineralölprodukten zu Lande und auf dem Wasser</rdfs:isDefinedBy>
     </owl:Class>
-
+    
 
 
     <!-- http://www.dfki.de/lt/onto/adrz/disaster.owl#Überschwemmung -->
@@ -1910,8 +1969,10 @@ Zugang</untitled-ontology-2:synonyms>
     <owl:Class rdf:about="http://www.dfki.de/lt/onto/adrz/disaster.owl#Überschwemmung">
         <rdfs:subClassOf rdf:resource="http://www.dfki.de/lt/onto/adrz/disaster.owl#Gefahr"/>
         <untitled-ontology-2:nummer>1.7</untitled-ontology-2:nummer>
+        <untitled-ontology-2:synonyms>Überflutung</untitled-ontology-2:synonyms>
+        <rdfs:isDefinedBy>charakterisiert sich durch die zeitliche Bedeckung eines Gebietes durch Wasser, welches ein Flussbett überflutet.</rdfs:isDefinedBy>
     </owl:Class>
-
+    
 
 
     <!-- http://www.dfki.de/lt/onto/adrz/disaster.owl#25ProzentAusfall -->
@@ -1921,7 +1982,7 @@ Zugang</untitled-ontology-2:synonyms>
         <untitled-ontology-2:nummer>7.10</untitled-ontology-2:nummer>
         <untitled-ontology-2:synonyms>geringfügige Aktivität</untitled-ontology-2:synonyms>
     </owl:Class>
-
+    
 
 
     <!-- http://www.dfki.de/lt/onto/adrz/disaster.owl#50ProzentAusfall -->
@@ -1931,7 +1992,7 @@ Zugang</untitled-ontology-2:synonyms>
         <untitled-ontology-2:nummer>7.11</untitled-ontology-2:nummer>
         <untitled-ontology-2:synonyms>moderat erhöhte Akktivität</untitled-ontology-2:synonyms>
     </owl:Class>
-
+    
 
 
     <!-- http://www.dfki.de/lt/onto/adrz/disaster.owl#75ProzentAusfall -->
@@ -1941,10 +2002,10 @@ Zugang</untitled-ontology-2:synonyms>
         <untitled-ontology-2:nummer>7.12</untitled-ontology-2:nummer>
         <untitled-ontology-2:synonyms>deutlich erhöhte Aktivität</untitled-ontology-2:synonyms>
     </owl:Class>
+    
 
 
-
-    <!--
+    <!-- 
     ///////////////////////////////////////////////////////////////////////////////////////
     //
     // Individuals
@@ -1952,7 +2013,7 @@ Zugang</untitled-ontology-2:synonyms>
     ///////////////////////////////////////////////////////////////////////////////////////
      -->
 
-
+    
 
 
     <!-- http://www.dfki.de/lt/onto/adrz/disaster.owl#Gerettet -->
@@ -1960,7 +2021,7 @@ Zugang</untitled-ontology-2:synonyms>
     <owl:NamedIndividual rdf:about="http://www.dfki.de/lt/onto/adrz/disaster.owl#Gerettet">
         <rdf:type rdf:resource="http://www.dfki.de/lt/onto/adrz/disaster.owl#Gerettet"/>
     </owl:NamedIndividual>
-
+    
 
 
     <!-- http://www.dfki.de/lt/onto/adrz/disaster.owl#Tot -->
@@ -1968,7 +2029,7 @@ Zugang</untitled-ontology-2:synonyms>
     <owl:NamedIndividual rdf:about="http://www.dfki.de/lt/onto/adrz/disaster.owl#Tot">
         <rdf:type rdf:resource="http://www.dfki.de/lt/onto/adrz/disaster.owl#Tot"/>
     </owl:NamedIndividual>
-
+    
 
 
     <!-- http://www.dfki.de/lt/onto/adrz/disaster.owl#Verletzt -->
@@ -1976,7 +2037,7 @@ Zugang</untitled-ontology-2:synonyms>
     <owl:NamedIndividual rdf:about="http://www.dfki.de/lt/onto/adrz/disaster.owl#Verletzt">
         <rdf:type rdf:resource="http://www.dfki.de/lt/onto/adrz/disaster.owl#Verletzt"/>
     </owl:NamedIndividual>
-
+    
 
 
     <!-- http://www.dfki.de/lt/onto/adrz/disaster.owl#Vermisst -->
@@ -1984,7 +2045,7 @@ Zugang</untitled-ontology-2:synonyms>
     <owl:NamedIndividual rdf:about="http://www.dfki.de/lt/onto/adrz/disaster.owl#Vermisst">
         <rdf:type rdf:resource="http://www.dfki.de/lt/onto/adrz/disaster.owl#Vermisst"/>
     </owl:NamedIndividual>
-
+    
 
 
     <!-- http://www.dfki.de/lt/onto/adrz/disaster.owl#Verschüttet -->
@@ -1992,8 +2053,39 @@ Zugang</untitled-ontology-2:synonyms>
     <owl:NamedIndividual rdf:about="http://www.dfki.de/lt/onto/adrz/disaster.owl#Verschüttet">
         <rdf:type rdf:resource="http://www.dfki.de/lt/onto/adrz/disaster.owl#Verschüttet"/>
     </owl:NamedIndividual>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Annotations
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    <rdf:Description rdf:about="http://www.dfki.de/lt/onto/adrz/disaster.owl#Gerettet">
+        <untitled-ontology-2:synonyms>außer gefahr</untitled-ontology-2:synonyms>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://www.dfki.de/lt/onto/adrz/disaster.owl#Tot">
+        <untitled-ontology-2:synonyms>leblos
+verstorben</untitled-ontology-2:synonyms>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://www.dfki.de/lt/onto/adrz/disaster.owl#Verletzt">
+        <untitled-ontology-2:synonyms>körperlichen Schaden erlitten habend
+sich eine physische Wunde zugezogen habend</untitled-ontology-2:synonyms>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://www.dfki.de/lt/onto/adrz/disaster.owl#Vermisst">
+        <untitled-ontology-2:synonyms>nicht auffindbar
+seit einer bestimmten Zeit unauffindbar
+gesucht werdend</untitled-ontology-2:synonyms>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://www.dfki.de/lt/onto/adrz/disaster.owl#Verschüttet">
+        <untitled-ontology-2:synonyms>begraben</untitled-ontology-2:synonyms>
+    </rdf:Description>
 </rdf:RDF>
 
 
 
-<!-- Generated by the OWL API (version 4.5.9.2019-02-01T07:24:44Z) https://github.com/owlcs/owlapi -->
+<!-- Generated by the OWL API (version 4.5.25.2023-02-15T19:15:49Z) https://github.com/owlcs/owlapi -->
+
