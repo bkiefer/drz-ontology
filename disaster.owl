@@ -192,6 +192,7 @@ Bestätigt</untitled-ontology-2:synonyms>
     <owl:Class rdf:about="http://www.dfki.de/lt/onto/adrz/disaster.owl#AusfallDerVersorgung">
         <rdfs:subClassOf rdf:resource="http://www.dfki.de/lt/onto/adrz/disaster.owl#Fläche"/>
         <untitled-ontology-2:nummer>1.9</untitled-ontology-2:nummer>
+        <rdfs:isDefinedBy>ungeplante Versorgungsunterbrechung</rdfs:isDefinedBy>
     </owl:Class>
     
 
@@ -225,6 +226,7 @@ Bestätigt</untitled-ontology-2:synonyms>
 
     <owl:Class rdf:about="http://www.dfki.de/lt/onto/adrz/disaster.owl#Baumsturz">
         <rdfs:subClassOf rdf:resource="http://www.dfki.de/lt/onto/adrz/disaster.owl#Gefahr"/>
+        <rdfs:isDefinedBy>Umstürzen eines Baumes oder größere Teile desselben</rdfs:isDefinedBy>
     </owl:Class>
     
 
@@ -233,6 +235,7 @@ Bestätigt</untitled-ontology-2:synonyms>
 
     <owl:Class rdf:about="http://www.dfki.de/lt/onto/adrz/disaster.owl#Beeinträchtigung">
         <rdfs:subClassOf rdf:resource="http://www.dfki.de/lt/onto/adrz/disaster.owl#Attribute"/>
+        <untitled-ontology-2:synonyms>Einschränkung</untitled-ontology-2:synonyms>
     </owl:Class>
     
 
@@ -251,6 +254,7 @@ Bestätigt</untitled-ontology-2:synonyms>
         <untitled-ontology-2:synonyms>Befehlsstelle
 Führungsstelle
 Führungsstelle im Einsatz</untitled-ontology-2:synonyms>
+        <rdfs:isDefinedBy>Sitz der Einsatzleitung</rdfs:isDefinedBy>
     </owl:Class>
     
 
@@ -260,6 +264,7 @@ Führungsstelle im Einsatz</untitled-ontology-2:synonyms>
     <owl:Class rdf:about="http://www.dfki.de/lt/onto/adrz/disaster.owl#Beleuchten">
         <rdfs:subClassOf rdf:resource="http://www.dfki.de/lt/onto/adrz/disaster.owl#Gefahrenabwehr"/>
         <untitled-ontology-2:nummer>3.1.11</untitled-ontology-2:nummer>
+        <rdfs:isDefinedBy>optisches Erleuchten eines Objektes oder einer Fläche mit Kunstlicht</rdfs:isDefinedBy>
     </owl:Class>
     
 
@@ -330,6 +335,8 @@ stellen und zu fördern</rdfs:isDefinedBy>
                 <owl:someValuesFrom rdf:resource="http://www.dfki.de/lt/onto/adrz/disaster.owl#Betreuung"/>
             </owl:Restriction>
         </rdfs:subClassOf>
+        <untitled-ontology-2:synonyms>Betreuungsdienst</untitled-ontology-2:synonyms>
+        <rdfs:isDefinedBy>unterstützt hilfsbedürftige Personen mit Versorgungsgütern, betreut hilfsbedürftige Personen und wirkt bei deren vorübergehenden Unterbringung mit</rdfs:isDefinedBy>
     </owl:Class>
     
 
@@ -447,6 +454,7 @@ Dieser Prozess führt zu Verlusten des Brennstoffs (Verbrauch des Materials).</r
     <owl:Class rdf:about="http://www.dfki.de/lt/onto/adrz/disaster.owl#Bundeswehr">
         <rdfs:subClassOf rdf:resource="http://www.dfki.de/lt/onto/adrz/disaster.owl#Organisation"/>
         <untitled-ontology-2:nummer>2.7</untitled-ontology-2:nummer>
+        <rdfs:isDefinedBy>Die Bundeswehr umfasst die Streitkräfte der Bundesrepublik Deutschland sowie zivile Bereiche</rdfs:isDefinedBy>
     </owl:Class>
     
 
@@ -600,6 +608,8 @@ Organisation, Ordnungskräfte) und der Mitteleinsatz (Deichverteidigungs-materia
 
     <owl:Class rdf:about="http://www.dfki.de/lt/onto/adrz/disaster.owl#Einsturz_Gebäude">
         <rdfs:subClassOf rdf:resource="http://www.dfki.de/lt/onto/adrz/disaster.owl#Gefahr"/>
+        <rdfs:isDefinedBy>Zusammenstürzen eines Gebäudes
+Versagen der Tragstruktur eines Bauwerks. Grund für das Versagen sind Kräfte, die die Tragfähigkeit des Baumaterials übersteigen.</rdfs:isDefinedBy>
     </owl:Class>
     
 
@@ -647,6 +657,8 @@ Jeder Brand, sofern es sich um keine Brandstiftung handelt, beginnt mit einem En
 
     <owl:Class rdf:about="http://www.dfki.de/lt/onto/adrz/disaster.owl#Erdrutsch">
         <rdfs:subClassOf rdf:resource="http://www.dfki.de/lt/onto/adrz/disaster.owl#Gefahr"/>
+        <rdfs:isDefinedBy>Abwärtsbewegung großer Erdmassen an einem Hang
+Abgleiten größerer Erd- und Gesteinsmassen, meistens ausgelöst durch starke Niederschläge und das dadurch bedingte Eindringen von Wasser zwischen vorher gebundene Bodenschichten.</rdfs:isDefinedBy>
     </owl:Class>
     
 
@@ -818,6 +830,7 @@ Anfertigen einer Fotografie</rdfs:isDefinedBy>
     <owl:Class rdf:about="http://www.dfki.de/lt/onto/adrz/disaster.owl#Führung">
         <rdfs:subClassOf rdf:resource="http://www.dfki.de/lt/onto/adrz/disaster.owl#Gefahrenabwehr"/>
         <untitled-ontology-2:nummer>3.6.1</untitled-ontology-2:nummer>
+        <rdfs:isDefinedBy>Einflussnahme auf die Entscheidungen und das Verhalten anderer Menschen mit dem Zweck, mittels steuerndem und richtungsweisendem Einwirken vorgegebene und aufgabenbezogene Ziele zu verwirklichen</rdfs:isDefinedBy>
     </owl:Class>
     
 
@@ -826,6 +839,7 @@ Anfertigen einer Fotografie</rdfs:isDefinedBy>
 
     <owl:Class rdf:about="http://www.dfki.de/lt/onto/adrz/disaster.owl#FührungLeitung">
         <rdfs:subClassOf rdf:resource="http://www.dfki.de/lt/onto/adrz/disaster.owl#Maßname"/>
+        <rdfs:isDefinedBy>Leitung in einem Einsatz ist das gesamtverantwortliche Handeln für eine Einsatzstelle und für die Einsatzkräfte. Führung ist das Einwirken auf Menschen, um Ziele zu erreichen</rdfs:isDefinedBy>
     </owl:Class>
     
 
@@ -855,6 +869,7 @@ Anfertigen einer Fotografie</rdfs:isDefinedBy>
     <owl:Class rdf:about="http://www.dfki.de/lt/onto/adrz/disaster.owl#Gefahrenabwehr">
         <rdfs:subClassOf rdf:resource="http://www.dfki.de/lt/onto/adrz/disaster.owl#Maßname"/>
         <untitled-ontology-2:nummer>3</untitled-ontology-2:nummer>
+        <rdfs:isDefinedBy>Vorbereitung und Durchführung von Maßnahmen zum Vermeiden von Gefahren, die durch Personen oder Sachen ausgehen, und zur Reduzierung einer Gefährdung</rdfs:isDefinedBy>
     </owl:Class>
     
 
@@ -881,6 +896,7 @@ Anfertigen einer Fotografie</rdfs:isDefinedBy>
     <owl:Class rdf:about="http://www.dfki.de/lt/onto/adrz/disaster.owl#GemeindeKreisangehörigeStadt">
         <rdfs:subClassOf rdf:resource="http://www.dfki.de/lt/onto/adrz/disaster.owl#Verwaltungsstufen"/>
         <untitled-ontology-2:nummer>4.3.1</untitled-ontology-2:nummer>
+        <rdfs:isDefinedBy>unterste Verwaltungseinheit des Staates</rdfs:isDefinedBy>
     </owl:Class>
     
 
@@ -964,6 +980,7 @@ Anfertigen einer Fotografie</rdfs:isDefinedBy>
 
     <owl:Class rdf:about="http://www.dfki.de/lt/onto/adrz/disaster.owl#Heben">
         <rdfs:subClassOf rdf:resource="http://www.dfki.de/lt/onto/adrz/disaster.owl#BewegenVonLasten"/>
+        <rdfs:isDefinedBy>Anheben und Tragen von Lasten oder Objekten</rdfs:isDefinedBy>
     </owl:Class>
     
 
@@ -996,6 +1013,7 @@ Hebegerät</untitled-ontology-2:synonyms>
         <rdfs:subClassOf rdf:resource="http://www.dfki.de/lt/onto/adrz/disaster.owl#Attribute"/>
         <untitled-ontology-2:nummer>10.9.20</untitled-ontology-2:nummer>
         <untitled-ontology-2:nummer>9.1</untitled-ontology-2:nummer>
+        <rdfs:isDefinedBy>Anzeichen für etwas; Sachverhalt, der auf etwas hindeutet</rdfs:isDefinedBy>
     </owl:Class>
     
 
@@ -1099,6 +1117,8 @@ Kampfmittelbeseitigung</untitled-ontology-2:synonyms>
     <owl:Class rdf:about="http://www.dfki.de/lt/onto/adrz/disaster.owl#KreisKreisfreieStadt">
         <rdfs:subClassOf rdf:resource="http://www.dfki.de/lt/onto/adrz/disaster.owl#Verwaltungsstufen"/>
         <untitled-ontology-2:nummer>4.3.2</untitled-ontology-2:nummer>
+        <rdfs:isDefinedBy>Ein Landkreis oder Kreis ist nach deutschem Kommunalrecht ein Gemeindeverband und eine Gebietskörperschaft.
+Kreisfreie Städte haben als Gemeinden genügend EinwohnerInnen und Verwaltungskraft, um sowohl die Aufgaben einer kreisangehörigen Gemeinde als auch die Aufgaben eines Kreises zu übernehmen. Sie gehören keinem Landkreis an und sind somit „kreisfrei“. Zugleich bilden sie im Verwaltungsaufbau der Bundesrepublik Deutschland zusammen mit den Kreisen die unterste, dritte Ebene.</rdfs:isDefinedBy>
     </owl:Class>
     
 
@@ -1209,6 +1229,7 @@ Der Löscheinsatz beinhaltet bei der Vornahme von Strahlrohren auch alle Maßnah
 
     <owl:Class rdf:about="http://www.dfki.de/lt/onto/adrz/disaster.owl#Motorkettensäge">
         <rdfs:subClassOf rdf:resource="http://www.dfki.de/lt/onto/adrz/disaster.owl#Geräte"/>
+        <rdfs:isDefinedBy>Motorsäge, bei der auf einer endlosen Kette Sägezähne angebracht sind</rdfs:isDefinedBy>
     </owl:Class>
     
 
@@ -1382,6 +1403,7 @@ Freiräumen</untitled-ontology-2:synonyms>
     <owl:Class rdf:about="http://www.dfki.de/lt/onto/adrz/disaster.owl#Sammelstelle">
         <rdfs:subClassOf rdf:resource="http://www.dfki.de/lt/onto/adrz/disaster.owl#Einrichtung"/>
         <untitled-ontology-2:nummer>10.3.22</untitled-ontology-2:nummer>
+        <rdfs:isDefinedBy>Stätten (Plätze/Räume), bei denen sich Einsatzkräfte sammeln</rdfs:isDefinedBy>
     </owl:Class>
     
 
@@ -1409,6 +1431,7 @@ Freiräumen</untitled-ontology-2:synonyms>
 
     <owl:Class rdf:about="http://www.dfki.de/lt/onto/adrz/disaster.owl#Schneidegerät">
         <rdfs:subClassOf rdf:resource="http://www.dfki.de/lt/onto/adrz/disaster.owl#Geräte"/>
+        <rdfs:isDefinedBy>hydraulisch betriebenes Gerät zum Retten eingeschlossener oder eingeklemmter Personen</rdfs:isDefinedBy>
     </owl:Class>
     
 
@@ -1648,6 +1671,7 @@ Verband I = Bereitschaft (&gt; 2 Züge) Verband II = Abteilung (&gt; 2 Bereitsch
 
     <owl:Class rdf:about="http://www.dfki.de/lt/onto/adrz/disaster.owl#Trennen">
         <rdfs:subClassOf rdf:resource="http://www.dfki.de/lt/onto/adrz/disaster.owl#Gefahrenabwehr"/>
+        <untitled-ontology-2:synonyms>Trennschleifen</untitled-ontology-2:synonyms>
     </owl:Class>
     
 
@@ -1676,6 +1700,7 @@ Verband I = Bereitschaft (&gt; 2 Züge) Verband II = Abteilung (&gt; 2 Bereitsch
 
     <owl:Class rdf:about="http://www.dfki.de/lt/onto/adrz/disaster.owl#Unfall">
         <rdfs:subClassOf rdf:resource="http://www.dfki.de/lt/onto/adrz/disaster.owl#Anlass"/>
+        <rdfs:isDefinedBy>plötzliches, zeitlich und örtlich bestimmbares und von außen einwirkendes Ereignis, bei dem eine natürliche Person unfreiwillig einen Körperschaden erleidet (Personenschaden) oder eine Sache unbeabsichtigt beschädigt wird (Sachschaden)</rdfs:isDefinedBy>
     </owl:Class>
     
 
@@ -2171,5 +2196,5 @@ gesucht werdend</untitled-ontology-2:synonyms>
 
 
 
-<!-- Generated by the OWL API (version 4.5.9.2019-02-01T07:24:44Z) https://github.com/owlcs/owlapi -->
+<!-- Generated by the OWL API (version 4.5.25.2023-02-15T19:15:49Z) https://github.com/owlcs/owlapi -->
 
