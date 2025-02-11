@@ -1,0 +1,823 @@
+_:genid10 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+_:genid10 <http://www.w3.org/2002/07/owl#onProperty> <http://www.dfki.de/lt/onto/drz/disaster.owl#verantwortlichF\u00FCr> .
+_:genid10 <http://www.w3.org/2002/07/owl#someValuesFrom> <http://www.dfki.de/lt/onto/drz/disaster.owl#Zug> .
+_:genid1 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+_:genid1 <http://www.w3.org/2002/07/owl#onProperty> <http://www.dfki.de/lt/onto/drz/disaster.owl#hatFunktion> .
+_:genid1 <http://www.w3.org/2002/07/owl#someValuesFrom> <http://www.dfki.de/lt/onto/drz/disaster.owl#F\u00FChrungLeitung> .
+_:genid2 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+_:genid2 <http://www.w3.org/2002/07/owl#onProperty> <http://www.dfki.de/lt/onto/drz/disaster.owl#hatFunktion> .
+_:genid2 <http://www.w3.org/2002/07/owl#someValuesFrom> <http://www.dfki.de/lt/onto/drz/disaster.owl#Betreuung> .
+_:genid3 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+_:genid3 <http://www.w3.org/2002/07/owl#onProperty> <http://www.dfki.de/lt/onto/drz/disaster.owl#hatAufgabe> .
+_:genid3 <http://www.w3.org/2002/07/owl#someValuesFrom> <http://www.dfki.de/lt/onto/drz/disaster.owl#Ma\u00DFname> .
+_:genid4 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+_:genid4 <http://www.w3.org/2002/07/owl#maxQualifiedCardinality> "1"^^<http://www.w3.org/2001/XMLSchema#nonNegativeInteger> .
+_:genid4 <http://www.w3.org/2002/07/owl#onClass> <http://www.dfki.de/lt/onto/drz/disaster.owl#EinsatzGruppe> .
+_:genid4 <http://www.w3.org/2002/07/owl#onProperty> <http://www.dfki.de/lt/onto/drz/disaster.owl#istZugeordnet> .
+_:genid5 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+_:genid5 <http://www.w3.org/2002/07/owl#onProperty> <http://www.dfki.de/lt/onto/drz/disaster.owl#verantwortlichF\u00FCr> .
+_:genid5 <http://www.w3.org/2002/07/owl#someValuesFrom> <http://www.dfki.de/lt/onto/drz/disaster.owl#Staffel> .
+_:genid6 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+_:genid6 <http://www.w3.org/2002/07/owl#onProperty> <http://www.dfki.de/lt/onto/drz/disaster.owl#verantwortlichF\u00FCr> .
+_:genid6 <http://www.w3.org/2002/07/owl#someValuesFrom> <http://www.dfki.de/lt/onto/drz/disaster.owl#TaktischeEinheiten> .
+_:genid7 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+_:genid7 <http://www.w3.org/2002/07/owl#onProperty> <http://www.dfki.de/lt/onto/drz/disaster.owl#verantwortlichF\u00FCr> .
+_:genid7 <http://www.w3.org/2002/07/owl#someValuesFrom> <http://www.dfki.de/lt/onto/drz/disaster.owl#F\u00FChrungLeitung> .
+_:genid8 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+_:genid8 <http://www.w3.org/2002/07/owl#onProperty> <http://www.dfki.de/lt/onto/drz/disaster.owl#verantwortlichF\u00FCr> .
+_:genid8 <http://www.w3.org/2002/07/owl#someValuesFrom> <http://www.dfki.de/lt/onto/drz/disaster.owl#Gruppe> .
+_:genid9 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+_:genid9 <http://www.w3.org/2002/07/owl#onProperty> <http://www.dfki.de/lt/onto/drz/disaster.owl#zustand> .
+_:genid9 <http://www.w3.org/2002/07/owl#someValuesFrom> <http://www.dfki.de/lt/onto/drz/disaster.owl#StatusLebewesen> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#25ProzentAusfall> <http://www.dfki.de/lt/onto/drz/disaster.owl#nummer> "7.10" .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#25ProzentAusfall> <http://www.dfki.de/lt/onto/drz/disaster.owl#synonyms> "geringf\u00FCgige Aktivit\u00E4t" .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#25ProzentAusfall> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#25ProzentAusfall> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.dfki.de/lt/onto/drz/disaster.owl#SchwereAktivi\u00E4t> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#50ProzentAusfall> <http://www.dfki.de/lt/onto/drz/disaster.owl#nummer> "7.11" .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#50ProzentAusfall> <http://www.dfki.de/lt/onto/drz/disaster.owl#synonyms> "moderat erh\u00F6hte Akktivit\u00E4t" .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#50ProzentAusfall> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#50ProzentAusfall> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.dfki.de/lt/onto/drz/disaster.owl#SchwereAktivi\u00E4t> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#75ProzentAusfall> <http://www.dfki.de/lt/onto/drz/disaster.owl#nummer> "7.12" .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#75ProzentAusfall> <http://www.dfki.de/lt/onto/drz/disaster.owl#synonyms> "deutlich erh\u00F6hte Aktivit\u00E4t" .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#75ProzentAusfall> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#75ProzentAusfall> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.dfki.de/lt/onto/drz/disaster.owl#SchwereAktivi\u00E4t> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#ABC_CBRN_Schutz> <http://www.dfki.de/lt/onto/drz/disaster.owl#nummer> "3.1.18" .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#ABC_CBRN_Schutz> <http://www.dfki.de/lt/onto/drz/disaster.owl#synonyms> "Gefahrstoffeinsatz" .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#ABC_CBRN_Schutz> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#ABC_CBRN_Schutz> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> "Als ABC-Schutz bezeichnet man den Schutz vor atomaren, biologischen und chemischen Gefahren einschlie\u00DFlich ABC-Waffen oder Gefahrgutunf\u00E4llen, beispielsweise direkt durch ABC-Schutzmasken, Schutzr\u00E4ume und Bunkeranlagen, aber auch weiter gefasst durch Absp\u00FCren gef\u00E4hrdeter und Abgrenzen kontaminierter Bereiche.\nIm deutschsprachigen Raum gebr\u00E4uchliche Alternativbezeichnungen zum Akronym \u201EABC\u201C sind:" .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#ABC_CBRN_Schutz> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.dfki.de/lt/onto/drz/disaster.owl#Gefahrenabwehr> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Abteilung> <http://www.dfki.de/lt/onto/drz/disaster.owl#nummer> "4.2.2" .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Abteilung> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Abteilung> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> "Verband II = Abteilung (> 2 Bereitschaften)" .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Abteilung> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.dfki.de/lt/onto/drz/disaster.owl#TaktischeVerb\u00E4nde> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#AkuteGefahr> <http://www.dfki.de/lt/onto/drz/disaster.owl#nummer> "1.13"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#AkuteGefahr> <http://www.dfki.de/lt/onto/drz/disaster.owl#synonyms> "konkrete Gefahr" .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#AkuteGefahr> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#AkuteGefahr> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> "Eine Gefahr, die aktuell droht und daher sofortige Ma\u00DFnahmen erfordert." .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#AkuteGefahr> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.dfki.de/lt/onto/drz/disaster.owl#VerlaufFl\u00E4che> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Akut> <http://www.dfki.de/lt/onto/drz/disaster.owl#nummer> "10.9.21" .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Akut> <http://www.dfki.de/lt/onto/drz/disaster.owl#nummer> "9.2" .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Akut> <http://www.dfki.de/lt/onto/drz/disaster.owl#synonyms> "Akut\nGesichert\nBest\u00E4tigt"@de .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Akut> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Akut> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.dfki.de/lt/onto/drz/disaster.owl#Hinweis> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Angeschlagen> <http://www.dfki.de/lt/onto/drz/disaster.owl#synonyms> "besch\u00E4digt" .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Angeschlagen> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Angeschlagen> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.dfki.de/lt/onto/drz/disaster.owl#Zerst\u00F6rung> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Anh\u00E4nger> <http://www.dfki.de/lt/onto/drz/disaster.owl#nummer> "6.1.6" .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Anh\u00E4nger> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Anh\u00E4nger> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> "angeh\u00E4ngter Wagen ohne eigenen Antrieb" .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Anh\u00E4nger> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.dfki.de/lt/onto/drz/disaster.owl#LandgebundenesFahrzeug> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Anlass> <http://www.dfki.de/lt/onto/drz/disaster.owl#nummer> "1.17" .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Anlass> <http://www.dfki.de/lt/onto/drz/disaster.owl#synonyms> "Ereignis" .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Anlass> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Attribute> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Aufnahme> <http://www.dfki.de/lt/onto/drz/disaster.owl#synonyms> "Aufzeichnung" .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Aufnahme> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Aufnahme> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.dfki.de/lt/onto/drz/disaster.owl#Erkundung> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#AusfallDerVersorgung> <http://www.dfki.de/lt/onto/drz/disaster.owl#nummer> "1.9" .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#AusfallDerVersorgung> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#AusfallDerVersorgung> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> "ungeplante Versorgungsunterbrechung" .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#AusfallDerVersorgung> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.dfki.de/lt/onto/drz/disaster.owl#Fl\u00E4che> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#AusgangspunktEinerBewegung> <http://www.dfki.de/lt/onto/drz/disaster.owl#nummer> "7.3" .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#AusgangspunktEinerBewegung> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#AusgangspunktEinerBewegung> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.dfki.de/lt/onto/drz/disaster.owl#RichtungenBewegungen> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Bagger> <http://www.dfki.de/lt/onto/drz/disaster.owl#nummer> "6.1.13" .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Bagger> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Bagger> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> "gro\u00DFe Baumaschine zum Abtragen von Erdreich o. \u00C4." .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Bagger> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.dfki.de/lt/onto/drz/disaster.owl#LandgebundenesFahrzeug> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#BasisEinheiten> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Baumsturz> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Baumsturz> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> "Umst\u00FCrzen eines Baumes oder gr\u00F6\u00DFere Teile desselben" .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Baumsturz> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.dfki.de/lt/onto/drz/disaster.owl#Gefahr> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Beeintr\u00E4chtigung> <http://www.dfki.de/lt/onto/drz/disaster.owl#synonyms> "Einschr\u00E4nkung" .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Beeintr\u00E4chtigung> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Beeintr\u00E4chtigung> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.dfki.de/lt/onto/drz/disaster.owl#Attribute> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Befehlsstelle> <http://www.dfki.de/lt/onto/drz/disaster.owl#nummer> "1.2" .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Befehlsstelle> <http://www.dfki.de/lt/onto/drz/disaster.owl#synonyms> "Befehlsstelle\nF\u00FChrungsstelle\nF\u00FChrungsstelle im Einsatz" .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Befehlsstelle> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Befehlsstelle> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> "Sitz der Einsatzleitung" .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Befehlsstelle> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid1 .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Befehlsstelle> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.dfki.de/lt/onto/drz/disaster.owl#Einrichtung> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Beleuchten> <http://www.dfki.de/lt/onto/drz/disaster.owl#nummer> "3.1.11" .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Beleuchten> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Beleuchten> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> "optisches Erleuchten eines Objektes oder einer Fl\u00E4che mit Kunstlicht" .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Beleuchten> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.dfki.de/lt/onto/drz/disaster.owl#Gefahrenabwehr> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Beleuchtung> <http://www.dfki.de/lt/onto/drz/disaster.owl#synonyms> "Flutlicht\nFlutlichtstrahler" .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Beleuchtung> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Beleuchtung> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> "Lichterzeugung mithilfe einer k\u00FCnstlichen Lichtquelle sowie die folgende Sichtbarmachung von Objekten, die nicht selbst leuchten" .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Beleuchtung> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.dfki.de/lt/onto/drz/disaster.owl#Einsatzmittel> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Bereitschaft> <http://www.dfki.de/lt/onto/drz/disaster.owl#nummer> "4.2.1" .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Bereitschaft> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Bereitschaft> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> "Verband I = Bereitschaft (> 2 Z\u00FCge)" .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Bereitschaft> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.dfki.de/lt/onto/drz/disaster.owl#TaktischeVerb\u00E4nde> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Bergung> <http://www.dfki.de/lt/onto/drz/disaster.owl#nummer> "3.1.6" .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Bergung> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Bergung> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> "Befreiung von Lebewesen (Mensch und Tier) aus einer nicht lebensbedrohlichen Lage, die jedoch ihre Bewegungsfreiheit einschr\u00E4nkt.\nBefreiung und Sicherstellung von toten bzw. leblosen Personen oder Tieren oder von gef\u00E4hrdeten Sachwerten (Kunstwerke, Gasflaschen etc.) aus dem Gefahrenbereich\nBefreiung und Sicherung von Personen und Sachg\u00FCtern." .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Bergung> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.dfki.de/lt/onto/drz/disaster.owl#Gefahrenabwehr> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#BeseitigenVonWassersch\u00E4den> <http://www.dfki.de/lt/onto/drz/disaster.owl#nummer> "3.1.16" .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#BeseitigenVonWassersch\u00E4den> <http://www.dfki.de/lt/onto/drz/disaster.owl#synonyms> "Pumpen\nLenzen\nBeseitigen von Wassersch\u00E4den"@de .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#BeseitigenVonWassersch\u00E4den> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#BeseitigenVonWassersch\u00E4den> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.dfki.de/lt/onto/drz/disaster.owl#Gefahrenabwehr> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#bestehtAus> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#bestehtAus> <http://www.w3.org/2002/07/owl#inverseOf> <http://www.dfki.de/lt/onto/drz/disaster.owl#istZugeordnet> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Betreuung> <http://www.dfki.de/lt/onto/drz/disaster.owl#nummer> "3.3.1" .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Betreuung> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Betreuung> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> "Auftrag des Betreuungsdienstes ist es, bei St\u00F6rungen oder Ausfall gesellschaftlicher, sozialer oder medizinischer Strukturen, Menschen in Notlagen, die jedoch keiner sofortigen akut- medizinischen Behandlung bed\u00FCrfen, Hilfe anzubieten. Der Betreuungsdienst erg\u00E4nzt und unterst\u00FCtzt auch die Wohlfahrts- und Sozialarbeit im Rahmen des Komplexen Hilfeleistungssystems. Ziel ist die schnellstm\u00F6gliche R\u00FCckkehr zu allt\u00E4glichen Lebensumst\u00E4nden bei Erhalt oder zur Wiederherstellung des k\u00F6rperlichen, geistigen sowie sozialen Wohlbefindens der Betroffenen. Die Eigenhilfe und Selbstbestimmung der Betroffenen ist besonders in den Vordergrund zu\nstellen und zu f\u00F6rdern" .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Betreuung> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.dfki.de/lt/onto/drz/disaster.owl#Betreuungswesen> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Betreuungsstelle> <http://www.dfki.de/lt/onto/drz/disaster.owl#synonyms> "Betreuungsdienst" .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Betreuungsstelle> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Betreuungsstelle> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> "unterst\u00FCtzt hilfsbed\u00FCrftige Personen mit Versorgungsg\u00FCtern, betreut hilfsbed\u00FCrftige Personen und wirkt bei deren vor\u00FCbergehenden Unterbringung mit" .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Betreuungsstelle> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid2 .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Betreuungsstelle> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.dfki.de/lt/onto/drz/disaster.owl#Einrichtung> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Betreuungswesen> <http://www.dfki.de/lt/onto/drz/disaster.owl#nummer> "3.3"^^<http://www.w3.org/2001/XMLSchema#decimal> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Betreuungswesen> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Betreuungswesen> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.dfki.de/lt/onto/drz/disaster.owl#Ma\u00DFname> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#BetriebsstoffeVerbrauchsg\u00FCter> <http://www.dfki.de/lt/onto/drz/disaster.owl#nummer> "6.4.6" .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#BetriebsstoffeVerbrauchsg\u00FCter> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#BetriebsstoffeVerbrauchsg\u00FCter> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> "Betriebsstoffe werden im Herstellungsprozess verbraucht und gehen nicht in das Erzeugnis ein" .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#BetriebsstoffeVerbrauchsg\u00FCter> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.dfki.de/lt/onto/drz/disaster.owl#Einsatzmittel> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#BewegenVonLasten> <http://www.dfki.de/lt/onto/drz/disaster.owl#nummer> "3.1.5" .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#BewegenVonLasten> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#BewegenVonLasten> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.dfki.de/lt/onto/drz/disaster.owl#Gefahrenabwehr> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#BewegungInZweiRichtungen> <http://www.dfki.de/lt/onto/drz/disaster.owl#nummer> "7.5" .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#BewegungInZweiRichtungen> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#BewegungInZweiRichtungen> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.dfki.de/lt/onto/drz/disaster.owl#RichtungenBewegungen> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Bezirk> <http://www.dfki.de/lt/onto/drz/disaster.owl#nummer> "4.3.3" .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Bezirk> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Bezirk> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> "abgegrenztes Gebiet, einen Landstrich, eine Region, insbesondere aber eine hierarchische Gliederungstufe der Verwaltungsgliederung." .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Bezirk> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.dfki.de/lt/onto/drz/disaster.owl#Verwaltungsstufen> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Biologisch> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Biologisch> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.dfki.de/lt/onto/drz/disaster.owl#Kontamination> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Brand> <http://www.dfki.de/lt/onto/drz/disaster.owl#synonyms> "Schadensfeuer" .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Brand> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Brand> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> "Als Brand gilt ein mit einer Lichterscheinung (Feuer, Flamme, Glut, Glimmen, Funken) verbundener Verbrennungs-, Seng- oder Schmelzvorgang, der ohne einen bestimmungsgem\u00E4\u00DFen Herd entstanden ist oder ihn unkontrolliert verlassen hat und sich aus eigener Kraft auszubreiten vermag. Wenn sich ein Feuer unkontrolliert ausbreitet und Personen-, Sach- bzw. Umweltsch\u00E4den anrichtet, wird es durch die Feuerwehr bek\u00E4mpft.\nEin Brand wird auch als Schadensfeuer bezeichnet.\nBei einem Brand werden die brennbaren Materialien und Luftsauerstoff in Verbrennungsprodukte, W\u00E4rme und Licht umgewandelt.\nDieser Prozess f\u00FChrt zu Verlusten des Brennstoffs (Verbrauch des Materials)." .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Brand> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.dfki.de/lt/onto/drz/disaster.owl#Gefahr> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Brauchwasser> <http://www.dfki.de/lt/onto/drz/disaster.owl#nummer> "6.4.5" .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Brauchwasser> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Brauchwasser> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> "f\u00FCr gewerbliche oder industrielle Zwecke bestimmtes Wasser, das nicht als Trinkwasser geeignet ist" .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Brauchwasser> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.dfki.de/lt/onto/drz/disaster.owl#Einsatzmittel> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Br\u00FCcke> <http://www.dfki.de/lt/onto/drz/disaster.owl#nummer> "6.4.11" .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Br\u00FCcke> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Br\u00FCcke> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> "Bauwerk, das einen Verkehrsweg o. \u00C4. \u00FCber ein nat\u00FCrliches oder k\u00FCnstliches Hindernis f\u00FChrt" .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Br\u00FCcke> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.dfki.de/lt/onto/drz/disaster.owl#Einsatzmittel> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Br\u00FCcke> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.dfki.de/lt/onto/drz/disaster.owl#Ortsfest> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Bundesland> <http://www.dfki.de/lt/onto/drz/disaster.owl#nummer> "4.3.4" .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Bundesland> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Bundesland> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> "einzelner Staat eines Bundesstaates" .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Bundesland> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.dfki.de/lt/onto/drz/disaster.owl#Verwaltungsstufen> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#BundesrepublikDeutschland> <http://www.dfki.de/lt/onto/drz/disaster.owl#nummer> "4.3.5" .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#BundesrepublikDeutschland> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#BundesrepublikDeutschland> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.dfki.de/lt/onto/drz/disaster.owl#Verwaltungsstufen> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Bundeswehr> <http://www.dfki.de/lt/onto/drz/disaster.owl#nummer> "2.7" .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Bundeswehr> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Bundeswehr> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> "Die Bundeswehr umfasst die Streitkr\u00E4fte der Bundesrepublik Deutschland sowie zivile Bereiche" .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Bundeswehr> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.dfki.de/lt/onto/drz/disaster.owl#Organisation> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Computer> <http://www.dfki.de/lt/onto/drz/disaster.owl#synonyms> "elektronische Rechenanlage" .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Computer> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Computer> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.dfki.de/lt/onto/drz/disaster.owl#Kommunikation> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Container> <http://www.dfki.de/lt/onto/drz/disaster.owl#nummer> "6.1.5" .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Container> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Container> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> "Gro\u00DFraum-Beh\u00E4lter zur Lagerung und zum Transport von G\u00FCtern." .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Container> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.dfki.de/lt/onto/drz/disaster.owl#LandgebundenesFahrzeug> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Deichverteidigung> <http://www.dfki.de/lt/onto/drz/disaster.owl#nummer> "3.1.17" .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Deichverteidigung> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Deichverteidigung> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> "Begreift alle Ma\u00DFnahmen in sich, die zur Hochwasser- und Eisabwehr bzw. Gefahrenabwehr notwendig sind. Dazu dient der Personeneinsatz (Deichwachen, Hilfsmannschaften, Fachpersonal, Beh\u00F6rdenbedienstete,\nOrganisation, Ordnungskr\u00E4fte) und der Mitteleinsatz (Deichverteidigungs-materialien, Fuhrpark)." .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Deichverteidigung> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.dfki.de/lt/onto/drz/disaster.owl#Gefahrenabwehr> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Dekontamination> <http://www.dfki.de/lt/onto/drz/disaster.owl#nummer> "3.1.20" .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Dekontamination> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Dekontamination> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> "Entfernen von gef\u00E4hrlichen Verunreinigungen (Kontaminationen) von Personen, Objekten oder ungesch\u00FCtzten Fl\u00E4chen und geh\u00F6rt damit zum ABC-Schutz. Die Gef\u00E4hrdungen k\u00F6nnen dabei aus radioaktiven, biologischen oder chemischen Gr\u00FCnden sein." .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Dekontamination> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.dfki.de/lt/onto/drz/disaster.owl#ABC_CBRN_Schutz> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#deutlichErh\u00F6hteAktivit\u00E4t> <http://www.dfki.de/lt/onto/drz/disaster.owl#nummer> "7.12" .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#deutlichErh\u00F6hteAktivit\u00E4t> <http://www.dfki.de/lt/onto/drz/disaster.owl#synonyms> "75% Ausfall" .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#deutlichErh\u00F6hteAktivit\u00E4t> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#deutlichErh\u00F6hteAktivit\u00E4t> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.dfki.de/lt/onto/drz/disaster.owl#SchwereAktivi\u00E4t> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#deutlichErh\u00F6hteAktivit\u00E4t> <http://www.w3.org/2002/07/owl#equivalentClass> <http://www.dfki.de/lt/onto/drz/disaster.owl#75ProzentAusfall> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#DrohendeGefahr> <http://www.dfki.de/lt/onto/drz/disaster.owl#nummer> "1.12" .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#DrohendeGefahr> <http://www.dfki.de/lt/onto/drz/disaster.owl#synonyms> "bevorstehende Gefahr" .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#DrohendeGefahr> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#DrohendeGefahr> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.dfki.de/lt/onto/drz/disaster.owl#VerlaufFl\u00E4che> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Drohne> <http://www.dfki.de/lt/onto/drz/disaster.owl#synonyms> "unbemanntes Luftfahrzeug" .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Drohne> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Drohne> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> "Luftfahrzeug ohne eine an Bord befindliche Besatzung, dessen Steuerung und Navigation entweder ferngesteuert, entlang eines vorprogrammierten Flugwegs oder auch vollst\u00E4ndig autonom erfolgt" .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Drohne> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.dfki.de/lt/onto/drz/disaster.owl#Luftfahrzeug> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#D\u00FCrregebiet> <http://www.dfki.de/lt/onto/drz/disaster.owl#nummer> "1.8" .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#D\u00FCrregebiet> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#D\u00FCrregebiet> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> "von D\u00FCrre betroffenes Gebiet oder Fl\u00E4che" .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#D\u00FCrregebiet> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.dfki.de/lt/onto/drz/disaster.owl#Fl\u00E4che> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#D\u00FCrre> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#D\u00FCrre> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> "extremer, \u00FCber einen l\u00E4ngeren Zeitraum vorherrschender Zustand, in dem weniger Wasser oder Niederschlag verf\u00FCgbar ist als erforderlich." .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#D\u00FCrre> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.dfki.de/lt/onto/drz/disaster.owl#Gefahr> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#EhemalsBetroffenesGebiet> <http://www.dfki.de/lt/onto/drz/disaster.owl#nummer> "1.14" .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#EhemalsBetroffenesGebiet> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#EhemalsBetroffenesGebiet> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.dfki.de/lt/onto/drz/disaster.owl#Fl\u00E4che> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#EinrichtungDerF\u00FChrung> <http://www.dfki.de/lt/onto/drz/disaster.owl#nummer> "2.4" .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#EinrichtungDerF\u00FChrung> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#EinrichtungDerF\u00FChrung> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.dfki.de/lt/onto/drz/disaster.owl#Organisation> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Einrichtung> <http://www.dfki.de/lt/onto/drz/disaster.owl#nummer> "1.3" .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Einrichtung> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#EinsatzGruppe> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#EinsatzGruppe> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.dfki.de/lt/onto/drz/disaster.owl#Gr\u00F6\u00DFenordnungen> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Einsatzkraft> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Einsatzkraft> <http://www.w3.org/2000/01/rdf-schema#comment> "Alle Einzelpersonen, die an einem Rettungseinsatz mitwirken. Jede Person hat eine bestimmte Aufgabe, die auf eine Ma\u00DFname zielt." .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Einsatzkraft> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid3 .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Einsatzkraft> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid4 .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Einsatzkraft> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.dfki.de/lt/onto/drz/disaster.owl#Gr\u00F6\u00DFenordnungen> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Einsatzleiter> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Einsatzleiter> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid5 .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Einsatzleiter> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.dfki.de/lt/onto/drz/disaster.owl#F\u00FChrungskraft> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Einsatzmittel> <http://www.dfki.de/lt/onto/drz/disaster.owl#nummer> "6.4" .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Einsatzmittel> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Einsatzmittel> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> "Arbeitsmittel und Werkzeuge, die der Polizei, dem Justizvollzugsdienst, der Feuerwehr, dem Rettungsdienst und anderen Hilfsorganisationen dazu dienen, einen Einsatz zu f\u00FChren beziehungsweise zu bew\u00E4ltigen" .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Einsatzmittel> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.dfki.de/lt/onto/drz/disaster.owl#Gegenstand> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#EinsatzVonLuftfahrzeugen> <http://www.dfki.de/lt/onto/drz/disaster.owl#nummer> "3.1.12" .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#EinsatzVonLuftfahrzeugen> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#EinsatzVonLuftfahrzeugen> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> "Nutzen von Luftfahrzeugen (von der Drohne, \u00FCber den Hubschrauber bis hin zum Fl\u00E4chenflugzeug)  im laufenden Einsatzgeschehen, abh\u00E4ngig von den konkreten Einsatzm\u00F6glichkeiten jedes Flugger\u00E4ts" .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#EinsatzVonLuftfahrzeugen> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.dfki.de/lt/onto/drz/disaster.owl#Gefahrenabwehr> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#EinsatzVonWasserfahrzeugen> <http://www.dfki.de/lt/onto/drz/disaster.owl#nummer> "3.1.13" .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#EinsatzVonWasserfahrzeugen> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#EinsatzVonWasserfahrzeugen> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> "Einsatz von Wasserfahrzeugen im laufenden Einsatzgeschehen" .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#EinsatzVonWasserfahrzeugen> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.dfki.de/lt/onto/drz/disaster.owl#Gefahrenabwehr> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#EinspurigesFahrzeug> <http://www.dfki.de/lt/onto/drz/disaster.owl#nummer> "6.1.2" .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#EinspurigesFahrzeug> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#EinspurigesFahrzeug> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> "Als einspurige Fahrzeuge gelten jene, deren R\u00E4der nur in einer Ebene \u2013 also genau hintereinander \u2013 angeordnet sind" .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#EinspurigesFahrzeug> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.dfki.de/lt/onto/drz/disaster.owl#LandgebundenesFahrzeug> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Einsturz_Geb\u00E4ude> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Einsturz_Geb\u00E4ude> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> "Zusammenst\u00FCrzen eines Geb\u00E4udes\nVersagen der Tragstruktur eines Bauwerks. Grund f\u00FCr das Versagen sind Kr\u00E4fte, die die Tragf\u00E4higkeit des Baumaterials \u00FCbersteigen." .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Einsturz_Geb\u00E4ude> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.dfki.de/lt/onto/drz/disaster.owl#Gefahr> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Elektrizit\u00E4t> <http://www.dfki.de/lt/onto/drz/disaster.owl#synonyms> "Elektrizit\u00E4t\nHochspannung"@de .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Elektrizit\u00E4t> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Elektrizit\u00E4t> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.dfki.de/lt/onto/drz/disaster.owl#Gefahr> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Elektrizit\u00E4tsAusfall> <http://www.dfki.de/lt/onto/drz/disaster.owl#synonyms> "Stromausfall" .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Elektrizit\u00E4tsAusfall> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Elektrizit\u00E4tsAusfall> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> "pl\u00F6tzlich ungeplant auftretende Netzst\u00F6rung im Stromnetz, durch die unbeabsichtigt die Elektrizit\u00E4tsversorgung der Stromverbraucher unterbrochen ist" .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Elektrizit\u00E4tsAusfall> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.dfki.de/lt/onto/drz/disaster.owl#Versorgungsausfall> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#EndpunktEinerBewegung> <http://www.dfki.de/lt/onto/drz/disaster.owl#nummer> "7.4" .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#EndpunktEinerBewegung> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#EndpunktEinerBewegung> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.dfki.de/lt/onto/drz/disaster.owl#RichtungenBewegungen> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Entstehungsbrand> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Entstehungsbrand> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> "die erste Phase eines Brandes. Das Feuer ist noch lokal um die Brandausbruchstelle herum konzentriert. Benachbarte Teile fangen nur Feuer, wenn sie von den Flammen direkt erfa\u00DFt werden. Der Entstehungsbrand entwickelt sich in der Regel mit zunehmender Branddauer zum Vollbrand.\nJeder Brand, sofern es sich um keine Brandstiftung handelt, beginnt mit einem Entstehungsbrand. Hierbei handelt es sich nicht selten um einen Schwelbrand, ausgel\u00F6st durch Defekte in elektrischen Ger\u00E4ten, vergessene Herdplatten, unbeaufsichtigte Kerzen oder \u00E4hnliches. Entstehungsbr\u00E4nde k\u00F6nnen meist ohne besonderes L\u00F6schger\u00E4t mit einem Eimer Wasser gel\u00F6scht werden, sie reichen jedoch aus um gen\u00FCgend Rauch zu produzieren, dass Personen dadurch ernsthaft gef\u00E4hrdet werden. Deshalb sollte auch schon bei einem Entstehungsbrand Atemschutz getragen werden." .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Entstehungsbrand> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.dfki.de/lt/onto/drz/disaster.owl#Brand> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Erdrutsch> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Erdrutsch> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> "Abw\u00E4rtsbewegung gro\u00DFer Erdmassen an einem Hang\nAbgleiten gr\u00F6\u00DFerer Erd- und Gesteinsmassen, meistens ausgel\u00F6st durch starke Niederschl\u00E4ge und das dadurch bedingte Eindringen von Wasser zwischen vorher gebundene Bodenschichten." .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Erdrutsch> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.dfki.de/lt/onto/drz/disaster.owl#Gefahr> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Erkundung> <http://www.dfki.de/lt/onto/drz/disaster.owl#nummer> "3.6.3" .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Erkundung> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Erkundung> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> "Erkundung ist das Sammeln aller erreichbaren Informationen \u00FCber Art, Umfang und Ursache der Gefahren und Sch\u00E4den sowie \u00FCber M\u00F6glichkeiten der Gefahrenabwehr und Schadensbeseitigung." .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Erkundung> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.dfki.de/lt/onto/drz/disaster.owl#Gefahrenabwehr> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Europ\u00E4ischeUnion> <http://www.dfki.de/lt/onto/drz/disaster.owl#nummer> "4.3.6" .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Europ\u00E4ischeUnion> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Europ\u00E4ischeUnion> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.dfki.de/lt/onto/drz/disaster.owl#Verwaltungsstufen> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Explosion> <http://www.dfki.de/lt/onto/drz/disaster.owl#nummer> "10.9.28" .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Explosion> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Explosion> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> "Eine Explosion ist eine Oxidations- oder Zerfallsreaktion mit pl\u00F6tzlichem Anstieg der Temperatur und des Druckes. Dabei kommt es zu einer pl\u00F6tzlichen Volumenausdehnung von Gasen und der Freisetzung von gro\u00DFen Energiemengen auf kleinem Raum, zum Beispiel durch Sprengstoffe, explosionsf\u00E4hige Atmosph\u00E4re oder aufgestaute Gase etwa in Vulkanen.\nDie pl\u00F6tzliche Volumenerweiterung verursacht eine Druckwelle, die bei einer idealen (von einer Punktquelle ausgehenden) Explosion durch das Modell der Detonationswelle beschrieben werden kann." .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Explosion> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.dfki.de/lt/onto/drz/disaster.owl#Gefahr> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Explosivstoffe> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Explosivstoffe> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> "feste und fl\u00FCssige Stoffe sowie Stoffgemische, die bei ausreichender energetischer Aktivierung eine bestimmte starke chemische Reaktion durchlaufen, bei der sich W\u00E4rmeenergie und Gase entwickeln. Explosivstoffe haben bei ihrer Reaktion eine heftige expandierende Wirkung, die erhebliche Zerst\u00F6rungen anrichten kann; bei unsachgem\u00E4\u00DFem Umgang besteht Lebensgefahr." .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Explosivstoffe> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.dfki.de/lt/onto/drz/disaster.owl#Gefahr> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Fahrrad> <http://www.dfki.de/lt/onto/drz/disaster.owl#nummer> "6.1.10" .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Fahrrad> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Fahrrad> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> "zweir\u00E4driges Fahrzeug, dessen R\u00E4der hintereinander angeordnet sind und das durch Treten der Pedale angetrieben wird" .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Fahrrad> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.dfki.de/lt/onto/drz/disaster.owl#EinspurigesFahrzeug> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Fahrzeug> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Fahrzeug> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> "Oberbegriff f\u00FCr mobile Verkehrs- und Transportmittel, die dem Transport von Personen, Tieren und/oder G\u00FCtern dienen." .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Fahrzeug> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.dfki.de/lt/onto/drz/disaster.owl#Gegenstand> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Fallend> <http://www.dfki.de/lt/onto/drz/disaster.owl#nummer> "7.9" .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Fallend> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Fallend> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> "abnehmend" .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Fallend> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> "sich nach unten bewegend" .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Fallend> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.dfki.de/lt/onto/drz/disaster.owl#Tendenz> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Fernmeldewesen> <http://www.dfki.de/lt/onto/drz/disaster.owl#nummer> "3.6.2" .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Fernmeldewesen> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Fernmeldewesen> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> "Herstellen und Betreiben von Funk- und Fernsprechverbindungen sowie das Bereitstellen und die Wartung der technischen Kommunikationsausstattung" .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Fernmeldewesen> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.dfki.de/lt/onto/drz/disaster.owl#Gefahrenabwehr> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Feuerwehr> <http://www.dfki.de/lt/onto/drz/disaster.owl#nummer> "2.1" .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Feuerwehr> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Feuerwehr> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> "Die Feuerwehr ist entweder eine berufsm\u00E4\u00DFige oder freiwillige Organisation, die i. d. R. von der betreffenden Gemeinde unterhalten wird, mit der Aufgabe, bei Br\u00E4nden, Unf\u00E4llen, \u00DCberschwemmungen und \u00E4hnlichen Ereignissen Hilfe zu leisten, d. h. Menschen, Tiere und Sachwerte zu retten sowie die Umwelt zu sch\u00FCtzen, zu l\u00F6schen, zu bergen und zu sch\u00FCtzen, wobei der Menschenrettung Priorit\u00E4t zukommt." .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Feuerwehr> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.dfki.de/lt/onto/drz/disaster.owl#Organisation> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Fl\u00E4che> <http://www.dfki.de/lt/onto/drz/disaster.owl#nummer> "1.5" .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Fl\u00E4che> <http://www.dfki.de/lt/onto/drz/disaster.owl#synonyms> "Gebiet" .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Fl\u00E4che> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Fl\u00E4che> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.dfki.de/lt/onto/drz/disaster.owl#BasisEinheiten> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Fl\u00E4chenbrand> <http://www.dfki.de/lt/onto/drz/disaster.owl#nummer> "1.6" .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Fl\u00E4chenbrand> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Fl\u00E4chenbrand> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> "Unter einem Fl\u00E4chenbrand versteht man ein Feuer, das sich \u00FCber einen gr\u00F6\u00DFeren Bereich ausbreitet. Vor allem in der Natur kommt es vor, dass sich ein kleines, r\u00E4umlich sehr begrenztes Feuer zu einem Fl\u00E4chenbrand entwickelt. Je gr\u00F6\u00DFer ein Fl\u00E4chenbrand ist, umso schwieriger wird die Bek\u00E4mpfung durch die Feuerwehr. Bei gro\u00DFen Br\u00E4nden auf einer sehr gro\u00DFen Fl\u00E4che kann es sogar vorkommen, dass ein L\u00F6schen mit herk\u00F6mmlichen Mitteln gar nicht mehr m\u00F6glich ist. In einem solchen Fall beschr\u00E4nken sich die Heldfer dann darauf, ein weiteres Ausbreiten des Fl\u00E4chenbrandes zu vermeiden.\nUnter Fl\u00E4chenbrand versteht man in der Feuerwehr ein Schadfeuer im Freien am Boden." .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Fl\u00E4chenbrand> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.dfki.de/lt/onto/drz/disaster.owl#Brand> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Flugzeug> <http://www.dfki.de/lt/onto/drz/disaster.owl#nummer> "6.3.1" .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Flugzeug> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Flugzeug> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> "Luftfahrzeug mit horizontal an den Seiten seines Rumpfes angebrachten Tragfl\u00E4chen" .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Flugzeug> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.dfki.de/lt/onto/drz/disaster.owl#Luftfahrzeug> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Formation> <http://www.dfki.de/lt/onto/drz/disaster.owl#nummer> "1.1" .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Formation> <http://www.dfki.de/lt/onto/drz/disaster.owl#synonyms> "Taktische Formation\nTaktische Einheit\nTaktischer Verband\nDienststelle" .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Formation> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Formation> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.dfki.de/lt/onto/drz/disaster.owl#BasisEinheiten> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#FortentwickelterBrand> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#FortentwickelterBrand> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.dfki.de/lt/onto/drz/disaster.owl#Brand> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Foto> <http://www.dfki.de/lt/onto/drz/disaster.owl#synonyms> "Bildaufnahme\nFotografie" .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Foto> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Foto> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> "Prozess der Erfassung und Darstellung von Bildern durch eine Kamera oder ein \u00E4hnliches Ger\u00E4t\nAnfertigen einer Fotografie" .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Foto> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.dfki.de/lt/onto/drz/disaster.owl#Aufnahme> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#F\u00FChrung> <http://www.dfki.de/lt/onto/drz/disaster.owl#nummer> "3.6.1" .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#F\u00FChrung> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#F\u00FChrung> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> "Einflussnahme auf die Entscheidungen und das Verhalten anderer Menschen mit dem Zweck, mittels steuerndem und richtungsweisendem Einwirken vorgegebene und aufgabenbezogene Ziele zu verwirklichen" .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#F\u00FChrung> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.dfki.de/lt/onto/drz/disaster.owl#Gefahrenabwehr> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#F\u00FChrungLeitung> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#F\u00FChrungLeitung> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> "Leitung in einem Einsatz ist das gesamtverantwortliche Handeln f\u00FCr eine Einsatzstelle und f\u00FCr die Einsatzkr\u00E4fte. F\u00FChrung ist das Einwirken auf Menschen, um Ziele zu erreichen" .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#F\u00FChrungLeitung> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid6 .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#F\u00FChrungLeitung> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.dfki.de/lt/onto/drz/disaster.owl#Ma\u00DFname> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#F\u00FChrungskraft> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#F\u00FChrungskraft> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid7 .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#F\u00FChrungskraft> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.dfki.de/lt/onto/drz/disaster.owl#Einsatzkraft> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Funkger\u00E4t> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Funkger\u00E4t> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> "Sende- und Empfangsger\u00E4t f\u00FCr die Nachrichten\u00FCbermittlung \u00FCber Funk" .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Funkger\u00E4t> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.dfki.de/lt/onto/drz/disaster.owl#Kommunikation> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Geb\u00E4ude> <http://www.dfki.de/lt/onto/drz/disaster.owl#nummer> "1.20" .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Geb\u00E4ude> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Geb\u00E4ude> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> "Bauwerk, das R\u00E4ume einschlie\u00DFt, betreten werden kann und dem Aufenthalt von Menschen, Tieren oder der Lagerung von Sachen dient." .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Geb\u00E4ude> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.dfki.de/lt/onto/drz/disaster.owl#Ortsfest> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Gefahrenabwehr> <http://www.dfki.de/lt/onto/drz/disaster.owl#nummer> "3" .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Gefahrenabwehr> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Gefahrenabwehr> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> "Vorbereitung und Durchf\u00FChrung von Ma\u00DFnahmen zum Vermeiden von Gefahren, die durch Personen oder Sachen ausgehen, und zur Reduzierung einer Gef\u00E4hrdung" .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Gefahrenabwehr> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.dfki.de/lt/onto/drz/disaster.owl#Ma\u00DFname> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Gefahr> <http://www.dfki.de/lt/onto/drz/disaster.owl#nummer> "1.18" .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Gefahr> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Gefahr> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> "Zustand, Umstand oder Vorgang, durch dessen Einwirkung ein Schaden an einem Schutzgut entstehen kann." .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Gefahr> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.dfki.de/lt/onto/drz/disaster.owl#Anlass> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Gef\u00E4hrlicheStoffe> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Gef\u00E4hrlicheStoffe> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.dfki.de/lt/onto/drz/disaster.owl#Kontamination> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Gegenstand> <http://www.dfki.de/lt/onto/drz/disaster.owl#nummer> "6" .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Gegenstand> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Gegenstand> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.dfki.de/lt/onto/drz/disaster.owl#PhysicalThing> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#GemeindeKreisangeh\u00F6rigeStadt> <http://www.dfki.de/lt/onto/drz/disaster.owl#nummer> "4.3.1" .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#GemeindeKreisangeh\u00F6rigeStadt> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#GemeindeKreisangeh\u00F6rigeStadt> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> "unterste Verwaltungseinheit des Staates" .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#GemeindeKreisangeh\u00F6rigeStadt> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.dfki.de/lt/onto/drz/disaster.owl#Verwaltungsstufen> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Gerettet> <http://www.dfki.de/lt/onto/drz/disaster.owl#synonyms> "au\u00DFer gefahr" .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Gerettet> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.dfki.de/lt/onto/drz/disaster.owl#Gerettet> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Gerettet> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Gerettet> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Gerettet> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.dfki.de/lt/onto/drz/disaster.owl#StatusLebewesen> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#GerichteteBewegung> <http://www.dfki.de/lt/onto/drz/disaster.owl#nummer> "7.2" .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#GerichteteBewegung> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#GerichteteBewegung> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.dfki.de/lt/onto/drz/disaster.owl#RichtungenBewegungen> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#geringf\u00FCgigeAktivit\u00E4t> <http://www.dfki.de/lt/onto/drz/disaster.owl#nummer> "7.10" .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#geringf\u00FCgigeAktivit\u00E4t> <http://www.dfki.de/lt/onto/drz/disaster.owl#synonyms> "25% Ausfall" .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#geringf\u00FCgigeAktivit\u00E4t> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#geringf\u00FCgigeAktivit\u00E4t> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.dfki.de/lt/onto/drz/disaster.owl#SchwereAktivi\u00E4t> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#geringf\u00FCgigeAktivit\u00E4t> <http://www.w3.org/2002/07/owl#equivalentClass> <http://www.dfki.de/lt/onto/drz/disaster.owl#25ProzentAusfall> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Ger\u00E4te> <http://www.dfki.de/lt/onto/drz/disaster.owl#nummer> "6.4.10" .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Ger\u00E4te> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Ger\u00E4te> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> "Gebrauchsgegenst\u00E4nde, die dem Menschen als Werkzeug, Vorrichtung oder Ausr\u00FCstungsgegenstand dienen" .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Ger\u00E4te> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.dfki.de/lt/onto/drz/disaster.owl#Einsatzmittel> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Gesundheitswesen> <http://www.dfki.de/lt/onto/drz/disaster.owl#nummer> "3.2.1" .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Gesundheitswesen> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Gesundheitswesen> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> "Das Gesundheitswesen stellt die medizinische Versorgung der Bev\u00F6lkerung und der Einsatzkr\u00E4fte sicher \u2013 auch als Partnerorganisation im Bev\u00F6lkerungsschutz. Dazu geh\u00F6ren ebenfalls vorsorgliche Massnahmen im Hinblick auf Katastrophen und Notlagen sowie die psychologische Betreuung." .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Gesundheitswesen> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.dfki.de/lt/onto/drz/disaster.owl#Ma\u00DFname> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Gro\u00DFverband> <http://www.dfki.de/lt/onto/drz/disaster.owl#nummer> "4.2.3" .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Gro\u00DFverband> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Gro\u00DFverband> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> "Verband III = Gro\u00DFverband (> 2 Abteilungen)" .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Gro\u00DFverband> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.dfki.de/lt/onto/drz/disaster.owl#TaktischeVerb\u00E4nde> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Gr\u00F6\u00DFenordnungen> <http://www.dfki.de/lt/onto/drz/disaster.owl#nummer> "4" .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Gr\u00F6\u00DFenordnungen> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Gruppe> <http://www.dfki.de/lt/onto/drz/disaster.owl#nummer> "4.1.3" .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Gruppe> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Gruppe> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> "Taktische Einheit, bestehend aus 9 Personen" .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Gruppe> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.dfki.de/lt/onto/drz/disaster.owl#TaktischeEinheiten> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Gruppenleiter> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Gruppenleiter> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid8 .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Gruppenleiter> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.dfki.de/lt/onto/drz/disaster.owl#F\u00FChrungskraft> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#hasCallsign> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#hasCallsign> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.dfki.de/lt/onto/drz/disaster.owl#Einsatzkraft> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#hasCallsign> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#hatAufgabe> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#hatAufgabe> <http://www.w3.org/2000/01/rdf-schema#comment> "Die Aufgabe, die Personen oder Gruppen innehaben." .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#hatFunktion> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#hatGr\u00F6\u00DFenordnung> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#hatGr\u00F6\u00DFenordnung> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.dfki.de/lt/onto/drz/disaster.owl#Gr\u00F6\u00DFenordnungen> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#hatGr\u00F6\u00DFenordnung> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.dfki.de/lt/onto/drz/disaster.owl#BasisEinheiten> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Hebeger\u00E4t> <http://www.dfki.de/lt/onto/drz/disaster.owl#nummer> "6.1.12" .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Hebeger\u00E4t> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Hebeger\u00E4t> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> "Ger\u00E4te zum Heben und Bewegen von Lasten. Dabei wird die Last \u2013 im Gegensatz zu Aufz\u00FCgen \u2013 nicht fest gef\u00FChrt, sondern freischwebend oder mitschwebend gehoben." .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Hebeger\u00E4t> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.dfki.de/lt/onto/drz/disaster.owl#LandgebundenesFahrzeug> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Heben> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Heben> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> "Anheben und Tragen von Lasten oder Objekten" .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Heben> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.dfki.de/lt/onto/drz/disaster.owl#BewegenVonLasten> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Hebesystem> <http://www.dfki.de/lt/onto/drz/disaster.owl#synonyms> "Hebekissensystem\nHebel\nHydraulisches Hubsystem\nHebeger\u00E4t" .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Hebesystem> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Hebesystem> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.dfki.de/lt/onto/drz/disaster.owl#Ger\u00E4te> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Hilfsorganisation> <http://www.dfki.de/lt/onto/drz/disaster.owl#nummer> "2.3" .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Hilfsorganisation> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Hilfsorganisation> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> "Organisation mit dem Zweck, Menschen oder Tieren zu helfen oder Sachwerte wie besonders sch\u00FCtzenswerte Kulturg\u00FCter zu sch\u00FCtzen." .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Hilfsorganisation> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.dfki.de/lt/onto/drz/disaster.owl#Organisation> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Hinweis> <http://www.dfki.de/lt/onto/drz/disaster.owl#nummer> "10.9.20" .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Hinweis> <http://www.dfki.de/lt/onto/drz/disaster.owl#nummer> "9.1" .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Hinweis> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Hinweis> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> "Anzeichen f\u00FCr etwas; Sachverhalt, der auf etwas hindeutet" .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Hinweis> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.dfki.de/lt/onto/drz/disaster.owl#Attribute> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Ontology> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Hubschrauber> <http://www.dfki.de/lt/onto/drz/disaster.owl#nummer> "6.3.2" .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Hubschrauber> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Hubschrauber> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> "Flugzeug, das schmale, sich in der Waagerechten drehende Fl\u00FCgel hat und senkrecht startet" .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Hubschrauber> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.dfki.de/lt/onto/drz/disaster.owl#Luftfahrzeug> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Hydrant> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Hydrant> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> "Ein Hydrant ist Teil der zentralen L\u00F6schwasserversorgung von St\u00E4dten und Gemeinden. Er erm\u00F6glicht der Feuerwehr die Wasserentnahme aus dem \u00F6ffentlichen Wasserleitungsnetz (Sammelwasserversorgung)." .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Hydrant> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.dfki.de/lt/onto/drz/disaster.owl#Brauchwasser> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#InstandhaltungInstandsetzung> <http://www.dfki.de/lt/onto/drz/disaster.owl#nummer> "3.4.7" .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#InstandhaltungInstandsetzung> <http://www.dfki.de/lt/onto/drz/disaster.owl#synonyms> "Instandhaltung\nInstandsetzung\nmaterielle Infrastruktur"@de .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#InstandhaltungInstandsetzung> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#InstandhaltungInstandsetzung> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> "Darunter ist zu verstehen, dass Feuerwehreinrichtungen in Stand gehalten werden und schadhafte Ausr\u00FCstungen, Ger\u00E4te und Fahrzeuge unverz\u00FCglich der Benutzung entzogen werden." .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#InstandhaltungInstandsetzung> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.dfki.de/lt/onto/drz/disaster.owl#VersorgungLogistik> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#istZugeordnet> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#FunctionalProperty> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#istZugeordnet> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#istZugeordnet> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.dfki.de/lt/onto/drz/disaster.owl#Organisation> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Kampfmittelr\u00E4umung> <http://www.dfki.de/lt/onto/drz/disaster.owl#nummer> "3.1.8" .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Kampfmittelr\u00E4umung> <http://www.dfki.de/lt/onto/drz/disaster.owl#synonyms> "Entsch\u00E4rfung\nKampfmittelbeseitigung"@de .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Kampfmittelr\u00E4umung> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Kampfmittelr\u00E4umung> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> "Beseitigung von Kampfmitteln und sonstigen Hinterlassenschaften kriegerischer Auseinandersetzungen und somit der von ihnen ausgehenden Gefahr." .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Kampfmittelr\u00E4umung> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.dfki.de/lt/onto/drz/disaster.owl#Gefahrenabwehr> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#KatSAlarm> <http://www.dfki.de/lt/onto/drz/disaster.owl#nummer> "1.15" .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#KatSAlarm> <http://www.dfki.de/lt/onto/drz/disaster.owl#synonyms> "Alarm f\u00FCr den Katastrophenschutz" .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#KatSAlarm> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#KatSAlarm> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.dfki.de/lt/onto/drz/disaster.owl#Fl\u00E4che> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Kettenfahrzeug> <http://www.dfki.de/lt/onto/drz/disaster.owl#nummer> "6.1.8" .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Kettenfahrzeug> <http://www.dfki.de/lt/onto/drz/disaster.owl#synonyms> "Raupenfahrzeug" .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Kettenfahrzeug> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Kettenfahrzeug> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> "Landfahrzeug, das mittels eines Kettenfahrwerks mit einer Gleiskette bewegt wird" .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Kettenfahrzeug> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.dfki.de/lt/onto/drz/disaster.owl#LandgebundenesFahrzeug> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Kommunikation> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Kommunikation> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> "Austausch oder die \u00DCbertragung von Informationen," .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Kommunikation> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.dfki.de/lt/onto/drz/disaster.owl#Einsatzmittel> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Kontamination> <http://www.dfki.de/lt/onto/drz/disaster.owl#nummer> "1.11" .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Kontamination> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Kontamination> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> "Kontamination ist die Verunreinigung der Oberfl\u00E4chen des Menschen, des Bodens, von Gew\u00E4ssern oder Gegenst\u00E4nden mit ABC-Gefahrstoffen" .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Kontamination> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.dfki.de/lt/onto/drz/disaster.owl#Gefahr> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Kraftrad> <http://www.dfki.de/lt/onto/drz/disaster.owl#nummer> "6.1.9" .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Kraftrad> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Kraftrad> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> "zweir\u00E4driges Kraftfahrzeug" .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Kraftrad> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.dfki.de/lt/onto/drz/disaster.owl#EinspurigesFahrzeug> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#KreisKreisfreieStadt> <http://www.dfki.de/lt/onto/drz/disaster.owl#nummer> "4.3.2" .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#KreisKreisfreieStadt> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#KreisKreisfreieStadt> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> "Ein Landkreis oder Kreis ist nach deutschem Kommunalrecht ein Gemeindeverband und eine Gebietsk\u00F6rperschaft.\nKreisfreie St\u00E4dte haben als Gemeinden gen\u00FCgend EinwohnerInnen und Verwaltungskraft, um sowohl die Aufgaben einer kreisangeh\u00F6rigen Gemeinde als auch die Aufgaben eines Kreises zu \u00FCbernehmen. Sie geh\u00F6ren keinem Landkreis an und sind somit \u201Ekreisfrei\u201C. Zugleich bilden sie im Verwaltungsaufbau der Bundesrepublik Deutschland zusammen mit den Kreisen die unterste, dritte Ebene." .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#KreisKreisfreieStadt> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.dfki.de/lt/onto/drz/disaster.owl#Verwaltungsstufen> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#LandgebundenesFahrzeug> <http://www.dfki.de/lt/onto/drz/disaster.owl#nummer> "6.1.1" .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#LandgebundenesFahrzeug> <http://www.dfki.de/lt/onto/drz/disaster.owl#synonyms> "Landfahrzeug" .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#LandgebundenesFahrzeug> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#LandgebundenesFahrzeug> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> "Fahrzeug, das ausschlie\u00DFlich oder \u00FCberwiegend auf der Landfl\u00E4che eine Distanz \u00FCberwindet" .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#LandgebundenesFahrzeug> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.dfki.de/lt/onto/drz/disaster.owl#Fahrzeug> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Lastwagen> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Lastwagen> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> "zu den Nutzfahrzeugen geh\u00F6rendes Kraftfahrzeug, mit dem G\u00FCter bef\u00F6rdert werden" .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Lastwagen> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.dfki.de/lt/onto/drz/disaster.owl#MehrspurigesFahrzeug> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Lautsprecher> <http://www.dfki.de/lt/onto/drz/disaster.owl#nummer> "6.4.2" .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Lautsprecher> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Lautsprecher> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> "elektrisches Ger\u00E4t, das T\u00F6ne [verst\u00E4rkt] wiedergibt" .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Lautsprecher> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.dfki.de/lt/onto/drz/disaster.owl#Einsatzmittel> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Lebewesen> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Lebewesen> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid9 .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Lebewesen> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.dfki.de/lt/onto/drz/disaster.owl#PhysicalThing> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#L\u00F6scheinsatz> <http://www.dfki.de/lt/onto/drz/disaster.owl#nummer> "3.1.1" .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#L\u00F6scheinsatz> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#L\u00F6scheinsatz> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> "Der L\u00F6scheinsatz im Sinne dieser Vorschrift ist jede T\u00E4tigkeit der Feuerwehr, bei der Strahlrohre vorgenommen werden; beispielsweise der L\u00F6schangriff bei einem Brandeinsatz, das Sch\u00FCtzen gef\u00E4hrdeter Menschen oder das Sch\u00FCtzen gef\u00E4hrdeter Objekte durch Abriegeln, sowie das Niederschlagen, Abdr\u00E4ngen oder Verwirbeln gef\u00E4hrlicher D\u00E4mpfe und Gase.\nDer L\u00F6scheinsatz beinhaltet bei der Vornahme von Strahlrohren auch alle Ma\u00DFnahmen, die von der taktischen Einheit zum Retten oder zum Schutz von Menschen durchgef\u00FChrt werden." .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#L\u00F6scheinsatz> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.dfki.de/lt/onto/drz/disaster.owl#Gefahrenabwehr> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Luftfahrzeug> <http://www.dfki.de/lt/onto/drz/disaster.owl#nummer> "6.3" .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Luftfahrzeug> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Luftfahrzeug> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> "Fahrzeug, das sich in der Luft fortbewegen kann" .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Luftfahrzeug> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.dfki.de/lt/onto/drz/disaster.owl#Fahrzeug> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Maschinist> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Maschinist> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.dfki.de/lt/onto/drz/disaster.owl#Einsatzkraft> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Ma\u00DFname> <http://www.dfki.de/lt/onto/drz/disaster.owl#nummer> "1.16" .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Ma\u00DFname> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#MehrspurigesFahrzeug> <http://www.dfki.de/lt/onto/drz/disaster.owl#nummer> "6.1.2" .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#MehrspurigesFahrzeug> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#MehrspurigesFahrzeug> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> "von einem Motor angetriebenes Stra\u00DFenfahrzeug, welches mehrere Spuren auf einer Fahrbahn ben\u00F6tigt" .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#MehrspurigesFahrzeug> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.dfki.de/lt/onto/drz/disaster.owl#LandgebundenesFahrzeug> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#MessenSp\u00FCren> <http://www.dfki.de/lt/onto/drz/disaster.owl#nummer> "3.1.19" .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#MessenSp\u00FCren> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#MessenSp\u00FCren> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> "Konzentrationsbestimmung und Suche nach freigesetzten Gefahrstoffen und denen von ihnen ausgehenden Gefahren mit einfachen Nachweism\u00F6glichkeiten, die eine ja/nein Aussage erm\u00F6glichen." .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#MessenSp\u00FCren> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.dfki.de/lt/onto/drz/disaster.owl#Gefahrenabwehr> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Mineral\u00F6l> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Mineral\u00F6l> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> "Kontamination von Lebensmitteln durch Mineral\u00F6l." .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Mineral\u00F6l> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.dfki.de/lt/onto/drz/disaster.owl#Kontamination> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#moderatErh\u00F6hteAktivit\u00E4t> <http://www.dfki.de/lt/onto/drz/disaster.owl#nummer> "7.11" .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#moderatErh\u00F6hteAktivit\u00E4t> <http://www.dfki.de/lt/onto/drz/disaster.owl#synonyms> "50% Ausfall" .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#moderatErh\u00F6hteAktivit\u00E4t> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#moderatErh\u00F6hteAktivit\u00E4t> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.dfki.de/lt/onto/drz/disaster.owl#SchwereAktivi\u00E4t> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#moderatErh\u00F6hteAktivit\u00E4t> <http://www.w3.org/2002/07/owl#equivalentClass> <http://www.dfki.de/lt/onto/drz/disaster.owl#50ProzentAusfall> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Motorkettens\u00E4ge> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Motorkettens\u00E4ge> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> "Motors\u00E4ge, bei der auf einer endlosen Kette S\u00E4gez\u00E4hne angebracht sind" .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Motorkettens\u00E4ge> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.dfki.de/lt/onto/drz/disaster.owl#Ger\u00E4te> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#NichtBefahrbar> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#NichtBefahrbar> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> "blockiert" .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#NichtBefahrbar> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.dfki.de/lt/onto/drz/disaster.owl#Zug\u00E4nglichkeit> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#NochBetroffen> <http://www.dfki.de/lt/onto/drz/disaster.owl#nummer> "1.14" .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#NochBetroffen> <http://www.dfki.de/lt/onto/drz/disaster.owl#synonyms> "von einer Gefahr noch betroffenes Gebiet\nehemals betroffenes Gebiet" .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#NochBetroffen> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#NochBetroffen> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.dfki.de/lt/onto/drz/disaster.owl#VerlaufFl\u00E4che> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#nummer> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#nummer> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.w3.org/2002/07/owl#Thing> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#nummer> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Organisation> <http://www.dfki.de/lt/onto/drz/disaster.owl#nummer> "2" .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Organisation> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#OrtenMitRettungshunden> <http://www.dfki.de/lt/onto/drz/disaster.owl#nummer> "3.1.14" .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#OrtenMitRettungshunden> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#OrtenMitRettungshunden> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> "Personenrettung durch den Einsatz des biologischen Ortungsmittels Hund. Dies geschieht bei der Fl\u00E4chensuche und individuellen Vermisstensuche (\"Mantrailing\") in Zusammenarbeit mit der Polizei und bei Tr\u00FCmmerlagen im Rahmen der origin\u00E4ren Feuerwehrt\u00E4tigkeit." .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#OrtenMitRettungshunden> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.dfki.de/lt/onto/drz/disaster.owl#Gefahrenabwehr> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Ortsfest> <http://www.dfki.de/lt/onto/drz/disaster.owl#nummer> "1.19" .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Ortsfest> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Ortsfest> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.dfki.de/lt/onto/drz/disaster.owl#Gegenstand> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Person> <http://www.dfki.de/lt/onto/drz/disaster.owl#nummer> "1.4" .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Person> <http://www.dfki.de/lt/onto/drz/disaster.owl#synonyms> "Mensch" .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Person> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Person> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.dfki.de/lt/onto/drz/disaster.owl#Lebewesen> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#PhysicalThing> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#PolizeiBundespolizeiZoll> <http://www.dfki.de/lt/onto/drz/disaster.owl#nummer> "2.5" .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#PolizeiBundespolizeiZoll> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#PolizeiBundespolizeiZoll> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.dfki.de/lt/onto/drz/disaster.owl#Organisation> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Radioaktivit\u00E4t> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Radioaktivit\u00E4t> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> "ungewollte Verunreinigung von Oberfl\u00E4chen, Gegenst\u00E4nden oder Lebewesen mit radioaktiven Substanzen, die eine Gefahr f\u00FCr Gesundheit und Umwelt darstellt" .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Radioaktivit\u00E4t> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.dfki.de/lt/onto/drz/disaster.owl#Kontamination> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#RettenAusH\u00F6henUndTiefen> <http://www.dfki.de/lt/onto/drz/disaster.owl#nummer> "3.1.2" .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#RettenAusH\u00F6henUndTiefen> <http://www.dfki.de/lt/onto/drz/disaster.owl#synonyms> "H\u00F6henrettung\nTiefenrettung" .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#RettenAusH\u00F6henUndTiefen> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#RettenAusH\u00F6henUndTiefen> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> "Aufsuchen, rettungsdienstliche bzw. not\u00E4rztliche Versorgung und Evakuierung von Menschen aus Notlagen in H\u00F6hen oder Tiefen" .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#RettenAusH\u00F6henUndTiefen> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.dfki.de/lt/onto/drz/disaster.owl#Gefahrenabwehr> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#RichtungEinesEinsatzes> <http://www.dfki.de/lt/onto/drz/disaster.owl#nummer> "7.1" .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#RichtungEinesEinsatzes> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#RichtungEinesEinsatzes> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.dfki.de/lt/onto/drz/disaster.owl#RichtungenBewegungen> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#RichtungenBewegungen> <http://www.dfki.de/lt/onto/drz/disaster.owl#nummer> "7" .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#RichtungenBewegungen> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#RichtungenBewegungen> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.dfki.de/lt/onto/drz/disaster.owl#Attribute> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Roboter> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Roboter> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> "Automat, der ferngesteuert oder nach Sensorsignalen bzw. einprogrammierten Befehlsfolgen anstelle eines Menschen bestimmte mechanische T\u00E4tigkeiten verrichtet" .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Roboter> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.dfki.de/lt/onto/drz/disaster.owl#MehrspurigesFahrzeug> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#R\u00E4umen_Geb\u00E4ude> <http://www.dfki.de/lt/onto/drz/disaster.owl#nummer> "3.1.7(?)" .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#R\u00E4umen_Geb\u00E4ude> <http://www.dfki.de/lt/onto/drz/disaster.owl#synonyms> "R\u00E4umen von Geb\u00E4uden\n"@de .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#R\u00E4umen_Geb\u00E4ude> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#R\u00E4umen_Geb\u00E4ude> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> "Notfallm\u00E4\u00DFiges ungeplantes Herausbringen von Personen aus einem Gefahrenbereich" .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#R\u00E4umen_Geb\u00E4ude> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.dfki.de/lt/onto/drz/disaster.owl#Gefahrenabwehr> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#R\u00E4umen> <http://www.dfki.de/lt/onto/drz/disaster.owl#nummer> "3.1.7" .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#R\u00E4umen> <http://www.dfki.de/lt/onto/drz/disaster.owl#synonyms> "R\u00E4umen\nBeseitigung von Hindernissen\nFreimachen\nFreir\u00E4umen"@de .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#R\u00E4umen> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#R\u00E4umen> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.dfki.de/lt/onto/drz/disaster.owl#Gefahrenabwehr> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#R\u00E4umger\u00E4t> <http://www.dfki.de/lt/onto/drz/disaster.owl#nummer> "6.1.11" .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#R\u00E4umger\u00E4t> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#R\u00E4umger\u00E4t> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> "Fahrzeug zum Entfernen oder Zerst\u00F6ren von Hindernissen, z.B. Raupe, Radlader" .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#R\u00E4umger\u00E4t> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.dfki.de/lt/onto/drz/disaster.owl#LandgebundenesFahrzeug> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Sammeln> <http://www.dfki.de/lt/onto/drz/disaster.owl#nummer> "7.8" .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Sammeln> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Sammeln> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.dfki.de/lt/onto/drz/disaster.owl#RichtungenBewegungen> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Sammelstelle> <http://www.dfki.de/lt/onto/drz/disaster.owl#nummer> "10.3.22" .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Sammelstelle> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Sammelstelle> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> "St\u00E4tten (Pl\u00E4tze/R\u00E4ume), bei denen sich Einsatzkr\u00E4fte sammeln" .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Sammelstelle> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.dfki.de/lt/onto/drz/disaster.owl#Einrichtung> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Schienenfahrzeug> <http://www.dfki.de/lt/onto/drz/disaster.owl#nummer> "6.1.7" .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Schienenfahrzeug> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Schienenfahrzeug> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> "Fahrzeug, das auf Schienen f\u00E4hrt oder gleitet" .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Schienenfahrzeug> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.dfki.de/lt/onto/drz/disaster.owl#LandgebundenesFahrzeug> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Schlachten> <http://www.dfki.de/lt/onto/drz/disaster.owl#nummer> "3.5.2" .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Schlachten> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Schlachten> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.dfki.de/lt/onto/drz/disaster.owl#Veterin\u00E4rwesenTier> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Schneideger\u00E4t> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Schneideger\u00E4t> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> "hydraulisch betriebenes Ger\u00E4t zum Retten eingeschlossener oder eingeklemmter Personen" .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Schneideger\u00E4t> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.dfki.de/lt/onto/drz/disaster.owl#Ger\u00E4te> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#SchwereAktivi\u00E4t> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#SchwereAktivi\u00E4t> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.dfki.de/lt/onto/drz/disaster.owl#Attribute> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#SchwierigBefahrbar> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#SchwierigBefahrbar> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> "teilblockiert" .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#SchwierigBefahrbar> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.dfki.de/lt/onto/drz/disaster.owl#Zug\u00E4nglichkeit> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Sirene> <http://www.dfki.de/lt/onto/drz/disaster.owl#nummer> "6.4.1" .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Sirene> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Sirene> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> "Ger\u00E4t, das laute, meist lang anhaltende, heulende T\u00F6ne erzeugt, mit denen Signale besonders zur Warnung bei Gefahr gegeben werden" .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Sirene> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.dfki.de/lt/onto/drz/disaster.owl#Einsatzmittel> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Smartphone> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Smartphone> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> "Mobiltelefon mit umfangreichen Computer-Funktionen. Smartphones zeichnen sich vor allem durch die Bedienung \u00FCber einen kapazitiven Touchscreen aus sowie die M\u00F6glichkeit der einfachen Installation vieler verschiedener Apps." .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Smartphone> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.dfki.de/lt/onto/drz/disaster.owl#Kommunikation> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#SonstigeEinrichtung> <http://www.dfki.de/lt/onto/drz/disaster.owl#nummer> "2.6" .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#SonstigeEinrichtung> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#SonstigeEinrichtung> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.dfki.de/lt/onto/drz/disaster.owl#Organisation> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#SonstigesSchadensgebiet> <http://www.dfki.de/lt/onto/drz/disaster.owl#nummer> "1.10" .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#SonstigesSchadensgebiet> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#SonstigesSchadensgebiet> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.dfki.de/lt/onto/drz/disaster.owl#Fl\u00E4che> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Sprengen> <http://www.dfki.de/lt/onto/drz/disaster.owl#nummer> "3.1.9" .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Sprengen> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Sprengen> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> "Zerst\u00F6rung eines Objektes oder Hindernis durch Sprengstoff, u.a. im Rahmen von Rette- und Bergesprengungen bei Katastropheneins\u00E4tzen,\nDammsprengungen und dem Entfernen von Verklausungen bei Hochwassereins\u00E4tzen, Safe-T-Cut Sprengungen im Zuge von Katastropheneins\u00E4tzen durch Windbr\u00FCche, Lawinenausl\u00F6sesprengungen im Gel\u00E4nde und per Hubschrauber und s\u00E4mtlichen Sprengungen bei Gefahr in Verzug" .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Sprengen> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.dfki.de/lt/onto/drz/disaster.owl#Gefahrenabwehr> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Sprengmittel> <http://www.dfki.de/lt/onto/drz/disaster.owl#nummer> "6.4.3" .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Sprengmittel> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Sprengmittel> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> "zur Sprengung notwendiges Mittel (wie Sprengstoff, Z\u00FCndschnur)" .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Sprengmittel> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.dfki.de/lt/onto/drz/disaster.owl#Einsatzmittel> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Staffel> <http://www.dfki.de/lt/onto/drz/disaster.owl#nummer> "4.1.2" .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Staffel> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Staffel> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> "eine Einheit der Feuerwehr. Sie besteht aus zwei Trupps, einem Maschinisten und dem Staffelf\u00FChrer. Die Staffel ist auf vielen Fahrzeugen als Besatzung zu finden." .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Staffel> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.dfki.de/lt/onto/drz/disaster.owl#TaktischeEinheiten> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Stagnant> <http://www.dfki.de/lt/onto/drz/disaster.owl#nummer> "7.8" .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Stagnant> <http://www.dfki.de/lt/onto/drz/disaster.owl#synonyms> "stillstehend\nruhend" .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Stagnant> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Stagnant> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.dfki.de/lt/onto/drz/disaster.owl#Tendenz> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#starkErh\u00F6hteAktivit\u00E4t> <http://www.dfki.de/lt/onto/drz/disaster.owl#nummer> "7.13" .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#starkErh\u00F6hteAktivit\u00E4t> <http://www.dfki.de/lt/onto/drz/disaster.owl#synonyms> "Totalausfall" .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#starkErh\u00F6hteAktivit\u00E4t> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#starkErh\u00F6hteAktivit\u00E4t> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.dfki.de/lt/onto/drz/disaster.owl#SchwereAktivi\u00E4t> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#StatusLebewesen> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#StatusLebewesen> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.dfki.de/lt/onto/drz/disaster.owl#Attribute> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Steigend> <http://www.dfki.de/lt/onto/drz/disaster.owl#nummer> "7.7" .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Steigend> <http://www.dfki.de/lt/onto/drz/disaster.owl#synonyms> "zunehmend" .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Steigend> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Steigend> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> "sich nach oben bewegend" .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Steigend> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.dfki.de/lt/onto/drz/disaster.owl#Tendenz> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#synonyms> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Tablet> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Tablet> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> "tragbarer, flacher Computer in besonders leichter Ausf\u00FChrung mit einem Touchscreen, aber, anders als bei Notebooks, ohne ausklappbare mechanische Tastatur. Ein Tablet ist eine spezielle Bauform eines Personal Computers, die zu den Handheld-Ger\u00E4ten z\u00E4hlt." .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Tablet> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.dfki.de/lt/onto/drz/disaster.owl#Kommunikation> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#TaktischeEinheiten> <http://www.dfki.de/lt/onto/drz/disaster.owl#nummer> "4.1" .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#TaktischeEinheiten> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#TaktischeEinheiten> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> "Zusammenfassung von Personal und Material" .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#TaktischeEinheiten> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.dfki.de/lt/onto/drz/disaster.owl#EinsatzGruppe> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#TaktischeVerb\u00E4nde> <http://www.dfki.de/lt/onto/drz/disaster.owl#nummer> "4.2" .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#TaktischeVerb\u00E4nde> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#TaktischeVerb\u00E4nde> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> "Werden mindestens drei Z\u00FCge eingesetzt, spricht man von Verb\u00E4nden.\nHierbei wird der Verbandsf\u00FChrer von mind. einer F\u00FChrungsstaffel oder einer F\u00FChrungsgruppe beim Leiten des Einsatzes unterst\u00FCtzt.\nMeistens besteht die Kreisfeuerwehrbereitschaft (bestehen nicht in allen Bundesl\u00E4ndern) aus mind. einem Verband. Die Gr\u00F6\u00DFe und Zusammensetzung eines Verbands ist sehr verschieden. Gerade bei Gro\u00DFeins\u00E4tzen k\u00F6nnen auch Verb\u00E4nde gebildet werden, die aus mehreren Fachdiensten bestehen. Teilweise wird der Begriff Verband auch nur als Oberbegriff f\u00FCr taktische Einheiten oberhalb des Zuges benutzt. Analog zu milit\u00E4rischen Strukturen gibt es hier weitere Unterteilungen:\n\nVerband I = Bereitschaft (> 2 Z\u00FCge) Verband II = Abteilung (> 2 Bereitschaften) Verband III = Gro\u00DFverband (> 2 Abteilungen)" .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#TaktischeVerb\u00E4nde> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.dfki.de/lt/onto/drz/disaster.owl#TaktischeEinheiten> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#TechnischeHilfeleistung> <http://www.dfki.de/lt/onto/drz/disaster.owl#nummer> "3.1.4" .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#TechnischeHilfeleistung> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#TechnischeHilfeleistung> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> "Ma\u00DFnahmen zur Abwehr von Gefahren f\u00FCr Leben, Gesundheit oder Sachen, die aus Explosionen, \u00DCberschwemmungen, Unf\u00E4llen und \u00E4hnlichen Ereignissen entstehen und mit den entsprechenden Einsatzmitteln durchgef\u00FChrt werden" .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#TechnischeHilfeleistung> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.dfki.de/lt/onto/drz/disaster.owl#Gefahrenabwehr> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#TechnischesHilfwerk> <http://www.dfki.de/lt/onto/drz/disaster.owl#nummer> "2.2" .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#TechnischesHilfwerk> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#TechnischesHilfwerk> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> "Die Bundesanstalt Technisches Hilfswerk ist die deutsche Zivil- und Katastrophenschutzorganisation des Bundes mit ehrenamtlichen Helfern und hauptamtlichen Mitarbeitern im Gesch\u00E4ftsbereich des Bundesministeriums des Innern und f\u00FCr Heimat." .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#TechnischesHilfwerk> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.dfki.de/lt/onto/drz/disaster.owl#Organisation> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Teilzerst\u00F6rt> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Teilzerst\u00F6rt> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> "teilweise zusammengebrochen" .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Teilzerst\u00F6rt> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.dfki.de/lt/onto/drz/disaster.owl#Zerst\u00F6rung> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Tendenz> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Tendenz> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.dfki.de/lt/onto/drz/disaster.owl#Attribute> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Tier> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Tier> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.dfki.de/lt/onto/drz/disaster.owl#Lebewesen> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Totalausfall> <http://www.dfki.de/lt/onto/drz/disaster.owl#nummer> "7.13" .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Totalausfall> <http://www.dfki.de/lt/onto/drz/disaster.owl#synonyms> "stark erh\u00F6hte Aktivit\u00E4t" .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Totalausfall> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Totalausfall> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.dfki.de/lt/onto/drz/disaster.owl#SchwereAktivi\u00E4t> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Totalausfall> <http://www.w3.org/2002/07/owl#equivalentClass> <http://www.dfki.de/lt/onto/drz/disaster.owl#starkErh\u00F6hteAktivit\u00E4t> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#TotalZerst\u00F6rt> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#TotalZerst\u00F6rt> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> "total zusammengebrochen" .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#TotalZerst\u00F6rt> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.dfki.de/lt/onto/drz/disaster.owl#Zerst\u00F6rung> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Tot> <http://www.dfki.de/lt/onto/drz/disaster.owl#synonyms> "leblos\nverstorben" .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Tot> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.dfki.de/lt/onto/drz/disaster.owl#Tot> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Tot> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Tot> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Tot> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.dfki.de/lt/onto/drz/disaster.owl#StatusLebewesen> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Transport> <http://www.dfki.de/lt/onto/drz/disaster.owl#nummer> "3.1.10" .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Transport> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Transport> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> "Bef\u00F6rderung von G\u00FCtern, Personen, Tieren oder Nachrichten durch Transportmittel von einem Ort zu einem anderen Ort." .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Transport> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.dfki.de/lt/onto/drz/disaster.owl#Gefahrenabwehr> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Trennen> <http://www.dfki.de/lt/onto/drz/disaster.owl#synonyms> "Trennschleifen" .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Trennen> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Trennen> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.dfki.de/lt/onto/drz/disaster.owl#Gefahrenabwehr> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Trinkwasser> <http://www.dfki.de/lt/onto/drz/disaster.owl#nummer> "6.4.4" .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Trinkwasser> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Trinkwasser> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> "Wasser f\u00FCr den menschlichen Bedarf, das zum Trinken, zum Kochen, zur Zubereitung von Speisen und Getr\u00E4nken bestimmt ist" .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Trinkwasser> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.dfki.de/lt/onto/drz/disaster.owl#Einsatzmittel> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Trupp> <http://www.dfki.de/lt/onto/drz/disaster.owl#nummer> "4.1.1" .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Trupp> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Trupp> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> "die kleinste selbst\u00E4ndige Einheit der Feuerwehr besteht aus zwei Feuerwehrleuten. Der erfahrenere soll der Truppf\u00FChrer, der weniger erfahrene der ihm unterstellte Truppmann sein. Ein Trupp erf\u00FCllt die ihm gestellten Aufgaben immer zusammen. In gr\u00F6\u00DFeren Einheiten wie Staffel oder L\u00F6schgruppe gibt es mehrere Trupps, die je nach Aufgabe bezeichnet werden. Es gibt Angriffstrupp, Wassertrupp und Schlauchtrupp." .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Trupp> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.dfki.de/lt/onto/drz/disaster.owl#TaktischeEinheiten> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#\u00C4rztlicheVersorgung> <http://www.dfki.de/lt/onto/drz/disaster.owl#nummer> "3.2.2" .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#\u00C4rztlicheVersorgung> <http://www.dfki.de/lt/onto/drz/disaster.owl#synonyms> "Medizinische Versorgung" .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#\u00C4rztlicheVersorgung> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#\u00C4rztlicheVersorgung> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.dfki.de/lt/onto/drz/disaster.owl#Gesundheitswesen> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#\u00D6lschadenbek\u00E4mpfung> <http://www.dfki.de/lt/onto/drz/disaster.owl#nummer> "3.1.21" .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#\u00D6lschadenbek\u00E4mpfung> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#\u00D6lschadenbek\u00E4mpfung> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> "Bew\u00E4ltigung von Eins\u00E4tzen mit gef\u00E4hrlichen Stoffen, insbesondere Mineral\u00F6lprodukten zu Lande und auf dem Wasser" .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#\u00D6lschadenbek\u00E4mpfung> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.dfki.de/lt/onto/drz/disaster.owl#ABC_CBRN_Schutz> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#\u00DCberschwemmung> <http://www.dfki.de/lt/onto/drz/disaster.owl#nummer> "1.7" .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#\u00DCberschwemmung> <http://www.dfki.de/lt/onto/drz/disaster.owl#synonyms> "\u00DCberflutung" .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#\u00DCberschwemmung> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#\u00DCberschwemmung> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> "charakterisiert sich durch die zeitliche Bedeckung eines Gebietes durch Wasser, welches ein Flussbett \u00FCberflutet." .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#\u00DCberschwemmung> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.dfki.de/lt/onto/drz/disaster.owl#Gefahr> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#UAVOperator> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#UAVOperator> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.dfki.de/lt/onto/drz/disaster.owl#Einsatzkraft> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#UGVOperator> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#UGVOperator> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.dfki.de/lt/onto/drz/disaster.owl#Einsatzkraft> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Unfall> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Unfall> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> "pl\u00F6tzliches, zeitlich und \u00F6rtlich bestimmbares und von au\u00DFen einwirkendes Ereignis, bei dem eine nat\u00FCrliche Person unfreiwillig einen K\u00F6rperschaden erleidet (Personenschaden) oder eine Sache unbeabsichtigt besch\u00E4digt wird (Sachschaden)" .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Unfall> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.dfki.de/lt/onto/drz/disaster.owl#Anlass> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Unterbringung> <http://www.dfki.de/lt/onto/drz/disaster.owl#nummer> "3.3.2" .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Unterbringung> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Unterbringung> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> "Die Unterbringung nach Betreuungsrecht ist eine mit Freiheitsentziehung verbundene Unterbringung in einem Krankenhaus, einem Heim oder auch in einer Wohnung." .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Unterbringung> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.dfki.de/lt/onto/drz/disaster.owl#Betreuungswesen> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Unterkunft> <http://www.dfki.de/lt/onto/drz/disaster.owl#nummer> "6.4.8" .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Unterkunft> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Unterkunft> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> "gesch\u00FCtzte Stelle, die zumindest dem \u00DCbernachten dient. Die meisten Unterk\u00FCnfte dienen dem Wohnen." .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Unterkunft> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.dfki.de/lt/onto/drz/disaster.owl#Einsatzmittel> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#verantwortlichF\u00FCr> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#verantwortlichF\u00FCr> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <http://www.w3.org/2002/07/owl#topObjectProperty> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#VerlaufFl\u00E4che> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#VerlaufFl\u00E4che> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.dfki.de/lt/onto/drz/disaster.owl#Attribute> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Verletzt> <http://www.dfki.de/lt/onto/drz/disaster.owl#synonyms> "k\u00F6rperlichen Schaden erlitten habend\nsich eine physische Wunde zugezogen habend" .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Verletzt> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.dfki.de/lt/onto/drz/disaster.owl#Verletzt> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Verletzt> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Verletzt> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Verletzt> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.dfki.de/lt/onto/drz/disaster.owl#StatusLebewesen> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Vermisst> <http://www.dfki.de/lt/onto/drz/disaster.owl#synonyms> "nicht auffindbar\nseit einer bestimmten Zeit unauffindbar\ngesucht werdend" .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Vermisst> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.dfki.de/lt/onto/drz/disaster.owl#Vermisst> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Vermisst> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Vermisst> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Vermisst> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.dfki.de/lt/onto/drz/disaster.owl#StatusLebewesen> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Vermutung> <http://www.dfki.de/lt/onto/drz/disaster.owl#nummer> "10.9.20" .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Vermutung> <http://www.dfki.de/lt/onto/drz/disaster.owl#nummer> "9.1" .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Vermutung> <http://www.dfki.de/lt/onto/drz/disaster.owl#synonyms> "Hinweis auf m\u00F6glichen Zustand\nVermutung\nM\u00F6glichkeit\nnicht best\u00E4tigte Information\nunbest\u00E4tigte Information"@de .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Vermutung> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Vermutung> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.dfki.de/lt/onto/drz/disaster.owl#Hinweis> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Verpflegung> <http://www.dfki.de/lt/onto/drz/disaster.owl#nummer> "6.4.7" .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Verpflegung> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Verpflegung> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> "Versorgung mit Nahrungs- und Genussmitteln bzw. Speisen und Getr\u00E4nken" .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Verpflegung> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.dfki.de/lt/onto/drz/disaster.owl#Einsatzmittel> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Versch\u00FCttet> <http://www.dfki.de/lt/onto/drz/disaster.owl#synonyms> "begraben" .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Versch\u00FCttet> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.dfki.de/lt/onto/drz/disaster.owl#Versch\u00FCttet> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Versch\u00FCttet> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Versch\u00FCttet> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Versch\u00FCttet> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.dfki.de/lt/onto/drz/disaster.owl#StatusLebewesen> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#VersorgungBrauchwasser> <http://www.dfki.de/lt/onto/drz/disaster.owl#nummer> "3.4.5" .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#VersorgungBrauchwasser> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#VersorgungBrauchwasser> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> "Vorrichtungen und Abl\u00E4ufe zur Bereitstellung von Brauchwasser" .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#VersorgungBrauchwasser> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.dfki.de/lt/onto/drz/disaster.owl#VersorgungLogistik> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#VersorgungElektrizit\u00E4t> <http://www.dfki.de/lt/onto/drz/disaster.owl#nummer> "3.4.6" .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#VersorgungElektrizit\u00E4t> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#VersorgungElektrizit\u00E4t> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> "Vorrichtungen und Abl\u00E4ufe zur Bereitstellung von Elektrizit\u00E4t / Strom" .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#VersorgungElektrizit\u00E4t> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.dfki.de/lt/onto/drz/disaster.owl#VersorgungLogistik> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#VersorgungLogistik> <http://www.dfki.de/lt/onto/drz/disaster.owl#nummer> "3.4.1" .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#VersorgungLogistik> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#VersorgungLogistik> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.dfki.de/lt/onto/drz/disaster.owl#Ma\u00DFname> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Versorgungsausfall> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Versorgungsausfall> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> "ungeplante Versorgungsunterbrechung" .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Versorgungsausfall> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.dfki.de/lt/onto/drz/disaster.owl#Gefahr> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#VersorgungTrinkwasser> <http://www.dfki.de/lt/onto/drz/disaster.owl#nummer> "3.4.4" .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#VersorgungTrinkwasser> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#VersorgungTrinkwasser> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> "Vorrichtungen und Abl\u00E4ufe zur Bereitstellung von Trinkwasser" .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#VersorgungTrinkwasser> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.dfki.de/lt/onto/drz/disaster.owl#VersorgungLogistik> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#VersorgungVerbrauchsg\u00FCterBetriebsstoffe> <http://www.dfki.de/lt/onto/drz/disaster.owl#nummer> "3.4.3" .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#VersorgungVerbrauchsg\u00FCterBetriebsstoffe> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#VersorgungVerbrauchsg\u00FCterBetriebsstoffe> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.dfki.de/lt/onto/drz/disaster.owl#VersorgungLogistik> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#VersorgungVerpflegung> <http://www.dfki.de/lt/onto/drz/disaster.owl#nummer> "3.4.2" .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#VersorgungVerpflegung> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#VersorgungVerpflegung> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> "Vorrichtungen und Abl\u00E4ufe zur Bereitstellung von Verpflegung wie Nahrung, Getr\u00E4nke etc." .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#VersorgungVerpflegung> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.dfki.de/lt/onto/drz/disaster.owl#VersorgungLogistik> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Verwaltungsstufen> <http://www.dfki.de/lt/onto/drz/disaster.owl#nummer> "4.3" .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Verwaltungsstufen> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Verwaltungsstufen> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.dfki.de/lt/onto/drz/disaster.owl#Gr\u00F6\u00DFenordnungen> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Veterin\u00E4rwesenTier> <http://www.dfki.de/lt/onto/drz/disaster.owl#nummer> "3.5.1" .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Veterin\u00E4rwesenTier> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Veterin\u00E4rwesenTier> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.dfki.de/lt/onto/drz/disaster.owl#Ma\u00DFname> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Video> <http://www.dfki.de/lt/onto/drz/disaster.owl#synonyms> "Videoaufnahme" .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Video> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Video> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> "mithilfe von Videotechnik hergestellte Aufnahme" .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Video> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.dfki.de/lt/onto/drz/disaster.owl#Aufnahme> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Vollbrand> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Vollbrand> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> "die letzte Phase eines Brandes. Man spricht vom Vollbrand eines Zimmers, wenn bereits alle brennbaren Gegenst\u00E4nde im Raum Feuer gefangen haben. In geschlossenen R\u00E4umen wird der Vollbrand oft vom Feuer\u00FCbersprung eingeleitet. Der Vollbrand eines Geb\u00E4udes bedeutet, da\u00DF das Geb\u00E4ude in vollem Umfang in Flammen steht." .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Vollbrand> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.dfki.de/lt/onto/drz/disaster.owl#Brand> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Warnen> <http://www.dfki.de/lt/onto/drz/disaster.owl#nummer> "3.6.4" .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Warnen> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Warnen> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> "auf eine drohende Gefahr, z.B. Gro\u00DFbr\u00E4nde, Unwetter, Hochwasser, Bombenentsch\u00E4rfungen, Schadstoffaustritte, hinweisen" .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Warnen> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.dfki.de/lt/onto/drz/disaster.owl#Gefahrenabwehr> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#WasserAusfall> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#WasserAusfall> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> "ungeplante Unterbrechung der Wasserversorgung" .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#WasserAusfall> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.dfki.de/lt/onto/drz/disaster.owl#Versorgungsausfall> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Wassereinbruch> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Wassereinbruch> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> "pl\u00F6tzliches Eindringen von Wasser" .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Wassereinbruch> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.dfki.de/lt/onto/drz/disaster.owl#Gefahr> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Wasserfahrzeug> <http://www.dfki.de/lt/onto/drz/disaster.owl#nummer> "6.2.1" .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Wasserfahrzeug> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Wasserfahrzeug> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> "Fahrzeug, das sich im oder auf dem Wasser fortbewegen kann" .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Wasserfahrzeug> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.dfki.de/lt/onto/drz/disaster.owl#Fahrzeug> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Wasserrettung> <http://www.dfki.de/lt/onto/drz/disaster.owl#nummer> "3.1.15" .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Wasserrettung> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Wasserrettung> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> "Hilfema\u00DFnahmen bei Bade-, Boots- und Eisunf\u00E4llen sowie Flugunf\u00E4llen im Wasser" .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Wasserrettung> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.dfki.de/lt/onto/drz/disaster.owl#Gefahrenabwehr> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#WasserversorgungF\u00F6rderung> <http://www.dfki.de/lt/onto/drz/disaster.owl#nummer> "3.1.3" .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#WasserversorgungF\u00F6rderung> <http://www.dfki.de/lt/onto/drz/disaster.owl#synonyms> "Wasserversorgung\nWasserf\u00F6rderung\nBereitstellung von Wasser"@de .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#WasserversorgungF\u00F6rderung> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#WasserversorgungF\u00F6rderung> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.dfki.de/lt/onto/drz/disaster.owl#Gefahrenabwehr> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Wechselladerfahrzeug> <http://www.dfki.de/lt/onto/drz/disaster.owl#nummer> "6.1.4" .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Wechselladerfahrzeug> <http://www.dfki.de/lt/onto/drz/disaster.owl#synonyms> "Plasmaschneider\nBrennschneideger\u00E4t\nTrennschleifmaschine" .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Wechselladerfahrzeug> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Wechselladerfahrzeug> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> "Wechselladerfahrzeuge sind Lastkraftwagen oder Anh\u00E4nger, welche als Tr\u00E4gerfahrzeuge zum Transport von Abrollbeh\u00E4ltern konzipiert sind." .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Wechselladerfahrzeug> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.dfki.de/lt/onto/drz/disaster.owl#LandgebundenesFahrzeug> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Zelt> <http://www.dfki.de/lt/onto/drz/disaster.owl#nummer> "6.4.9" .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Zelt> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Zelt> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> "aus Stoff oder aus Fellen mithilfe von Stangen leicht auf- und abzubauende Behausung\nleichter, oft tempor\u00E4rer Bau, dessen H\u00FClle aus Membranen (v. a. aus Textilien, Planen, aber auch aus Leder, Folie etc.) besteht. In der Regel besteht ein Zelt aus dieser \u201EZelthaut\u201C und einer leichten, innen liegenden Tragkonstruktion (Ger\u00FCst). Die Tragkonstruktion, meist als Zeltstangen bezeichnet, besteht meist aus einem Skelett an St\u00E4ben aus Holz, Bambus, glasfaserverst\u00E4rktem Kunststoff oder Metall einerseits und Seil-Abspannungen andererseits." .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Zelt> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.dfki.de/lt/onto/drz/disaster.owl#Einsatzmittel> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Zerst\u00F6rung> <http://www.dfki.de/lt/onto/drz/disaster.owl#synonyms> "Besch\u00E4digung" .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Zerst\u00F6rung> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Zerst\u00F6rung> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.dfki.de/lt/onto/drz/disaster.owl#Beeintr\u00E4chtigung> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Zugf\u00FChrer> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Zugf\u00FChrer> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid10 .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Zugf\u00FChrer> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.dfki.de/lt/onto/drz/disaster.owl#F\u00FChrungskraft> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Zug> <http://www.dfki.de/lt/onto/drz/disaster.owl#nummer> "4.1.4" .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Zug> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Zug> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> "eine taktische Einheit der Feuerwehr. Ein Zug besteht aus zwei Gruppen (je 9 Feuerwehrleute) und dem Zugtrupp (4 Feuerwehrleute), somit aus 22 Feuerwehrleuten. Ein L\u00F6schzug r\u00FCckt i.d.R. mit folgenden Fahrzeugen aus: Einsatzleitwagen, L\u00F6schgruppenfahrzeug, Tankl\u00F6schfahrzeug, Drehleiter. Au\u00DFerdem gibt es den R\u00FCstzug, der bei der technischen Hilfeleistung ausr\u00FCckt. Dieser besteht meist aus Einsatzleitwagen, L\u00F6schgruppenfahrzeug (LF bzw. HLF), Tankl\u00F6schfahrzeug, R\u00FCstwagen. Bei Berufsfeuerwehren fahren auf den L\u00F6schfahrzeugen meist Staffelbesatzungen, was dann einen etwas geringeren Personalansatz bringt." .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Zug> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.dfki.de/lt/onto/drz/disaster.owl#TaktischeEinheiten> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Zugtrupp> <http://www.dfki.de/lt/onto/drz/disaster.owl#nummer> "4.1.5" .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Zugtrupp> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Zugtrupp> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> "die Helfer des Zugf\u00FChrers. Um gr\u00F6\u00DFere Eins\u00E4tze leiten zu k\u00F6nnen gibt es F\u00FChrungsassistenten, die dem Zugf\u00FChrer bei der Einsatzleitung helfen. Das Fahrzeug des Zugtrupps ist i.d.R. ein Einsatzleitwagen. Er wird von einem Maschinisten gefahren, der Zugf\u00FChrer und zwei F\u00FChrungsassistenten fahren darin mit." .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Zugtrupp> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.dfki.de/lt/onto/drz/disaster.owl#TaktischeEinheiten> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Zug\u00E4nglichkeit> <http://www.dfki.de/lt/onto/drz/disaster.owl#synonyms> "Zug\u00E4nglichkeit\nBefahrbarkeit\nZugang"@de .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Zug\u00E4nglichkeit> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Zug\u00E4nglichkeit> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.dfki.de/lt/onto/drz/disaster.owl#Beeintr\u00E4chtigung> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#zustand> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
