@@ -519,7 +519,7 @@ _:genid9 <http://www.w3.org/2002/07/owl#someValuesFrom> <http://www.dfki.de/lt/o
 <http://www.dfki.de/lt/onto/drz/disaster.owl#OrtenMitRettungshunden> <http://www.dfki.de/lt/onto/drz/disaster.owl#nummer> "3.1.14" .
 <http://www.dfki.de/lt/onto/drz/disaster.owl#OrtenMitRettungshunden> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
 <http://www.dfki.de/lt/onto/drz/disaster.owl#OrtenMitRettungshunden> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> "Personenrettung durch den Einsatz des biologischen Ortungsmittels Hund. Dies geschieht bei der Fl\u00E4chensuche und individuellen Vermisstensuche (\"Mantrailing\") in Zusammenarbeit mit der Polizei und bei Tr\u00FCmmerlagen im Rahmen der origin\u00E4ren Feuerwehrt\u00E4tigkeit." .
-<http://www.dfki.de/lt/onto/drz/disaster.owl#OrtenMitRettungshunden> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.dfki.de/lt/onto/drz/disaster.owl#Gefahrenabwehr> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#OrtenMitRettungshunden> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.dfki.de/lt/onto/drz/disaster.owl#Suchen> .
 <http://www.dfki.de/lt/onto/drz/disaster.owl#Ortsfest> <http://www.dfki.de/lt/onto/drz/disaster.owl#nummer> "1.19" .
 <http://www.dfki.de/lt/onto/drz/disaster.owl#Ortsfest> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
 <http://www.dfki.de/lt/onto/drz/disaster.owl#Ortsfest> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.dfki.de/lt/onto/drz/disaster.owl#Gegenstand> .
@@ -623,6 +623,9 @@ _:genid9 <http://www.w3.org/2002/07/owl#someValuesFrom> <http://www.dfki.de/lt/o
 <http://www.dfki.de/lt/onto/drz/disaster.owl#Steigend> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
 <http://www.dfki.de/lt/onto/drz/disaster.owl#Steigend> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> "sich nach oben bewegend" .
 <http://www.dfki.de/lt/onto/drz/disaster.owl#Steigend> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.dfki.de/lt/onto/drz/disaster.owl#Tendenz> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Suchen> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Suchen> <http://www.w3.org/2000/01/rdf-schema#comment> "Keine offizielle Kategorie." .
+<http://www.dfki.de/lt/onto/drz/disaster.owl#Suchen> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.dfki.de/lt/onto/drz/disaster.owl#Gefahrenabwehr> .
 <http://www.dfki.de/lt/onto/drz/disaster.owl#synonyms> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
 <http://www.dfki.de/lt/onto/drz/disaster.owl#Tablet> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
 <http://www.dfki.de/lt/onto/drz/disaster.owl#Tablet> <http://www.w3.org/2000/01/rdf-schema#isDefinedBy> "tragbarer, flacher Computer in besonders leichter Ausf\u00FChrung mit einem Touchscreen, aber, anders als bei Notebooks, ohne ausklappbare mechanische Tastatur. Ein Tablet ist eine spezielle Bauform eines Personal Computers, die zu den Handheld-Ger\u00E4ten z\u00E4hlt." .
